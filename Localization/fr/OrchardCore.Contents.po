@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 720\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
-"PO-Revision-Date: 2026-11-12 17:36\n"
+"PO-Revision-Date: 2026-11-30 19:14\n"
 
 #. Format arguments: {0}: versionNumber
 #: Views/Items/AuditTrailContentEventData.SummaryAdmin.cshtml
@@ -589,6 +589,16 @@ msgstr "Publier"
 
 #: Views/Content.PublishButton.cshtml
 msgctxt "OrchardCore.Contents.Views.Content.PublishButton"
+msgid "Publish actions"
+msgstr "Actions de publication"
+
+#: Views/Content.PublishButton.cshtml
+msgctxt "OrchardCore.Contents.Views.Content.PublishButton"
+msgid "Publish and continue"
+msgstr "Publier et continuer"
+
+#: Views/Content.PublishButton.cshtml
+msgctxt "OrchardCore.Contents.Views.Content.PublishButton"
 msgid "Toggle Dropdown"
 msgstr "Ouvrir/fermer la liste déroulante"
 
@@ -601,6 +611,16 @@ msgstr "et continuer"
 msgctxt "OrchardCore.Contents.Views.Content.SaveDraftButton"
 msgid "Save Draft"
 msgstr "Enregistrer le brouillon"
+
+#: Views/Content.SaveDraftButton.cshtml
+msgctxt "OrchardCore.Contents.Views.Content.SaveDraftButton"
+msgid "Save Draft and continue"
+msgstr "Enregistrer le brouillon et continuer"
+
+#: Views/Content.SaveDraftButton.cshtml
+msgctxt "OrchardCore.Contents.Views.Content.SaveDraftButton"
+msgid "Save actions"
+msgstr "Actions d'enregistrement"
 
 #: Views/Content.SaveDraftButton.cshtml
 msgctxt "OrchardCore.Contents.Views.Content.SaveDraftButton"
@@ -621,6 +641,16 @@ msgstr "Basculer la liste déroulante"
 msgctxt "OrchardCore.Contents.Views.Content.UnpublishButton"
 msgid "Unpublish"
 msgstr "Dépublier"
+
+#: Views/Content.UnpublishButton.cshtml
+msgctxt "OrchardCore.Contents.Views.Content.UnpublishButton"
+msgid "Unpublish actions"
+msgstr "Actions de dépublication"
+
+#: Views/Content.UnpublishButton.cshtml
+msgctxt "OrchardCore.Contents.Views.Content.UnpublishButton"
+msgid "Unpublish and continue"
+msgstr "Dépublier et continuer"
 
 #: Views/Content.UnpublishButton.cshtml
 msgctxt "OrchardCore.Contents.Views.Content.UnpublishButton"
@@ -980,6 +1010,13 @@ msgstr "Aperçu du brouillon"
 msgctxt "OrchardCore.Contents.Views.ContentsButtonEdit_SummaryAdmin"
 msgid "View"
 msgstr "Afficher"
+
+#. Format arguments: {0}: Model.ContentItem.DisplayText
+#: Views/ContentsCheckbox_SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Contents.Views.ContentsCheckbox_SummaryAdmin"
+msgid "Select {0}"
+msgstr "Sélectionner {0}"
 
 #: Views/ContentsMeta_SummaryAdmin.cshtml
 msgctxt "OrchardCore.Contents.Views.ContentsMeta_SummaryAdmin"
@@ -2248,10 +2285,37 @@ msgctxt "OrchardCore.Contents.Views.Shared.Components.SelectContentTypes.Default
 msgid "Select all"
 msgstr "Tout sélectionner"
 
-#: Workflows/Activities/ContentActivity.cs
-msgctxt "OrchardCore.Contents.Workflows.Activities.ContentActivity"
-msgid "Content"
-msgstr "Contenu"
+#: Views/Shared/Components/SelectContentTypes/Picker.cshtml
+msgctxt "OrchardCore.Contents.Views.Shared.Components.SelectContentTypes.Picker"
+msgid "Any content type"
+msgstr "Tout type de contenu"
+
+#: Views/Shared/Components/SelectContentTypes/Picker.cshtml
+msgctxt "OrchardCore.Contents.Views.Shared.Components.SelectContentTypes.Picker"
+msgid "Deselect all"
+msgstr "Tout désélectionner"
+
+#. Format arguments: {0}: "{0}"
+#: Views/Shared/Components/SelectContentTypes/Picker.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Contents.Views.Shared.Components.SelectContentTypes.Picker"
+msgid "No content type matches {0}"
+msgstr "Aucun type de contenu ne correspond à {0}"
+
+#: Views/Shared/Components/SelectContentTypes/Picker.cshtml
+msgctxt "OrchardCore.Contents.Views.Shared.Components.SelectContentTypes.Picker"
+msgid "Remove"
+msgstr "Supprimer"
+
+#: Views/Shared/Components/SelectContentTypes/Picker.cshtml
+msgctxt "OrchardCore.Contents.Views.Shared.Components.SelectContentTypes.Picker"
+msgid "Search content types"
+msgstr "Rechercher des types de contenu"
+
+#: Views/Shared/Components/SelectContentTypes/Picker.cshtml
+msgctxt "OrchardCore.Contents.Views.Shared.Components.SelectContentTypes.Picker"
+msgid "Select all"
+msgstr "Tout sélectionner"
 
 #: Workflows/Activities/ContentActivity.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.ContentActivity"
@@ -2272,6 +2336,16 @@ msgstr "Événement contenu supprimé"
 msgctxt "OrchardCore.Contents.Workflows.Activities.ContentDraftSavedEvent"
 msgid "Content Save Draft Event"
 msgstr "Événement de sauvegarde de contenu en brouillon"
+
+#: Workflows/Activities/ContentEvent.cs
+msgctxt "OrchardCore.Contents.Workflows.Activities.ContentEvent"
+msgid "The content event."
+msgstr "L’événement de contenu."
+
+#: Workflows/Activities/ContentEvent.cs
+msgctxt "OrchardCore.Contents.Workflows.Activities.ContentEvent"
+msgid "The content item of the event."
+msgstr "L'élément de contenu de l'événement."
 
 #: Workflows/Activities/ContentPublishedEvent.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.ContentPublishedEvent"
@@ -2295,8 +2369,8 @@ msgstr "Événement contenu versionné"
 
 #: Workflows/Activities/CreateContentTask.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.CreateContentTask"
-msgid "Content"
-msgstr "Contenu"
+msgid "Content item"
+msgstr "Élément de contenu"
 
 #: Workflows/Activities/CreateContentTask.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.CreateContentTask"
@@ -2318,10 +2392,20 @@ msgctxt "OrchardCore.Contents.Workflows.Activities.CreateContentTask"
 msgid "Failed"
 msgstr "Echec"
 
-#: Workflows/Activities/DeleteContentTask.cs
-msgctxt "OrchardCore.Contents.Workflows.Activities.DeleteContentTask"
-msgid "Content"
-msgstr "Contenu"
+#: Workflows/Activities/CreateContentTask.cs
+msgctxt "OrchardCore.Contents.Workflows.Activities.CreateContentTask"
+msgid "The content item the activity created, or the validation result when it failed."
+msgstr "L'élément de contenu créé par l'activité ou le résultat de validation lorsqu'il a échoué."
+
+#: Workflows/Activities/CreateContentTask.cs
+msgctxt "OrchardCore.Contents.Workflows.Activities.CreateContentTask"
+msgid "The content item the activity created."
+msgstr "L'élément de contenu que l'activité a créé."
+
+#: Workflows/Activities/CreateContentTask.cs
+msgctxt "OrchardCore.Contents.Workflows.Activities.CreateContentTask"
+msgid "The content item the task created."
+msgstr "L'élément de contenu que l'activité a créé."
 
 #: Workflows/Activities/DeleteContentTask.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.DeleteContentTask"
@@ -2340,11 +2424,6 @@ msgstr "Noop"
 
 #: Workflows/Activities/PublishContentTask.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.PublishContentTask"
-msgid "Content"
-msgstr "Contenu"
-
-#: Workflows/Activities/PublishContentTask.cs
-msgctxt "OrchardCore.Contents.Workflows.Activities.PublishContentTask"
 msgid "Noop"
 msgstr "Noop"
 
@@ -2360,8 +2439,8 @@ msgstr "Publié"
 
 #: Workflows/Activities/RetrieveContentTask.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.RetrieveContentTask"
-msgid "Content"
-msgstr "Contenu"
+msgid "Content item"
+msgstr "Élément de contenu"
 
 #: Workflows/Activities/RetrieveContentTask.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.RetrieveContentTask"
@@ -2373,10 +2452,15 @@ msgctxt "OrchardCore.Contents.Workflows.Activities.RetrieveContentTask"
 msgid "Retrieved"
 msgstr "Récupéré"
 
-#: Workflows/Activities/UnpublishContentTask.cs
-msgctxt "OrchardCore.Contents.Workflows.Activities.UnpublishContentTask"
-msgid "Content"
-msgstr "Contenu"
+#: Workflows/Activities/RetrieveContentTask.cs
+msgctxt "OrchardCore.Contents.Workflows.Activities.RetrieveContentTask"
+msgid "The content item the activity retrieved."
+msgstr "L'élément de contenu que l'activité a récupéré."
+
+#: Workflows/Activities/RetrieveContentTask.cs
+msgctxt "OrchardCore.Contents.Workflows.Activities.RetrieveContentTask"
+msgid "The content item the task retrieved."
+msgstr "L'élément de contenu que la tâche a récupéré."
 
 #: Workflows/Activities/UnpublishContentTask.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.UnpublishContentTask"
@@ -2395,8 +2479,8 @@ msgstr "Non publié"
 
 #: Workflows/Activities/UpdateContentTask.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.UpdateContentTask"
-msgid "Content"
-msgstr "Contenu"
+msgid "Content item"
+msgstr "Élément de contenu"
 
 #: Workflows/Activities/UpdateContentTask.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.UpdateContentTask"
@@ -2415,8 +2499,48 @@ msgstr "Echec"
 
 #: Workflows/Activities/UpdateContentTask.cs
 msgctxt "OrchardCore.Contents.Workflows.Activities.UpdateContentTask"
+msgid "The content item the activity updated, or the validation result when it failed."
+msgstr "L'élément de contenu que l'activité a mis à jour, ou le résultat de validation lorsqu'il a échoué."
+
+#: Workflows/Activities/UpdateContentTask.cs
+msgctxt "OrchardCore.Contents.Workflows.Activities.UpdateContentTask"
+msgid "The content item the activity updated."
+msgstr "L'élément de contenu que l'activité a mis à jour."
+
+#: Workflows/Activities/UpdateContentTask.cs
+msgctxt "OrchardCore.Contents.Workflows.Activities.UpdateContentTask"
+msgid "The content item the task updated."
+msgstr "L'élément de contenu que la tâche a mis à jour."
+
+#: Workflows/Activities/UpdateContentTask.cs
+msgctxt "OrchardCore.Contents.Workflows.Activities.UpdateContentTask"
 msgid "Update Content Task"
 msgstr "Tâche de mise à jour du contenu"
+
+#: Workflows/ContentWorkflowGlobalValueProvider.cs
+msgctxt "OrchardCore.Contents.Workflows.ContentWorkflowGlobalValueProvider"
+msgid "The content item versions, by version id."
+msgstr "Les versions de l'élément de contenu, par id de version."
+
+#: Workflows/ContentWorkflowGlobalValueProvider.cs
+msgctxt "OrchardCore.Contents.Workflows.ContentWorkflowGlobalValueProvider"
+msgid "The content items, by id."
+msgstr "Les éléments de contenu, par id."
+
+#: Workflows/ContentWorkflowGlobalValueProvider.cs
+msgctxt "OrchardCore.Contents.Workflows.ContentWorkflowGlobalValueProvider"
+msgid "The latest versions, by handle: Content.Latest[\"alias:about\"]."
+msgstr "Les dernières versions, par handle: Content.Latest[\"alias:about\"]."
+
+#: Workflows/ContentWorkflowGlobalValueProvider.cs
+msgctxt "OrchardCore.Contents.Workflows.ContentWorkflowGlobalValueProvider"
+msgid "The published content items, by handle: Content[\"alias:about\"]."
+msgstr "Les éléments de contenu publiés, par handle: Content[\"alias:about\"]."
+
+#: Workflows/Variables/ContentItemVariableType.cs
+msgctxt "OrchardCore.Contents.Workflows.Variables.ContentItemVariableType"
+msgid "Content item"
+msgstr "Élément de contenu"
 
 #: QuickNavigation/ContentQuickNavigationSettings.cs
 msgctxt "OrchardCore.Localization.DataAnnotations.DataAnnotationsDefaultErrorMessages"
