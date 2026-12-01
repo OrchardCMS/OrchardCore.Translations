@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 822\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
-"PO-Revision-Date: 2026-11-12 17:57\n"
+"PO-Revision-Date: 2026-12-01 23:40\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Taxonomies.AdminMenu"
@@ -57,12 +57,22 @@ msgctxt "OrchardCore.Taxonomies.Drivers.TaxonomyFieldDisplayDriver"
 msgid "A value is required for {0}."
 msgstr "Für {0} ist ein Wert erforderlich."
 
+#: Drivers/TaxonomyFieldSettingsDriver.cs
+msgctxt "OrchardCore.Taxonomies.Drivers.TaxonomyFieldSettingsDriver"
+msgid "Settings"
+msgstr ""
+
 #. Format arguments: {0}: context.PartFieldDefinition.DisplayName()
 #: Drivers/TaxonomyFieldTagsDisplayDriver.cs
 #, csharp-format
 msgctxt "OrchardCore.Taxonomies.Drivers.TaxonomyFieldTagsDisplayDriver"
 msgid "A value is required for {0}."
 msgstr "Für {0} ist ein Wert erforderlich."
+
+#: Drivers/TaxonomyFieldTagsEditorSettingsDriver.cs
+msgctxt "OrchardCore.Taxonomies.Drivers.TaxonomyFieldTagsEditorSettingsDriver"
+msgid "Settings"
+msgstr ""
 
 #: Drivers/TaxonomyPartDisplayDriver.cs
 msgctxt "OrchardCore.Taxonomies.Drivers.TaxonomyPartDisplayDriver"
@@ -106,32 +116,12 @@ msgctxt "OrchardCore.Taxonomies.Permissions"
 msgid "Manage taxonomies"
 msgstr "Taxonomien verwalten"
 
-#: Services/TaxonomiesJSLocalizer.cs
-msgctxt "OrchardCore.Taxonomies.Services.TaxonomiesJSLocalizer"
-msgid "No tags found"
-msgstr "Keine Tags gefunden"
+#: Settings/TaxonomyContentsAdminListSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Taxonomies.Settings.TaxonomyContentsAdminListSettingsDisplayDriver"
+msgid "Taxonomies"
+msgstr ""
 
-#: Services/TaxonomiesJSLocalizer.cs
-msgctxt "OrchardCore.Taxonomies.Services.TaxonomiesJSLocalizer"
-msgid "Press enter to create a tag"
-msgstr "Drücken Sie die Eingabetaste, um ein Tag zu erstellen"
-
-#: Services/TaxonomiesJSLocalizer.cs
-msgctxt "OrchardCore.Taxonomies.Services.TaxonomiesJSLocalizer"
-msgid "Remove"
-msgstr "Entfernen"
-
-#: Services/TaxonomiesJSLocalizer.cs
-msgctxt "OrchardCore.Taxonomies.Services.TaxonomiesJSLocalizer"
-msgid "Select"
-msgstr "Auswählen"
-
-#: Services/TaxonomiesJSLocalizer.cs
-msgctxt "OrchardCore.Taxonomies.Services.TaxonomiesJSLocalizer"
-msgid "Type to search"
-msgstr "Zum Suchen tippen"
-
-#. Format arguments: {0}: taxonomy?.DisplayText
+#. Format arguments: {0}: taxonomyDisplayText
 #: Views/Admin/Create.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Taxonomies.Views.Admin.Create"
@@ -150,7 +140,14 @@ msgctxt "OrchardCore.Taxonomies.Views.Admin.Create"
 msgid "New {0}"
 msgstr "Neu {0}"
 
-#. Format arguments: {0}: localizedTypeDisplayName, taxonomy?.DisplayText
+#. Format arguments: {0}: taxonomyDisplayText
+#: Views/Admin/Create.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Taxonomies.Views.Admin.Create"
+msgid "You are editing a draft of the <strong>{0}</strong> taxonomy. Visitors won't see your changes until the taxonomy is published."
+msgstr ""
+
+#. Format arguments: {0}: localizedTypeDisplayName, taxonomyDisplayText
 #: Views/Admin/Edit.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Taxonomies.Views.Admin.Edit"
@@ -161,6 +158,13 @@ msgstr "{0} Bearbeiten"
 msgctxt "OrchardCore.Taxonomies.Views.Admin.Edit"
 msgid "Manage Content"
 msgstr "Inhalte verwalten"
+
+#. Format arguments: {0}: taxonomyDisplayText
+#: Views/Admin/Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Taxonomies.Views.Admin.Edit"
+msgid "You are editing a draft of the <strong>{0}</strong> taxonomy. Visitors won't see your changes until the taxonomy is published."
+msgstr ""
 
 #: Views/Content.TermAdmin.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.Content.TermAdmin"
@@ -208,13 +212,47 @@ msgstr "Stichwörter"
 
 #: Views/TaxonomyField-Tags.Edit.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
+msgid "Clear"
+msgstr ""
+
+#. Format arguments: {0}: "{0}"
+#: Views/TaxonomyField-Tags.Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
+msgid "Create the tag: {0}"
+msgstr ""
+
+#: Views/TaxonomyField-Tags.Edit.cshtml
+msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
 msgid "Error creating tag"
 msgstr "Fehler beim Erstellen des Stichworts"
+
+#. Format arguments: {0}: "{0}"
+#: Views/TaxonomyField-Tags.Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
+msgid "No tags match {0}"
+msgstr ""
+
+#: Views/TaxonomyField-Tags.Edit.cshtml
+msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
+msgid "Remove"
+msgstr ""
+
+#: Views/TaxonomyField-Tags.Edit.cshtml
+msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
+msgid "Search"
+msgstr ""
 
 #: Views/TaxonomyField-Tags.Edit.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
 msgid "The taxonomy could not be found. Please check the settings for this field."
 msgstr "Die Taxonomie konnte nicht gefunden werden. Bitte überprüfen Sie die Einstellungen für dieses Feld."
+
+#: Views/TaxonomyField-Tags.Edit.cshtml
+msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
+msgid "Type to search"
+msgstr ""
 
 #: Views/TaxonomyField-Tags.Option.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Option"
@@ -333,6 +371,16 @@ msgstr "Sie haben die Taxonomie neu geordnet."
 msgctxt "OrchardCore.Taxonomies.Views.Term"
 msgid "The list is empty"
 msgstr "Die Liste ist leer"
+
+#: Views/TermEditorActions.cshtml
+msgctxt "OrchardCore.Taxonomies.Views.TermEditorActions"
+msgid "Cancel"
+msgstr ""
+
+#: Views/TermEditorActions.cshtml
+msgctxt "OrchardCore.Taxonomies.Views.TermEditorActions"
+msgid "Save Term"
+msgstr ""
 
 #: Views/TermPart.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TermPart"
