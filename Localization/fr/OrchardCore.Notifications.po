@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 889\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
-"PO-Revision-Date: 2026-11-30 19:15\n"
+"PO-Revision-Date: 2026-12-01 23:33\n"
 
 #: Activities/NotifyContentOwnerTask.cs
 msgctxt "OrchardCore.Notifications.Activities.NotifyContentOwnerTask"
@@ -113,12 +113,27 @@ msgctxt "OrchardCore.Notifications.Controllers.AdminController"
 msgid "{0} {1} unread successfully."
 msgstr "{0} {1} marqué comme non lu avec succès."
 
+#: Drivers/NotifyUserTaskActivityDisplayDriver.cs
+msgctxt "OrchardCore.Notifications.Drivers.NotifyUserTaskActivityDisplayDriver"
+msgid "Body"
+msgstr ""
+
 #. Format arguments: {0}: string.Join(' ', htmlBodyErrors)
 #: Drivers/NotifyUserTaskActivityDisplayDriver.cs
 #, csharp-format
 msgctxt "OrchardCore.Notifications.Drivers.NotifyUserTaskActivityDisplayDriver"
 msgid "HTML Body field does not contain a valid Liquid expression. Details: {0}"
 msgstr "Le champ Corps HTML ne contient pas une expression Liquid valide. Détails: {0}"
+
+#: Drivers/NotifyUserTaskActivityDisplayDriver.cs
+msgctxt "OrchardCore.Notifications.Drivers.NotifyUserTaskActivityDisplayDriver"
+msgid "Notification"
+msgstr ""
+
+#: Drivers/NotifyUserTaskActivityDisplayDriver.cs
+msgctxt "OrchardCore.Notifications.Drivers.NotifyUserTaskActivityDisplayDriver"
+msgid "Recipients"
+msgstr ""
 
 #. Format arguments: {0}: string.Join(' ', subjectErrors)
 #: Drivers/NotifyUserTaskActivityDisplayDriver.cs
@@ -159,6 +174,11 @@ msgstr "Le champ URL ne contient pas une expression Liquid valide. Détails : {0
 msgctxt "OrchardCore.Notifications.Drivers.NotifyUserTaskDisplayDriver"
 msgid "Please provide at least one username to notify."
 msgstr "Veuillez fournir au moins un nom d'utilisateur à notifier."
+
+#: Drivers/UserNotificationPreferencesPartDisplayDriver.cs
+msgctxt "OrchardCore.Notifications.Drivers.UserNotificationPreferencesPartDisplayDriver"
+msgid "Notifications"
+msgstr ""
 
 #: NotificationsLocalizationSources.cs
 msgctxt "OrchardCore.Notifications.NotificationsLocalizationSources"
@@ -272,16 +292,6 @@ msgstr "Notifier des utilisateurs spécifiques"
 
 #: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "HTML Body"
-msgstr "Corps HTML"
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "HTML message will only be sent if the notification provider supports it. You may use Liquid syntax."
-msgstr "Le message HTML ne sera envoyé que si le fournisseur de notification le supporte. Vous pouvez utiliser la syntaxe Liquid."
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
 msgid "Subject"
 msgstr "Objet"
 
@@ -289,11 +299,6 @@ msgstr "Objet"
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
 msgid "Summary"
 msgstr "Résumé"
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "Text Body"
-msgstr "Corps du texte"
 
 #: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
@@ -307,11 +312,6 @@ msgstr "La page facultative que la notification ouvre, par exemple ~/blog. Pour 
 
 #: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "This optional text body does not support HTML. You may use Liquid syntax."
-msgstr "Ce corps de texte optionnel ne supporte pas le HTML. Vous pouvez utiliser la syntaxe Liquid."
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
 msgid "Type"
 msgstr "Type"
 
@@ -322,16 +322,6 @@ msgstr "URL"
 
 #: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "Use HTML Body when possible"
-msgstr "Utiliser le corps HTML si possible"
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "When checked, the notification provider will use the HTML body if it supports HTML."
-msgstr "Si cette case est cochée, le fournisseur de notification utilisera le corps HTML s'il supporte le HTML."
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
 msgid "You may use Liquid syntax."
 msgstr "Vous pouvez utiliser la syntaxe Liquid."
 
@@ -339,6 +329,36 @@ msgstr "Vous pouvez utiliser la syntaxe Liquid."
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
 msgid "You may use Liquid syntax. Html is supported."
 msgstr "Vous pouvez utiliser la syntaxe Liquid. Html est pris en charge."
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "HTML Body"
+msgstr ""
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "HTML message will only be sent if the notification provider supports it. You may use Liquid syntax."
+msgstr ""
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "Text Body"
+msgstr ""
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "This optional text body does not support HTML. You may use Liquid syntax."
+msgstr ""
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "Use HTML Body when possible"
+msgstr ""
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "When checked, the notification provider will use the HTML body if it supports HTML."
+msgstr ""
 
 #: Views/NotificationsActions_DetailAdmin.cshtml
 msgctxt "OrchardCore.Notifications.Views.NotificationsActions_DetailAdmin"
