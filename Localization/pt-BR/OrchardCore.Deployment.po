@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 730\n"
 "Language-Team: Portuguese, Brazilian\n"
 "Language: pt_BR\n"
-"PO-Revision-Date: 2026-11-26 12:03\n"
+"PO-Revision-Date: 2026-12-01 23:21\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Deployment.AdminMenu"
@@ -137,6 +137,11 @@ msgctxt "OrchardCore.Deployment.Controllers.StepController"
 msgid "The deployment plan step has validation errors."
 msgstr "A etapa de plano de implantação tem erros de validação."
 
+#: Deployment/DeploymentPlanDeploymentStepDriver.cs
+msgctxt "OrchardCore.Deployment.Deployment.DeploymentPlanDeploymentStepDriver"
+msgid "Deployment plans"
+msgstr ""
+
 #: DeploymentLocalizationSources.cs
 msgctxt "OrchardCore.Deployment.DeploymentLocalizationSources"
 msgid "Custom File"
@@ -160,6 +165,21 @@ msgstr ""
 #: DeploymentLocalizationSources.cs
 msgctxt "OrchardCore.Deployment.DeploymentLocalizationSources"
 msgid "Recipe File"
+msgstr ""
+
+#: Drivers/DeploymentPlanDisplayDriver.cs
+msgctxt "OrchardCore.Deployment.Drivers.DeploymentPlanDisplayDriver"
+msgid "General"
+msgstr ""
+
+#: Drivers/ImportJsonDisplayDriver.cs
+msgctxt "OrchardCore.Deployment.Drivers.ImportJsonDisplayDriver"
+msgid "Recipe"
+msgstr ""
+
+#: Drivers/ImportPackageDisplayDriver.cs
+msgctxt "OrchardCore.Deployment.Drivers.ImportPackageDisplayDriver"
+msgid "Package"
 msgstr ""
 
 #: Services/FileDownloadDeploymentTargetProvider.cs
@@ -186,6 +206,11 @@ msgstr ""
 
 #: Steps/CustomFileDeploymentStepDriver.cs
 msgctxt "OrchardCore.Deployment.Steps.CustomFileDeploymentStepDriver"
+msgid "File"
+msgstr ""
+
+#: Steps/CustomFileDeploymentStepDriver.cs
+msgctxt "OrchardCore.Deployment.Steps.CustomFileDeploymentStepDriver"
 msgid "Path must be relative to the base directory."
 msgstr ""
 
@@ -196,8 +221,23 @@ msgstr "JSON inválido fornecido"
 
 #: Steps/JsonRecipeDeploymentStepDriver.cs
 msgctxt "OrchardCore.Deployment.Steps.JsonRecipeDeploymentStepDriver"
+msgid "Recipe"
+msgstr ""
+
+#: Steps/JsonRecipeDeploymentStepDriver.cs
+msgctxt "OrchardCore.Deployment.Steps.JsonRecipeDeploymentStepDriver"
 msgid "The recipe must have a name property"
 msgstr "A receita deve ter um nome de propriedade"
+
+#: Steps/RecipeFileDeploymentStepDriver.cs
+msgctxt "OrchardCore.Deployment.Steps.RecipeFileDeploymentStepDriver"
+msgid "General"
+msgstr ""
+
+#: Steps/RecipeFileDeploymentStepDriver.cs
+msgctxt "OrchardCore.Deployment.Steps.RecipeFileDeploymentStepDriver"
+msgid "Metadata"
+msgstr ""
 
 #: Views/DeploymentPlan/Create.cshtml
 msgctxt "OrchardCore.Deployment.Views.DeploymentPlan.Create"
@@ -218,11 +258,6 @@ msgstr "Criar plano de implantação"
 msgctxt "OrchardCore.Deployment.Views.DeploymentPlan.Create"
 msgid "Deployment Plans"
 msgstr ""
-
-#: Views/DeploymentPlan/Create.cshtml
-msgctxt "OrchardCore.Deployment.Views.DeploymentPlan.Create"
-msgid "Name"
-msgstr "Nome"
 
 #: Views/DeploymentPlan/Display.cshtml
 msgctxt "OrchardCore.Deployment.Views.DeploymentPlan.Display"
@@ -301,11 +336,6 @@ msgstr "Editar plano de implantação"
 
 #: Views/DeploymentPlan/Edit.cshtml
 msgctxt "OrchardCore.Deployment.Views.DeploymentPlan.Edit"
-msgid "Name"
-msgstr "Nome"
-
-#: Views/DeploymentPlan/Edit.cshtml
-msgctxt "OrchardCore.Deployment.Views.DeploymentPlan.Edit"
 msgid "Save"
 msgstr "Salvar"
 
@@ -366,6 +396,16 @@ msgctxt "OrchardCore.Deployment.Views.DeploymentPlanEntry.Checkbox.SummaryAdmin"
 msgid "Select {0}"
 msgstr ""
 
+#: Views/DeploymentPlanGeneral.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.DeploymentPlanGeneral.Edit"
+msgid "Name"
+msgstr ""
+
+#: Views/DeploymentStep.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.DeploymentStep.Edit"
+msgid "General"
+msgstr ""
+
 #: Views/DeploymentStep.Summary.cshtml
 msgctxt "OrchardCore.Deployment.Views.DeploymentStep.Summary"
 msgid "Delete"
@@ -391,11 +431,6 @@ msgctxt "OrchardCore.Deployment.Views.Import.Index"
 msgid "Import Deployment Package"
 msgstr "Importar Pacote de Implantação"
 
-#: Views/Import/Index.cshtml
-msgctxt "OrchardCore.Deployment.Views.Import.Index"
-msgid "Select a file"
-msgstr ""
-
 #: Views/Import/Json.cshtml
 msgctxt "OrchardCore.Deployment.Views.Import.Json"
 msgid "Import"
@@ -403,13 +438,18 @@ msgstr "Importar"
 
 #: Views/Import/Json.cshtml
 msgctxt "OrchardCore.Deployment.Views.Import.Json"
+msgid "JSON Import"
+msgstr "Importação JSON"
+
+#: Views/ImportJsonRecipe.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.ImportJsonRecipe.Edit"
 msgid "JSON"
 msgstr ""
 
-#: Views/Import/Json.cshtml
-msgctxt "OrchardCore.Deployment.Views.Import.Json"
-msgid "JSON Import"
-msgstr "Importação JSON"
+#: Views/ImportPackageFile.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.ImportPackageFile.Edit"
+msgid "Select a file"
+msgstr ""
 
 #: Views/Items/CustomFileDeploymentStep.Fields.Edit.cshtml
 msgctxt "OrchardCore.Deployment.Views.Items.CustomFileDeploymentStep.Fields.Edit"
@@ -513,16 +553,6 @@ msgstr ""
 
 #: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
 msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
-msgid "Author"
-msgstr "Autor"
-
-#: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
-msgid "Categories"
-msgstr "Categorias"
-
-#: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
 msgid "Check if the recipe is for setup."
 msgstr "Marque se o modelo for de configuração."
 
@@ -548,21 +578,6 @@ msgstr "É modelo de configuração"
 
 #: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
 msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
-msgid "Tags"
-msgstr ""
-
-#: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
-msgid "The recipe author."
-msgstr "Autor do modelo."
-
-#: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
-msgid "The recipe categories (comma separated values)."
-msgstr "Categorias do modelo (valores separados por vírgulas)."
-
-#: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
 msgid "The recipe description."
 msgstr "Descrição do modelo."
 
@@ -581,31 +596,6 @@ msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit
 msgid "The recipe name."
 msgstr "Nome do modelo."
 
-#: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
-msgid "The recipe tags (comma separated values)."
-msgstr "Tags do modelo (valores separados por vírgulas)."
-
-#: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
-msgid "The recipe version."
-msgstr "Versão do modelo."
-
-#: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
-msgid "The recipe web site."
-msgstr "Web site do modelo."
-
-#: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
-msgid "Version"
-msgstr "Versão"
-
-#: Views/Items/RecipeFileDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Edit"
-msgid "WebSite"
-msgstr ""
-
 #: Views/Items/RecipeFileDeploymentStep.Fields.Summary.cshtml
 msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Summary"
 msgid "Recipe File"
@@ -620,6 +610,56 @@ msgstr "Exporta um arquivo de modelo."
 msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStep.Fields.Thumbnail"
 msgid "Recipe File"
 msgstr "Arquivo do modelo"
+
+#: Views/Items/RecipeFileDeploymentStepMetadata.Fields.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStepMetadata.Fields.Edit"
+msgid "Author"
+msgstr ""
+
+#: Views/Items/RecipeFileDeploymentStepMetadata.Fields.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStepMetadata.Fields.Edit"
+msgid "Categories"
+msgstr ""
+
+#: Views/Items/RecipeFileDeploymentStepMetadata.Fields.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStepMetadata.Fields.Edit"
+msgid "Tags"
+msgstr ""
+
+#: Views/Items/RecipeFileDeploymentStepMetadata.Fields.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStepMetadata.Fields.Edit"
+msgid "The recipe author."
+msgstr ""
+
+#: Views/Items/RecipeFileDeploymentStepMetadata.Fields.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStepMetadata.Fields.Edit"
+msgid "The recipe categories (comma separated values)."
+msgstr ""
+
+#: Views/Items/RecipeFileDeploymentStepMetadata.Fields.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStepMetadata.Fields.Edit"
+msgid "The recipe tags (comma separated values)."
+msgstr ""
+
+#: Views/Items/RecipeFileDeploymentStepMetadata.Fields.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStepMetadata.Fields.Edit"
+msgid "The recipe version."
+msgstr ""
+
+#: Views/Items/RecipeFileDeploymentStepMetadata.Fields.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStepMetadata.Fields.Edit"
+msgid "The recipe web site."
+msgstr ""
+
+#: Views/Items/RecipeFileDeploymentStepMetadata.Fields.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStepMetadata.Fields.Edit"
+msgid "Version"
+msgstr ""
+
+#: Views/Items/RecipeFileDeploymentStepMetadata.Fields.Edit.cshtml
+msgctxt "OrchardCore.Deployment.Views.Items.RecipeFileDeploymentStepMetadata.Fields.Edit"
+msgid "WebSite"
+msgstr ""
 
 #. Format arguments: {0}: Model.Value.Name
 #: Views/Items/UnknownDeploymentStep.Fields.Summary.cshtml
