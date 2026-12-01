@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 889\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
-"PO-Revision-Date: 2026-11-26 12:18\n"
+"PO-Revision-Date: 2026-12-01 23:35\n"
 
 #: Activities/NotifyContentOwnerTask.cs
 msgctxt "OrchardCore.Notifications.Activities.NotifyContentOwnerTask"
@@ -112,12 +112,27 @@ msgctxt "OrchardCore.Notifications.Controllers.AdminController"
 msgid "{0} {1} unread successfully."
 msgstr "{0} {1} 未读成功。"
 
+#: Drivers/NotifyUserTaskActivityDisplayDriver.cs
+msgctxt "OrchardCore.Notifications.Drivers.NotifyUserTaskActivityDisplayDriver"
+msgid "Body"
+msgstr ""
+
 #. Format arguments: {0}: string.Join(' ', htmlBodyErrors)
 #: Drivers/NotifyUserTaskActivityDisplayDriver.cs
 #, csharp-format
 msgctxt "OrchardCore.Notifications.Drivers.NotifyUserTaskActivityDisplayDriver"
 msgid "HTML Body field does not contain a valid Liquid expression. Details: {0}"
 msgstr "HTML Body 字段不包含有效的 Liquid 表达式。详细信息： {0}"
+
+#: Drivers/NotifyUserTaskActivityDisplayDriver.cs
+msgctxt "OrchardCore.Notifications.Drivers.NotifyUserTaskActivityDisplayDriver"
+msgid "Notification"
+msgstr ""
+
+#: Drivers/NotifyUserTaskActivityDisplayDriver.cs
+msgctxt "OrchardCore.Notifications.Drivers.NotifyUserTaskActivityDisplayDriver"
+msgid "Recipients"
+msgstr ""
 
 #. Format arguments: {0}: string.Join(' ', subjectErrors)
 #: Drivers/NotifyUserTaskActivityDisplayDriver.cs
@@ -158,6 +173,11 @@ msgstr ""
 msgctxt "OrchardCore.Notifications.Drivers.NotifyUserTaskDisplayDriver"
 msgid "Please provide at least one username to notify."
 msgstr "请至少提供一个用户名来通知。"
+
+#: Drivers/UserNotificationPreferencesPartDisplayDriver.cs
+msgctxt "OrchardCore.Notifications.Drivers.UserNotificationPreferencesPartDisplayDriver"
+msgid "Notifications"
+msgstr ""
 
 #: NotificationsLocalizationSources.cs
 msgctxt "OrchardCore.Notifications.NotificationsLocalizationSources"
@@ -271,16 +291,6 @@ msgstr "通知特定用户"
 
 #: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "HTML Body"
-msgstr "HTML 内容"
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "HTML message will only be sent if the notification provider supports it. You may use Liquid syntax."
-msgstr "只在通知服务支持时才会发送HTML消息。您可以使用 Liquid 语法。"
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
 msgid "Subject"
 msgstr "主题"
 
@@ -288,11 +298,6 @@ msgstr "主题"
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
 msgid "Summary"
 msgstr "摘要"
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "Text Body"
-msgstr "文本内容"
 
 #: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
@@ -306,11 +311,6 @@ msgstr ""
 
 #: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "This optional text body does not support HTML. You may use Liquid syntax."
-msgstr "此可选文本内容不支持 HTML。您可以使用 Liquid 语法。"
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
 msgid "Type"
 msgstr ""
 
@@ -321,16 +321,6 @@ msgstr ""
 
 #: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "Use HTML Body when possible"
-msgstr "在可能时使用 HTML"
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
-msgid "When checked, the notification provider will use the HTML body if it supports HTML."
-msgstr "如果选中，通知服务将使用 HTML 实体，如果它支持 HTML。"
-
-#: Views/Items/NotifyUserTaskActivity.Fields.Edit.cshtml
-msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
 msgid "You may use Liquid syntax."
 msgstr "您可以使用 Liquid 语法。"
 
@@ -338,6 +328,36 @@ msgstr "您可以使用 Liquid 语法。"
 msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivity.Fields.Edit"
 msgid "You may use Liquid syntax. Html is supported."
 msgstr "您可以使用 Liquid 语法。支持Html"
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "HTML Body"
+msgstr ""
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "HTML message will only be sent if the notification provider supports it. You may use Liquid syntax."
+msgstr ""
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "Text Body"
+msgstr ""
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "This optional text body does not support HTML. You may use Liquid syntax."
+msgstr ""
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "Use HTML Body when possible"
+msgstr ""
+
+#: Views/Items/NotifyUserTaskActivityBody.Fields.Edit.cshtml
+msgctxt "OrchardCore.Notifications.Views.Items.NotifyUserTaskActivityBody.Fields.Edit"
+msgid "When checked, the notification provider will use the HTML body if it supports HTML."
+msgstr ""
 
 #: Views/NotificationsActions_DetailAdmin.cshtml
 msgctxt "OrchardCore.Notifications.Views.NotificationsActions_DetailAdmin"
