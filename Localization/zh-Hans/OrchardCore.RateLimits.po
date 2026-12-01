@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 997\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
-"PO-Revision-Date: 2026-11-26 12:21\n"
+"PO-Revision-Date: 2026-12-01 23:38\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.RateLimits.AdminMenu"
@@ -191,6 +191,11 @@ msgstr "此策略已启用，无法修改。请先禁用该策略再进行修改
 
 #: Drivers/ConcurrencyRateLimiterDisplayDriver.cs
 msgctxt "OrchardCore.RateLimits.Drivers.ConcurrencyRateLimiterDisplayDriver"
+msgid "Limits"
+msgstr ""
+
+#: Drivers/ConcurrencyRateLimiterDisplayDriver.cs
+msgctxt "OrchardCore.RateLimits.Drivers.ConcurrencyRateLimiterDisplayDriver"
 msgid "Newest first (latest request first)"
 msgstr "最新请求优先"
 
@@ -206,6 +211,11 @@ msgstr "许可上限必须大于零。"
 
 #: Drivers/FixedWindowRateLimiterDisplayDriver.cs
 msgctxt "OrchardCore.RateLimits.Drivers.FixedWindowRateLimiterDisplayDriver"
+msgid "Limits"
+msgstr ""
+
+#: Drivers/FixedWindowRateLimiterDisplayDriver.cs
+msgctxt "OrchardCore.RateLimits.Drivers.FixedWindowRateLimiterDisplayDriver"
 msgid "Permit limit must be greater than zero."
 msgstr "许可上限必须大于零。"
 
@@ -213,6 +223,26 @@ msgstr "许可上限必须大于零。"
 msgctxt "OrchardCore.RateLimits.Drivers.FixedWindowRateLimiterDisplayDriver"
 msgid "Window must be greater than zero."
 msgstr "窗口时长必须大于零。"
+
+#: Drivers/RateLimitPolicyEditDisplayDriver.cs
+msgctxt "OrchardCore.RateLimits.Drivers.RateLimitPolicyEditDisplayDriver"
+msgid "General"
+msgstr ""
+
+#: Drivers/RateLimitPolicyEditDisplayDriver.cs
+msgctxt "OrchardCore.RateLimits.Drivers.RateLimitPolicyEditDisplayDriver"
+msgid "Limiters"
+msgstr ""
+
+#: Drivers/RateLimitPolicyEditDisplayDriver.cs
+msgctxt "OrchardCore.RateLimits.Drivers.RateLimitPolicyEditDisplayDriver"
+msgid "Target"
+msgstr ""
+
+#: Drivers/SlidingWindowRateLimiterDisplayDriver.cs
+msgctxt "OrchardCore.RateLimits.Drivers.SlidingWindowRateLimiterDisplayDriver"
+msgid "Limits"
+msgstr ""
 
 #: Drivers/SlidingWindowRateLimiterDisplayDriver.cs
 msgctxt "OrchardCore.RateLimits.Drivers.SlidingWindowRateLimiterDisplayDriver"
@@ -228,6 +258,11 @@ msgstr "每个窗口的分段数必须大于零。"
 msgctxt "OrchardCore.RateLimits.Drivers.SlidingWindowRateLimiterDisplayDriver"
 msgid "Window must be greater than zero."
 msgstr "窗口时长必须大于零。"
+
+#: Drivers/TokenBucketRateLimiterDisplayDriver.cs
+msgctxt "OrchardCore.RateLimits.Drivers.TokenBucketRateLimiterDisplayDriver"
+msgid "Limits"
+msgstr ""
 
 #: Drivers/TokenBucketRateLimiterDisplayDriver.cs
 msgctxt "OrchardCore.RateLimits.Drivers.TokenBucketRateLimiterDisplayDriver"
@@ -349,16 +384,6 @@ msgstr "保存并继续"
 
 #: Views/Admin/Edit.cshtml
 msgctxt "OrchardCore.RateLimits.Views.Admin.Edit"
-msgid "Add Limiter"
-msgstr "添加限流器"
-
-#: Views/Admin/Edit.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.Edit"
-msgid "Add one or more limiters before enabling this policy."
-msgstr "启用此策略前，请添加一个或多个限流器。"
-
-#: Views/Admin/Edit.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.Edit"
 msgid "Available Limiter Types"
 msgstr "可用限流器类型"
 
@@ -371,11 +396,6 @@ msgstr "取消"
 msgctxt "OrchardCore.RateLimits.Views.Admin.Edit"
 msgid "Edit Rate Limit Policy"
 msgstr "编辑速率限制策略"
-
-#: Views/Admin/Edit.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.Edit"
-msgid "Limiters"
-msgstr "限流器"
 
 #: Views/Admin/Edit.cshtml
 msgctxt "OrchardCore.RateLimits.Views.Admin.Edit"
@@ -479,71 +499,6 @@ msgctxt "OrchardCore.RateLimits.Views.Admin.Index"
 msgid "{0} limiter"
 msgid_plural "{0} limiters"
 msgstr[0] "{0} 个限流器"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "Choose a group declared on one or more endpoints with the RateLimitGroup attribute or WithRateLimitGroups()."
-msgstr "选择由一个或多个终结点通过 RateLimitGroup 属性或 WithRateLimitGroups() 声明的分组。"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "Description"
-msgstr "描述"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "Global applies everywhere, Endpoint matches a request path prefix, and Group matches endpoints assigned to a named rate-limit group."
-msgstr "全局适用于所有请求；终结点匹配请求路径前缀；分组匹配已分配到指定速率限制分组的终结点。"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "Matches requests that start with this path, for example '/api/' or '/users/login'."
-msgstr "匹配以此前路径开头的请求，例如 '/api/' 或 '/users/login'。"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "Optionally describe what this policy is intended to protect."
-msgstr "可以描述此策略用于保护的对象。"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "Policy name"
-msgstr "策略名称"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "Policy type"
-msgstr "策略类型"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "Rate-limit group"
-msgstr "速率限制分组"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "Request path"
-msgstr "请求路径"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "The group target is read-only while this policy is enabled. Disable it first to choose a different group."
-msgstr "策略启用期间，分组目标为只读。请先禁用策略，再选择其他分组。"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "The policy type is read-only while this policy is enabled. Disable it first to retarget the policy."
-msgstr "策略启用期间，策略类型为只读。请先禁用策略，再重新设置策略目标。"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "The request path is read-only while this policy is enabled. Disable it first to change endpoint targeting."
-msgstr "策略启用期间，请求路径为只读。请先禁用策略，再更改终结点目标。"
-
-#: Views/Admin/RateLimitPolicy.Fields.cshtml
-msgctxt "OrchardCore.RateLimits.Views.Admin.RateLimitPolicy.Fields"
-msgid "Use a unique name to identify this tenant policy."
-msgstr "使用唯一名称来标识此租户策略。"
 
 #: Views/ConcurrencyRateLimiter.Edit.cshtml
 msgctxt "OrchardCore.RateLimits.Views.ConcurrencyRateLimiter.Edit"
@@ -824,6 +779,81 @@ msgstr "匹配属于“{0}”分组的终结点。"
 msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicy.Description.SummaryAdmin"
 msgid "Matches requests starting with '{0}'."
 msgstr "匹配以“{0}”开头的请求。"
+
+#: Views/RateLimitPolicyGeneral.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyGeneral.Edit"
+msgid "Description"
+msgstr ""
+
+#: Views/RateLimitPolicyGeneral.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyGeneral.Edit"
+msgid "Optionally describe what this policy is intended to protect."
+msgstr ""
+
+#: Views/RateLimitPolicyGeneral.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyGeneral.Edit"
+msgid "Policy name"
+msgstr ""
+
+#: Views/RateLimitPolicyGeneral.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyGeneral.Edit"
+msgid "Use a unique name to identify this tenant policy."
+msgstr ""
+
+#: Views/RateLimitPolicyLimiters.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyLimiters.Edit"
+msgid "Add Limiter"
+msgstr ""
+
+#: Views/RateLimitPolicyLimiters.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyLimiters.Edit"
+msgid "Add one or more limiters before enabling this policy."
+msgstr ""
+
+#: Views/RateLimitPolicyTarget.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyTarget.Edit"
+msgid "Choose a group declared on one or more endpoints with the RateLimitGroup attribute or WithRateLimitGroups()."
+msgstr ""
+
+#: Views/RateLimitPolicyTarget.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyTarget.Edit"
+msgid "Global applies everywhere, Endpoint matches a request path prefix, and Group matches endpoints assigned to a named rate-limit group."
+msgstr ""
+
+#: Views/RateLimitPolicyTarget.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyTarget.Edit"
+msgid "Matches requests that start with this path, for example '/api/' or '/users/login'."
+msgstr ""
+
+#: Views/RateLimitPolicyTarget.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyTarget.Edit"
+msgid "Policy type"
+msgstr ""
+
+#: Views/RateLimitPolicyTarget.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyTarget.Edit"
+msgid "Rate-limit group"
+msgstr ""
+
+#: Views/RateLimitPolicyTarget.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyTarget.Edit"
+msgid "Request path"
+msgstr ""
+
+#: Views/RateLimitPolicyTarget.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyTarget.Edit"
+msgid "The group target is read-only while this policy is enabled. Disable it first to choose a different group."
+msgstr ""
+
+#: Views/RateLimitPolicyTarget.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyTarget.Edit"
+msgid "The policy type is read-only while this policy is enabled. Disable it first to retarget the policy."
+msgstr ""
+
+#: Views/RateLimitPolicyTarget.Edit.cshtml
+msgctxt "OrchardCore.RateLimits.Views.RateLimitPolicyTarget.Edit"
+msgid "The request path is read-only while this policy is enabled. Disable it first to change endpoint targeting."
+msgstr ""
 
 #: Views/RateLimitsToolbar.cshtml
 msgctxt "OrchardCore.RateLimits.Views.RateLimitsToolbar"
