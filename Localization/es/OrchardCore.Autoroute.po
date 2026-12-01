@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 706\n"
 "Language-Team: Spanish\n"
 "Language: es_ES\n"
-"PO-Revision-Date: 2026-11-26 11:57\n"
+"PO-Revision-Date: 2026-12-01 23:14\n"
 
 #: Drivers/AutoroutePartDisplayDriver.cs
 msgctxt "OrchardCore.Autoroute.Drivers.AutoroutePartDisplayDriver"
@@ -64,12 +64,22 @@ msgctxt "OrchardCore.Autoroute.Models.AutoroutePartExtensions"
 msgid "Your permalink is too long. The permalink can only be up to {0} characters."
 msgstr "Su permalink es demasiado largo. El permalink puede tener {0} como máximo."
 
+#: Settings/AutoroutePartSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Autoroute.Settings.AutoroutePartSettingsDisplayDriver"
+msgid "Contained items"
+msgstr ""
+
 #. Format arguments: {0}: string.Join(" ", errors)
 #: Settings/AutoroutePartSettingsDisplayDriver.cs
 #, csharp-format
 msgctxt "OrchardCore.Autoroute.Settings.AutoroutePartSettingsDisplayDriver"
 msgid "Pattern doesn't contain a valid Liquid expression. Details: {0}"
 msgstr "El patrón no contiene una expresión Liquid válida. Detalles: {0}"
+
+#: Settings/AutoroutePartSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Autoroute.Settings.AutoroutePartSettingsDisplayDriver"
+msgid "Settings"
+msgstr ""
 
 #: Views/AutoroutePart.Edit.cshtml
 msgctxt "OrchardCore.Autoroute.Views.AutoroutePart.Edit"
@@ -148,16 +158,6 @@ msgstr ""
 
 #: Views/AutoroutePartSettings.Edit.cshtml
 msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
-msgid "Allow absolute path"
-msgstr "Permitir ruta absoluta"
-
-#: Views/AutoroutePartSettings.Edit.cshtml
-msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
-msgid "Allow contained item routing"
-msgstr "Permitir enrutamiento del elemento contenido"
-
-#: Views/AutoroutePartSettings.Edit.cshtml
-msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
 msgid "Allow custom path"
 msgstr "Permitir ruta personalizada"
 
@@ -183,21 +183,6 @@ msgstr "Marca para permitir que los elementos de contenido de este tipo de conte
 
 #: Views/AutoroutePartSettings.Edit.cshtml
 msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
-msgid "Check to allow this part to apply routes to child content items. This setting must be applied to the child content item."
-msgstr "Marcar para permitir a los usuarios habilitar la ruta de elementos de contenido secundarios. Esta configuración debe aplicarse al elemento de contenido padre."
-
-#: Views/AutoroutePartSettings.Edit.cshtml
-msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
-msgid "Check to allow users to enable absolute paths for child content items. When disabled the path is relative to the parents path."
-msgstr "Marcar para permitir a los usuarios habilitar rutas absolutas para elementos de contenido secundario. Cuando se deshabilita la ruta es relativa a la ruta padre."
-
-#: Views/AutoroutePartSettings.Edit.cshtml
-msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
-msgid "Check to allow users to enable routing of child content items. This setting must be applied to the parent content item."
-msgstr "Marcar para permitir a los usuarios habilitar la ruta de elementos de contenido secundarios. Esta configuración debe aplicarse al elemento de contenido padre."
-
-#: Views/AutoroutePartSettings.Edit.cshtml
-msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
 msgid "Check to allow users to refresh the path once a content item is already published."
 msgstr "Marcar para permitir a los usuarios refrescar la ruta después de que el elemento de contenido ya haya sido publicado."
 
@@ -208,23 +193,8 @@ msgstr "Marcar para permitir a los usuarios establecer una ruta personalizada. E
 
 #: Views/AutoroutePartSettings.Edit.cshtml
 msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
-msgid "Container Settings"
-msgstr "Ajustes del Contenedor"
-
-#: Views/AutoroutePartSettings.Edit.cshtml
-msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
-msgid "Manage contained item routes"
-msgstr "Administrar rutas de artículos contenidas"
-
-#: Views/AutoroutePartSettings.Edit.cshtml
-msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
 msgid "Pattern"
 msgstr "Patrón"
-
-#: Views/AutoroutePartSettings.Edit.cshtml
-msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
-msgid "Settings for parent or child content items."
-msgstr "Configuración de elementos de contenido padre o secundario."
 
 #: Views/AutoroutePartSettings.Edit.cshtml
 msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
@@ -236,13 +206,48 @@ msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
 msgid "The pattern used to render the custom url of this content type. With Liquid support."
 msgstr "El patrón utilizado para representar la url personalizada de este tipo de contenido. Con soporte líquido."
 
-#: Views/AutoroutePartSettings.Edit.cshtml
-msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
-msgid "When absolute : https://mysite.com/my-child-item."
-msgstr "Cuando es relativo: https://mysite.com/my-child-item."
+#: Views/AutoroutePartSettingsContainer.Edit.cshtml
+msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettingsContainer.Edit"
+msgid "Allow absolute path"
+msgstr ""
 
-#: Views/AutoroutePartSettings.Edit.cshtml
-msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettings.Edit"
+#: Views/AutoroutePartSettingsContainer.Edit.cshtml
+msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettingsContainer.Edit"
+msgid "Allow contained item routing"
+msgstr ""
+
+#: Views/AutoroutePartSettingsContainer.Edit.cshtml
+msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettingsContainer.Edit"
+msgid "Check to allow this part to apply routes to child content items. This setting must be applied to the child content item."
+msgstr ""
+
+#: Views/AutoroutePartSettingsContainer.Edit.cshtml
+msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettingsContainer.Edit"
+msgid "Check to allow users to enable absolute paths for child content items. When disabled the path is relative to the parents path."
+msgstr ""
+
+#: Views/AutoroutePartSettingsContainer.Edit.cshtml
+msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettingsContainer.Edit"
+msgid "Check to allow users to enable routing of child content items. This setting must be applied to the parent content item."
+msgstr ""
+
+#: Views/AutoroutePartSettingsContainer.Edit.cshtml
+msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettingsContainer.Edit"
+msgid "Manage contained item routes"
+msgstr ""
+
+#: Views/AutoroutePartSettingsContainer.Edit.cshtml
+msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettingsContainer.Edit"
+msgid "Settings for parent or child content items."
+msgstr ""
+
+#: Views/AutoroutePartSettingsContainer.Edit.cshtml
+msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettingsContainer.Edit"
+msgid "When absolute : https://mysite.com/my-child-item."
+msgstr ""
+
+#: Views/AutoroutePartSettingsContainer.Edit.cshtml
+msgctxt "OrchardCore.Autoroute.Views.AutoroutePartSettingsContainer.Edit"
 msgid "When relative : https://mysite.com/my-parent/my-child-item."
-msgstr "Cuando es relativo: https://mysite.com/my-parent/my-child-item."
+msgstr ""
 
