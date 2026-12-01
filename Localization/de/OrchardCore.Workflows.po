@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 844\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
-"PO-Revision-Date: 2026-11-27 13:19\n"
+"PO-Revision-Date: 2026-12-01 23:33\n"
 
 #: Activities/CommitTransactionTask.cs
 msgctxt "OrchardCore.Workflows.Activities.CommitTransactionTask"
@@ -508,12 +508,22 @@ msgctxt "OrchardCore.Workflows.Controllers.WorkflowTypeController"
 msgid "Workflow {0} deleted"
 msgstr "Workflow {0} gelöscht"
 
+#: Deployment/AllWorkflowTypeDeploymentStepDriver.cs
+msgctxt "OrchardCore.Workflows.Deployment.AllWorkflowTypeDeploymentStepDriver"
+msgid "Workflows"
+msgstr ""
+
 #. Format arguments: {0}: ActivityRetryPolicy.MaxRetriesLimit
 #: Drivers/ActivityRetryPolicyDisplayDriver.cs
 #, csharp-format
 msgctxt "OrchardCore.Workflows.Drivers.ActivityRetryPolicyDisplayDriver"
 msgid "Retries must be between 0 and {0}."
 msgstr "Die Anzahl der Wiederholungsversuche muss zwischen 0 und {0} liegen."
+
+#: Drivers/ActivityRetryPolicyDisplayDriver.cs
+msgctxt "OrchardCore.Workflows.Drivers.ActivityRetryPolicyDisplayDriver"
+msgid "Retry policy"
+msgstr ""
 
 #. Format arguments: {0}: ActivityRetryPolicy.MaxDelay.TotalSeconds
 #: Drivers/ActivityRetryPolicyDisplayDriver.cs
@@ -588,6 +598,36 @@ msgstr "Wert"
 msgctxt "OrchardCore.Workflows.Drivers.WhileLoopTaskDisplayDriver"
 msgid "Condition"
 msgstr "Bedingung"
+
+#: Drivers/WorkflowTypePropertiesDisplayDriver.cs
+msgctxt "OrchardCore.Workflows.Drivers.WorkflowTypePropertiesDisplayDriver"
+msgid "Advanced"
+msgstr ""
+
+#: Drivers/WorkflowTypePropertiesDisplayDriver.cs
+msgctxt "OrchardCore.Workflows.Drivers.WorkflowTypePropertiesDisplayDriver"
+msgid "Execution"
+msgstr ""
+
+#: Drivers/WorkflowTypePropertiesDisplayDriver.cs
+msgctxt "OrchardCore.Workflows.Drivers.WorkflowTypePropertiesDisplayDriver"
+msgid "General"
+msgstr ""
+
+#: Drivers/WorkflowTypePropertiesDisplayDriver.cs
+msgctxt "OrchardCore.Workflows.Drivers.WorkflowTypePropertiesDisplayDriver"
+msgid "History"
+msgstr ""
+
+#: Drivers/WorkflowTypePropertiesDisplayDriver.cs
+msgctxt "OrchardCore.Workflows.Drivers.WorkflowTypePropertiesDisplayDriver"
+msgid "Locking"
+msgstr ""
+
+#: Drivers/WorkflowTypePropertiesDisplayDriver.cs
+msgctxt "OrchardCore.Workflows.Drivers.WorkflowTypePropertiesDisplayDriver"
+msgid "Properties"
+msgstr ""
 
 #: Events/StartedByWorkflowEvent.cs
 msgctxt "OrchardCore.Workflows.Events.StartedByWorkflowEvent"
@@ -1311,6 +1351,11 @@ msgstr "Wartend"
 msgctxt "OrchardCore.Workflows.Services.WorkflowsDesignerJSLocalizer"
 msgid "Body"
 msgstr "Inhalt"
+
+#: Services/WorkflowsDesignerJSLocalizer.cs
+msgctxt "OrchardCore.Workflows.Services.WorkflowsDesignerJSLocalizer"
+msgid "Breadcrumb"
+msgstr ""
 
 #: Services/WorkflowsDesignerJSLocalizer.cs
 msgctxt "OrchardCore.Workflows.Services.WorkflowsDesignerJSLocalizer"
@@ -2859,6 +2904,16 @@ msgctxt "OrchardCore.Workflows.Trimming.AdminMenu"
 msgid "Workflow Trimming"
 msgstr "Workflow-Abschneidung"
 
+#: Trimming/Drivers/WorkflowTrimmingDisplayDriver.cs
+msgctxt "OrchardCore.Workflows.Trimming.Drivers.WorkflowTrimmingDisplayDriver"
+msgid "Background task"
+msgstr ""
+
+#: Trimming/Drivers/WorkflowTrimmingDisplayDriver.cs
+msgctxt "OrchardCore.Workflows.Trimming.Drivers.WorkflowTrimmingDisplayDriver"
+msgid "Retention"
+msgstr ""
+
 #: UserTasks/Activities/UserTaskEvent.cs
 msgctxt "OrchardCore.Workflows.UserTasks.Activities.UserTaskEvent"
 msgid "The action the user chose."
@@ -2969,6 +3024,11 @@ msgctxt "OrchardCore.Workflows.Views.Activity.Design"
 msgid "Startup event"
 msgstr "Startereignis"
 
+#: Views/Activity.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Activity.Edit"
+msgid "General"
+msgstr ""
+
 #: Views/Activity.Thumbnail.cshtml
 msgctxt "OrchardCore.Workflows.Views.Activity.Thumbnail"
 msgid "Add"
@@ -3051,11 +3111,6 @@ msgctxt "OrchardCore.Workflows.Views.ActivityRetryPolicy.Edit"
 msgid "Twice as long each time"
 msgstr "Jedes Mal doppelt so lang"
 
-#: Views/ActivityRetryPolicy.Edit.cshtml
-msgctxt "OrchardCore.Workflows.Views.ActivityRetryPolicy.Edit"
-msgid "When it fails"
-msgstr "Bei einem Fehler"
-
 #: Views/Content.UserTaskButton.cshtml
 msgctxt "OrchardCore.Workflows.Views.Content.UserTaskButton"
 msgid "Toggle Dropdown"
@@ -3075,6 +3130,11 @@ msgstr "und veröffentlichen"
 msgctxt "OrchardCore.Workflows.Views.Content.UserTaskButton"
 msgid "and Save"
 msgstr "und speichern"
+
+#: Views/Items/AllWorkflowTypeDeploymentStep.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.AllWorkflowTypeDeploymentStep.Fields.Edit"
+msgid "Adds all the workflows to the plan."
+msgstr ""
 
 #: Views/Items/AllWorkflowTypeDeploymentStep.Fields.Summary.cshtml
 msgctxt "OrchardCore.Workflows.Views.Items.AllWorkflowTypeDeploymentStep.Fields.Summary"
@@ -4407,131 +4467,6 @@ msgctxt "OrchardCore.Workflows.Views.Workflow.Index"
 msgid "selected"
 msgstr "ausgewählt"
 
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Any number"
-msgstr "Beliebige Anzahl"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Check to automatically delete workflows that have completed successfully. Leave unchecked to maintain a history of executed workflows."
-msgstr "Aktivieren Sie diese Option, um erfolgreich abgeschlossene Workflows automatisch zu l?schen. Lassen Sie sie deaktiviert, um einen Verlauf der ausgef?hrten Workflows zu behalten."
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Check to fault an instance at the activity whose script failed, so it can be retried. Leave unchecked to go on with what the script fell back to; the error shows on the instance's page."
-msgstr "Aktivieren Sie diese Option, um eine Instanz bei der Aktivit?t anzuhalten, deren Skript fehlgeschlagen ist, damit sie erneut gestartet werden kann. Lassen Sie sie deaktiviert, um mit dem Ersatzwert des Skripts fortzufahren; der Fehler wird auf der Seite der Instanz angezeigt."
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Check to let other workflows run this one with the Execute Workflow task. Its variables marked as inputs and outputs are what they pass and get back."
-msgstr "Aktivieren Sie diese Option, damit andere Workflows diesen Workflow mit der Aufgabe ?Workflow ausf?hren? ausf?hren k?nnen. Dabei ?bergeben sie die als Eingaben markierten Variablen und erhalten die als Ausgaben markierten Variablen zur?ck."
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Check to record, in the journal of each instance, the expressions each activity evaluated, the outputs it set, the variables it changed and its last result, to see what a run did. Values can be large or sensitive (personal data, keys), so leave it unchecked when they shouldn't be stored."
-msgstr "Aktivieren Sie diese Option, um im Protokoll jeder Instanz die ausgewerteten Ausdr?cke, festgelegten Ausgaben, ge?nderten Variablen und das letzte Ergebnis jeder Aktivit?t aufzuzeichnen. So l?sst sich nachvollziehen, was bei einer Ausf?hrung geschah. Werte k?nnen umfangreich oder vertraulich sein (personenbezogene Daten, Schl?ssel); lassen Sie die Option daher deaktiviert, wenn sie nicht gespeichert werden sollen."
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Delete successfully completed workflows"
-msgstr "Erfolgreich abgeschlossene Workflows l?schen"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Enabled"
-msgstr "Aktiviert"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Fault the workflow on script errors"
-msgstr "Workflow bei Skriptfehlern in Fehlerzustand versetzen"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Follow every transition"
-msgstr "Allen ?berg?ngen folgen"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Follow every transition to run several branches from one outcome without a Fork activity. With the first transition only, the other transitions of an outcome are ignored."
-msgstr "Folgen Sie allen ?berg?ngen, um mehrere Zweige aus einem Ergebnis ohne eine Fork-Aktivit?t auszuf?hren. Wenn nur dem ersten ?bergang gefolgt wird, werden die ?brigen ?berg?nge eines Ergebnisses ignoriert."
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Follow the first transition only"
-msgstr "Nur dem ersten ?bergang folgen"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Instances at a time"
-msgstr "Instanzen gleichzeitig"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Lock expiration (ms)"
-msgstr "Ablaufzeit der Sperre (ms)"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Lock timeout (ms)"
-msgstr "Sperrzeitlimit (ms)"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Name"
-msgstr ""
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "One at a time"
-msgstr "Eine gleichzeitig"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "One per correlated item"
-msgstr "Eine pro zugeordnetem Element"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Outcomes with several transitions"
-msgstr "Ergebnisse mit mehreren ?berg?ngen"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Record activity data"
-msgstr "Aktivit?tsdaten aufzeichnen"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "The expiration in milliseconds of the lock acquired before resuming a workflow instance of this type atomically. Leave it to zero to not use any locking."
-msgstr "Ablaufzeit in Millisekunden der Sperre, die vor dem atomaren Fortsetzen einer Workflow-Instanz dieses Typs erworben wird. Lassen Sie den Wert auf null, wenn keine Sperre verwendet werden soll."
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "The name of the workflow."
-msgstr "Der Name des Workflows."
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "The timeout in milliseconds to acquire a lock before resuming a given workflow instance of this type atomically. Leave it to zero to not use any locking."
-msgstr "Zeitlimit in Millisekunden zum Erwerben einer Sperre vor dem atomaren Fortsetzen einer Workflow-Instanz dieses Typs. Lassen Sie den Wert auf null, wenn keine Sperre verwendet werden soll."
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Uncheck to prevent workflows of this type from being executed."
-msgstr "Deaktivieren Sie diese Option, um die Ausf?hrung von Workflows dieses Typs zu verhindern."
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "Usable as an activity"
-msgstr "Als Aktivit?t verwendbar"
-
-#: Views/WorkflowDesigner/WorkflowDesignerSettings.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowDesigner.WorkflowDesignerSettings"
-msgid "With one at a time, an event doesn't start an instance while another instance waits. With one per correlated item, it doesn't start one while an instance for the same item waits, such as the same content item or user, when the event starting it has a correlation id."
-msgstr "Bei der Einstellung ?Eine gleichzeitig? startet ein Ereignis keine Instanz, solange eine andere Instanz wartet. Bei ?Eine pro zugeordnetem Element? startet es keine Instanz, solange eine Instanz f?r dasselbe Element wartet, etwa dasselbe Inhaltselement oder denselben Benutzer, sofern das ausl?sende Ereignis eine Korrelations-ID hat."
-
 #: Views/WorkflowEntry.Buttons.SummaryAdmin.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowEntry.Buttons.SummaryAdmin"
 msgid "Are you sure you want to delete this workflow instance?"
@@ -4647,11 +4582,6 @@ msgstr "Abgebrochen"
 
 #: Views/WorkflowTrimming.Fields.Edit.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowTrimming.Fields.Edit"
-msgid "Disable"
-msgstr "Deaktivieren"
-
-#: Views/WorkflowTrimming.Fields.Edit.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowTrimming.Fields.Edit"
 msgid "Executing"
 msgstr "Wird ausgeführt"
 
@@ -4674,16 +4604,6 @@ msgstr "Angehalten"
 msgctxt "OrchardCore.Workflows.Views.WorkflowTrimming.Fields.Edit"
 msgid "Idle"
 msgstr "Leerlauf"
-
-#: Views/WorkflowTrimming.Fields.Edit.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowTrimming.Fields.Edit"
-msgid "Last run"
-msgstr "Letzte Ausführung"
-
-#: Views/WorkflowTrimming.Fields.Edit.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowTrimming.Fields.Edit"
-msgid "Never"
-msgstr "Niemals"
 
 #: Views/WorkflowTrimming.Fields.Edit.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowTrimming.Fields.Edit"
@@ -4714,33 +4634,38 @@ msgstr "Statuswerte"
 
 #: Views/WorkflowTrimming.Fields.Edit.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowTrimming.Fields.Edit"
-msgid "The last time the background trimming task was run."
-msgstr "Der Zeitpunkt, zu welchem die Hintergrundschnittaufgabe zuletzt ausgeführt wurde."
-
-#: Views/WorkflowTrimming.Fields.Edit.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowTrimming.Fields.Edit"
 msgid "The number of days a workflow instance is retained for."
 msgstr "Anzahl der Tage, für die eine Workflow-Instanz beibehalten wird."
-
-#: Views/WorkflowTrimming.Fields.Edit.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowTrimming.Fields.Edit"
-msgid "Whether the task is disabled."
-msgstr "Ob die Aufgabe deaktiviert ist."
 
 #: Views/WorkflowTrimming.Fields.Edit.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowTrimming.Fields.Edit"
 msgid "Workflows with the selected statuses will be trimmed."
 msgstr "Workflows mit den ausgewählten Statuswerten werden bereinigt."
 
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Advanced"
-msgstr "Erweitert"
+#: Views/WorkflowTrimmingTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTrimmingTask.Fields.Edit"
+msgid "Disable"
+msgstr ""
 
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Any number"
-msgstr "Beliebige Anzahl"
+#: Views/WorkflowTrimmingTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTrimmingTask.Fields.Edit"
+msgid "Last run"
+msgstr ""
+
+#: Views/WorkflowTrimmingTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTrimmingTask.Fields.Edit"
+msgid "Never"
+msgstr ""
+
+#: Views/WorkflowTrimmingTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTrimmingTask.Fields.Edit"
+msgid "The last time the background trimming task was run."
+msgstr ""
+
+#: Views/WorkflowTrimmingTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTrimmingTask.Fields.Edit"
+msgid "Whether the task is disabled."
+msgstr ""
 
 #: Views/WorkflowType/Clone.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
@@ -4749,63 +4674,8 @@ msgstr "Abbrechen"
 
 #: Views/WorkflowType/Clone.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Check to automatically delete workflows that have completed successfully. Leave unchecked to maintain a history of executed workflows."
-msgstr "Aktivieren Sie diese Option, um erfolgreich abgeschlossene Workflows automatisch zu l?schen. Lassen Sie sie deaktiviert, um einen Verlauf der ausgef?hrten Workflows zu behalten."
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Check to fault an instance at the activity whose script failed, so it can be retried. Leave unchecked to go on with what the script fell back to; the error shows on the instance's page."
-msgstr "Aktivieren Sie diese Option, um eine Instanz bei der Aktivit?t anzuhalten, deren Skript fehlgeschlagen ist, damit sie erneut gestartet werden kann. Lassen Sie sie deaktiviert, um mit dem Ersatzwert des Skripts fortzufahren; der Fehler wird auf der Seite der Instanz angezeigt."
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Check to let other workflows run this one with the Execute Workflow task. Its variables marked as inputs and outputs are what they pass and get back."
-msgstr "Aktivieren Sie diese Option, damit andere Workflows diesen Workflow mit der Aufgabe ?Workflow ausf?hren? ausf?hren k?nnen. Dabei ?bergeben sie die als Eingaben markierten Variablen und erhalten die als Ausgaben markierten Variablen zur?ck."
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Check to record, in the journal of each instance, the expressions each activity evaluated, the outputs it set, the variables it changed and its last result, to see what a run did. Values can be large or sensitive (personal data, keys), so leave it unchecked when they shouldn't be stored."
-msgstr "Aktivieren Sie diese Option, um im Protokoll jeder Instanz die ausgewerteten Ausdr?cke, festgelegten Ausgaben, ge?nderten Variablen und das letzte Ergebnis jeder Aktivit?t aufzuzeichnen. So l?sst sich nachvollziehen, was bei einer Ausf?hrung geschah. Werte k?nnen umfangreich oder vertraulich sein (personenbezogene Daten, Schl?ssel); lassen Sie die Option daher deaktiviert, wenn sie nicht gespeichert werden sollen."
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
 msgid "Clone Workflow"
 msgstr "Workflow klonen"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Delete successfully completed workflows"
-msgstr "Erfolgreich abgeschlossene Workflows l?schen"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Enabled"
-msgstr "Aktiviert"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Fault the workflow on script errors"
-msgstr "Workflow bei Skriptfehlern in Fehlerzustand versetzen"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Follow every transition"
-msgstr "Allen ?berg?ngen folgen"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Follow every transition to run several branches from one outcome without a Fork activity. With the first transition only, the other transitions of an outcome are ignored."
-msgstr "Folgen Sie allen ?berg?ngen, um mehrere Zweige aus einem Ergebnis ohne eine Fork-Aktivit?t auszuf?hren. Wenn nur dem ersten ?bergang gefolgt wird, werden die ?brigen ?berg?nge eines Ergebnisses ignoriert."
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Follow the first transition only"
-msgstr "Nur dem ersten ?bergang folgen"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Instances at a time"
-msgstr "Instanzen gleichzeitig"
 
 #: Views/WorkflowType/Clone.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
@@ -4819,78 +4689,8 @@ msgstr "Ung?ltiger Wert f?r das Sperrzeitlimit auf der Registerkarte ?Erweitert?
 
 #: Views/WorkflowType/Clone.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Lock expiration (ms)"
-msgstr "Ablaufzeit der Sperre (ms)"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Lock timeout (ms)"
-msgstr "Sperrzeitlimit (ms)"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Name"
-msgstr ""
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "One at a time"
-msgstr "Eine gleichzeitig"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "One per correlated item"
-msgstr "Eine pro zugeordnetem Element"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Outcomes with several transitions"
-msgstr "Ergebnisse mit mehreren Übergängen"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Properties"
-msgstr "Eigenschaften"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Record activity data"
-msgstr "Aktivitätsdaten aufzeichnen"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
 msgid "Save"
 msgstr "Speichern"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "The expiration in milliseconds of the lock acquired before resuming a workflow instance of this type atomically. Leave it to zero to not use any locking."
-msgstr "Die Gültigkeitsdauer in Millisekunden der Sperre, die vor der atomaren Fortsetzung einer Workflowinstanz dieses Typs erworben wird. Lassen Sie den Wert auf 0, um keine Sperre zu verwenden."
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "The name of the workflow."
-msgstr "Der Name des Workflows."
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "The timeout in milliseconds to acquire a lock before resuming a given workflow instance of this type atomically. Leave it to zero to not use any locking."
-msgstr "Zeitlimit in Millisekunden für das Erwerben einer Sperre vor der atomaren Fortsetzung einer bestimmten Workflowinstanz dieses Typs. Lassen Sie den Wert auf 0, um keine Sperre zu verwenden."
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Uncheck to prevent workflows of this type from being executed."
-msgstr "Deaktivieren Sie diese Option, um die Ausführung von Workflows dieses Typs zu verhindern."
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "Usable as an activity"
-msgstr "Als Aktivität verwendbar"
-
-#: Views/WorkflowType/Clone.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
-msgid "With one at a time, an event doesn't start an instance while another instance waits. With one per correlated item, it doesn't start one while an instance for the same item waits, such as the same content item or user, when the event starting it has a correlation id."
-msgstr "Bei „Eine Instanz gleichzeitig“ startet ein Ereignis keine Instanz, solange eine andere Instanz wartet. Bei „Eine Instanz pro korreliertem Element“ startet es keine Instanz, solange eine Instanz für dasselbe Element wartet, z. B. für dasselbe Inhaltselement oder denselben Benutzer, sofern das auslösende Ereignis eine Korrelations-ID hat."
 
 #: Views/WorkflowType/Clone.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowType.Clone"
@@ -4909,33 +4709,8 @@ msgstr ""
 
 #: Views/WorkflowType/Create.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Any number"
-msgstr "Beliebig viele"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
 msgid "Cancel"
 msgstr "Abbrechen"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Check to automatically delete workflows that have completed successfully. Leave unchecked to maintain a history of executed workflows."
-msgstr "Aktivieren Sie diese Option, um erfolgreich abgeschlossene Workflows automatisch zu löschen. Lassen Sie sie deaktiviert, um einen Verlauf der ausgeführten Workflows zu erhalten."
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Check to fault an instance at the activity whose script failed, so it can be retried. Leave unchecked to go on with what the script fell back to; the error shows on the instance's page."
-msgstr "Aktivieren Sie diese Option, um eine Instanz bei der Aktivität in einen Fehlerzustand zu versetzen, deren Skript fehlgeschlagen ist, sodass ein erneuter Versuch möglich ist. Lassen Sie sie deaktiviert, um mit dem Fallback des Skripts fortzufahren; der Fehler wird auf der Seite der Instanz angezeigt."
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Check to let other workflows run this one with the Execute Workflow task. Its variables marked as inputs and outputs are what they pass and get back."
-msgstr "Aktivieren Sie diese Option, damit andere Workflows diesen Workflow mit der Aufgabe „Workflow ausführen“ ausführen können. Die als Eingaben und Ausgaben markierten Variablen werden dabei übergeben und zurückgegeben."
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Check to record, in the journal of each instance, the expressions each activity evaluated, the outputs it set, the variables it changed and its last result, to see what a run did. Values can be large or sensitive (personal data, keys), so leave it unchecked when they shouldn't be stored."
-msgstr "Aktivieren Sie diese Option, um im Journal jeder Instanz die von den Aktivitäten ausgewerteten Ausdrücke, festgelegten Ausgaben, geänderten Variablen und das jeweils letzte Ergebnis aufzuzeichnen, damit nachvollziehbar ist, was bei einer Ausführung geschah. Die Werte können umfangreich oder vertraulich sein (personenbezogene Daten, Schlüssel). Lassen Sie die Option daher deaktiviert, wenn sie nicht gespeichert werden sollen."
 
 #: Views/WorkflowType/Create.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
@@ -4946,116 +4721,6 @@ msgstr "Workflow erstellen"
 msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
 msgid "Create and open the designer"
 msgstr "Erstellen und den Designer öffnen"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Delete successfully completed workflows"
-msgstr "Erfolgreich abgeschlossene Workflows löschen"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Enabled"
-msgstr "Aktiviert"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Fault the workflow on script errors"
-msgstr "Workflow bei Skriptfehlern in einen Fehlerzustand versetzen"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Follow every transition"
-msgstr "Allen Übergängen folgen"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Follow every transition to run several branches from one outcome without a Fork activity. With the first transition only, the other transitions of an outcome are ignored."
-msgstr "Folgen Sie allen Übergängen, um mehrere Zweige aus einem Ergebnis ohne Fork-Aktivität auszuführen. Wenn nur dem ersten Übergang gefolgt wird, werden die übrigen Übergänge eines Ergebnisses ignoriert."
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Follow the first transition only"
-msgstr "Nur dem ersten Übergang folgen"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Instances at a time"
-msgstr "Instanzen gleichzeitig"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Lock expiration (ms)"
-msgstr "Ablaufzeit der Sperre (ms)"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Lock timeout (ms)"
-msgstr "Zeitlimit für die Sperre (ms)"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "More settings"
-msgstr "Weitere Einstellungen"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Name"
-msgstr ""
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "One at a time"
-msgstr "Eine Instanz gleichzeitig"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "One per correlated item"
-msgstr "Eine Instanz pro korreliertem Element"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Outcomes with several transitions"
-msgstr "Ergebnisse mit mehreren Übergängen"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Record activity data"
-msgstr "Aktivitätsdaten aufzeichnen"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "The defaults suit most workflows. You can change these settings later, on the designer's Workflow tab."
-msgstr "Die Standardeinstellungen eignen sich für die meisten Workflows. Sie können diese Einstellungen später auf der Registerkarte „Workflow“ des Designers ändern."
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "The expiration in milliseconds of the lock acquired before resuming a workflow instance of this type atomically. Leave it to zero to not use any locking."
-msgstr "Die Gültigkeitsdauer in Millisekunden der Sperre, die vor der atomaren Fortsetzung einer Workflowinstanz dieses Typs erworben wird. Lassen Sie den Wert auf 0, um keine Sperre zu verwenden."
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "The timeout in milliseconds to acquire a lock before resuming a given workflow instance of this type atomically. Leave it to zero to not use any locking."
-msgstr "Zeitlimit in Millisekunden für das Erwerben einer Sperre vor der atomaren Fortsetzung einer bestimmten Workflowinstanz dieses Typs. Lassen Sie den Wert auf 0, um keine Sperre zu verwenden."
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Uncheck to prevent workflows of this type from being executed."
-msgstr "Deaktivieren Sie diese Option, um die Ausführung von Workflows dieses Typs zu verhindern."
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "Usable as an activity"
-msgstr "Als Aktivität verwendbar"
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "What the workflow does, such as \"Notify the editors when an article is published\"."
-msgstr "Was der Workflow tut, z. B. „Redakteure benachrichtigen, wenn ein Artikel veröffentlicht wird“."
-
-#: Views/WorkflowType/Create.cshtml
-msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
-msgid "With one at a time, an event doesn't start an instance while another instance waits. With one per correlated item, it doesn't start one while an instance for the same item waits, such as the same content item or user, when the event starting it has a correlation id."
-msgstr "Bei „Eine Instanz gleichzeitig“ startet ein Ereignis keine Instanz, solange eine andere Instanz wartet. Bei „Eine Instanz pro korreliertem Element“ startet es keine Instanz, solange eine Instanz für dasselbe Element wartet, z. B. für dasselbe Inhaltselement oder denselben Benutzer, sofern das auslösende Ereignis eine Korrelations-ID hat."
 
 #: Views/WorkflowType/Create.cshtml
 msgctxt "OrchardCore.Workflows.Views.WorkflowType.Create"
@@ -5165,6 +4830,151 @@ msgstr "Keine Startaufgabe"
 msgctxt "OrchardCore.Workflows.Views.WorkflowTypeEntry.DefaultTags.SummaryAdmin"
 msgid "Status"
 msgstr "Status"
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Any number"
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Check to fault an instance at the activity whose script failed, so it can be retried. Leave unchecked to go on with what the script fell back to; the error shows on the instance's page."
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Check to let other workflows run this one with the Execute Workflow task. Its variables marked as inputs and outputs are what they pass and get back."
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Enabled"
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Fault the workflow on script errors"
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Follow every transition"
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Follow every transition to run several branches from one outcome without a Fork activity. With the first transition only, the other transitions of an outcome are ignored."
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Follow the first transition only"
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Instances at a time"
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "One at a time"
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "One per correlated item"
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Outcomes with several transitions"
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "The defaults suit most workflows. You can change these settings later, on the designer's Workflow tab."
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Uncheck to prevent workflows of this type from being executed."
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "Usable as an activity"
+msgstr ""
+
+#: Views/WorkflowTypeExecution.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
+msgid "With one at a time, an event doesn't start an instance while another instance waits. With one per correlated item, it doesn't start one while an instance for the same item waits, such as the same content item or user, when the event starting it has a correlation id."
+msgstr ""
+
+#: Views/WorkflowTypeGeneral.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeGeneral.Edit"
+msgid "Enabled"
+msgstr ""
+
+#: Views/WorkflowTypeGeneral.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeGeneral.Edit"
+msgid "Name"
+msgstr ""
+
+#: Views/WorkflowTypeGeneral.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeGeneral.Edit"
+msgid "The name of the workflow."
+msgstr ""
+
+#: Views/WorkflowTypeGeneral.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeGeneral.Edit"
+msgid "Uncheck to prevent workflows of this type from being executed."
+msgstr ""
+
+#: Views/WorkflowTypeGeneral.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeGeneral.Edit"
+msgid "What the workflow does, such as \"Notify the editors when an article is published\"."
+msgstr ""
+
+#: Views/WorkflowTypeHistory.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeHistory.Edit"
+msgid "Check to automatically delete workflows that have completed successfully. Leave unchecked to maintain a history of executed workflows."
+msgstr ""
+
+#: Views/WorkflowTypeHistory.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeHistory.Edit"
+msgid "Check to record, in the journal of each instance, the expressions each activity evaluated, the outputs it set, the variables it changed and its last result, to see what a run did. Values can be large or sensitive (personal data, keys), so leave it unchecked when they shouldn't be stored."
+msgstr ""
+
+#: Views/WorkflowTypeHistory.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeHistory.Edit"
+msgid "Delete successfully completed workflows"
+msgstr ""
+
+#: Views/WorkflowTypeHistory.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeHistory.Edit"
+msgid "Record activity data"
+msgstr ""
+
+#: Views/WorkflowTypeLocking.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeLocking.Edit"
+msgid "Lock expiration (ms)"
+msgstr ""
+
+#: Views/WorkflowTypeLocking.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeLocking.Edit"
+msgid "Lock timeout (ms)"
+msgstr ""
+
+#: Views/WorkflowTypeLocking.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeLocking.Edit"
+msgid "The expiration in milliseconds of the lock acquired before resuming a workflow instance of this type atomically. Leave it to zero to not use any locking."
+msgstr ""
+
+#: Views/WorkflowTypeLocking.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.WorkflowTypeLocking.Edit"
+msgid "The timeout in milliseconds to acquire a lock before resuming a given workflow instance of this type atomically. Leave it to zero to not use any locking."
+msgstr ""
 
 #: WorkflowsLocalizationSources.cs
 msgctxt "OrchardCore.Workflows.WorkflowsLocalizationSources"
