@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 794\n"
 "Language-Team: Greek\n"
 "Language: el_GR\n"
-"PO-Revision-Date: 2026-11-26 12:07\n"
+"PO-Revision-Date: 2026-12-01 23:24\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Queries.AdminMenu"
@@ -62,6 +62,11 @@ msgstr "Βεβαιωθείτε ότι είναι ένα έγκυρο αντικ�
 
 #: Deployment/QueryBasedContentDeploymentStepDriver.cs
 msgctxt "OrchardCore.Queries.Deployment.QueryBasedContentDeploymentStepDriver"
+msgid "Query"
+msgstr ""
+
+#: Deployment/QueryBasedContentDeploymentStepDriver.cs
+msgctxt "OrchardCore.Queries.Deployment.QueryBasedContentDeploymentStepDriver"
 msgid "Something is wrong with your JSON."
 msgstr "Κάτι δεν πάει καλά με το JSON σας."
 
@@ -74,6 +79,16 @@ msgstr "Το ερώτημά σας δεν επιστρέφει στοιχεία 
 msgctxt "OrchardCore.Queries.Drivers.QueryDisplayDriver"
 msgid "A query with the same name already exists"
 msgstr "Υπάρχει ήδη ένα ερώτημα με το ίδιο όνομα"
+
+#: Drivers/QueryDisplayDriver.cs
+msgctxt "OrchardCore.Queries.Drivers.QueryDisplayDriver"
+msgid "General"
+msgstr ""
+
+#: Drivers/QueryDisplayDriver.cs
+msgctxt "OrchardCore.Queries.Drivers.QueryDisplayDriver"
+msgid "GraphQL"
+msgstr ""
 
 #: Drivers/QueryDisplayDriver.cs
 msgctxt "OrchardCore.Queries.Drivers.QueryDisplayDriver"
@@ -143,8 +158,18 @@ msgstr ""
 
 #: Sql/Drivers/SqlQueryDisplayDriver.cs
 msgctxt "OrchardCore.Queries.Sql.Drivers.SqlQueryDisplayDriver"
+msgid "Query"
+msgstr ""
+
+#: Sql/Drivers/SqlQueryDisplayDriver.cs
+msgctxt "OrchardCore.Queries.Sql.Drivers.SqlQueryDisplayDriver"
 msgid "The query field is required"
 msgstr "Το πεδίο ερώτησης είναι υποχρεωτικό"
+
+#: Sql/Drivers/SqlQueryRunnerDisplayDriver.cs
+msgctxt "OrchardCore.Queries.Sql.Drivers.SqlQueryRunnerDisplayDriver"
+msgid "Query"
+msgstr ""
 
 #. Format arguments: {0}: query.Source; {1}: query.Name
 #: Sql/GraphQL/SqlQueryFieldTypeProvider.cs
@@ -239,11 +264,6 @@ msgstr "επιλεγμένο"
 
 #: Views/Admin/Query.cshtml
 msgctxt "OrchardCore.Queries.Views.Admin.Query"
-msgid "An optional Json object containing the parameter values for this query."
-msgstr "Ένα προαιρετικό αντικείμενο Json που περιέχει τις τιμές παραμέτρων για αυτό το ερώτημα."
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Queries.Views.Admin.Query"
 msgid "Create"
 msgstr "Δημιουργία"
 
@@ -251,11 +271,6 @@ msgstr "Δημιουργία"
 msgctxt "OrchardCore.Queries.Views.Admin.Query"
 msgid "Final SQL Query"
 msgstr "Τελικό ερώτημα SQL"
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Queries.Views.Admin.Query"
-msgid "Parameters"
-msgstr "Παράμετροι"
 
 #: Views/Admin/Query.cshtml
 msgctxt "OrchardCore.Queries.Views.Admin.Query"
@@ -281,25 +296,8 @@ msgstr "Ερώτημα SQL"
 
 #: Views/Admin/Query.cshtml
 msgctxt "OrchardCore.Queries.Views.Admin.Query"
-msgid "Template"
-msgstr "Πρότυπο"
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Queries.Views.Admin.Query"
-msgid "The SQL query uses standard SQL92 syntax and is converted based on the actual database. Tables will be prefixed automatically."
-msgstr "Το ερώτημα SQL χρησιμοποιεί τυπική σύνταξη SQL92 και μετατρέπεται με βάση την πραγματική βάση δεδομένων. Οι πίνακες θα προστεθούν αυτόματα."
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Queries.Views.Admin.Query"
 msgid "The query as it will be executed by the SQL database."
 msgstr "Το ερώτημα καθώς θα εκτελεστεί από τη βάση δεδομένων SQL."
-
-#. Format arguments: {0}: Html.Raw(Url.Action("Query", "Admin", new { area = "OrchardCore.Queries", Query = matchAllQuery }))
-#: Views/Admin/Query.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Queries.Views.Admin.Query"
-msgid "You can <a href=\"{0}\">click here</a> to query all content items."
-msgstr "Μπορείτε να <a href=\"{0}\">κάνεις κλικ εδώ</a> για να αναζητήσετε όλα τα στοιχεία περιεχομένου."
 
 #: Views/Items/AllQueriesDeploymentStep.Edit.cshtml
 msgctxt "OrchardCore.Queries.Views.Items.AllQueriesDeploymentStep.Edit"
@@ -430,23 +428,23 @@ msgstr "Όνομα"
 
 #: Views/Query.Fields.Edit.cshtml
 msgctxt "OrchardCore.Queries.Views.Query.Fields.Edit"
-msgid "Schema"
-msgstr "Σχήμα"
-
-#: Views/Query.Fields.Edit.cshtml
-msgctxt "OrchardCore.Queries.Views.Query.Fields.Edit"
-msgid "See documentation"
-msgstr "Δείτε την τεκμηρίωση"
-
-#: Views/Query.Fields.Edit.cshtml
-msgctxt "OrchardCore.Queries.Views.Query.Fields.Edit"
-msgid "The schema the GraphQL API will use to return results."
-msgstr "Το σχήμα που θα χρησιμοποιήσει το GraphQL API για να επιστρέψει αποτελέσματα."
-
-#: Views/Query.Fields.Edit.cshtml
-msgctxt "OrchardCore.Queries.Views.Query.Fields.Edit"
 msgid "The technical name of the query."
 msgstr "Το τεχνικό όνομα του ερωτήματος."
+
+#: Views/QuerySchema.Edit.cshtml
+msgctxt "OrchardCore.Queries.Views.QuerySchema.Edit"
+msgid "Schema"
+msgstr ""
+
+#: Views/QuerySchema.Edit.cshtml
+msgctxt "OrchardCore.Queries.Views.QuerySchema.Edit"
+msgid "See documentation"
+msgstr ""
+
+#: Views/QuerySchema.Edit.cshtml
+msgctxt "OrchardCore.Queries.Views.QuerySchema.Edit"
+msgid "The schema the GraphQL API will use to return results."
+msgstr ""
 
 #: Views/SqlQuery.Buttons.SummaryAdmin.cshtml
 msgctxt "OrchardCore.Queries.Views.SqlQuery.Buttons.SummaryAdmin"
@@ -496,5 +494,32 @@ msgstr "Ερώτημα SQL"
 #: Views/SqlQuery.SummaryAdmin.cshtml
 msgctxt "OrchardCore.Queries.Views.SqlQuery.SummaryAdmin"
 msgid "Source"
+msgstr ""
+
+#: Views/SqlQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Queries.Views.SqlQueryRunner.Edit"
+msgid "An optional Json object containing the parameter values for this query."
+msgstr ""
+
+#: Views/SqlQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Queries.Views.SqlQueryRunner.Edit"
+msgid "Parameters"
+msgstr ""
+
+#: Views/SqlQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Queries.Views.SqlQueryRunner.Edit"
+msgid "Template"
+msgstr ""
+
+#: Views/SqlQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Queries.Views.SqlQueryRunner.Edit"
+msgid "The SQL query uses standard SQL92 syntax and is converted based on the actual database. Tables will be prefixed automatically."
+msgstr ""
+
+#. Format arguments: {0}: Html.Raw(Url.Action("Query", "Admin", new { area = "OrchardCore.Queries", Query = matchAllQuery }))
+#: Views/SqlQueryRunner.Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Queries.Views.SqlQueryRunner.Edit"
+msgid "You can <a href=\"{0}\">click here</a> to query all content items."
 msgstr ""
 
