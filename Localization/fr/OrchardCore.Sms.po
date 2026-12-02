@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 897\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
-"PO-Revision-Date: 2026-11-12 18:10\n"
+"PO-Revision-Date: 2026-12-02 00:20\n"
 
 #: Activities/SmsTask.cs
 msgctxt "OrchardCore.Sms.Activities.SmsTask"
@@ -27,13 +27,13 @@ msgstr "Echoué"
 
 #: Activities/SmsTask.cs
 msgctxt "OrchardCore.Sms.Activities.SmsTask"
-msgid "Messaging"
-msgstr "Messagerie"
+msgid "SMS Task"
+msgstr "Tâche SMS"
 
 #: Activities/SmsTask.cs
 msgctxt "OrchardCore.Sms.Activities.SmsTask"
-msgid "SMS Task"
-msgstr "Tâche SMS"
+msgid "The result of sending the message."
+msgstr ""
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Sms.AdminMenu"
@@ -90,6 +90,21 @@ msgctxt "OrchardCore.Sms.Controllers.AdminController"
 msgid "This is a test SMS message."
 msgstr "Ceci est un message de test SMS."
 
+#: Drivers/SmsSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Sms.Drivers.SmsSettingsDisplayDriver"
+msgid "Default provider"
+msgstr ""
+
+#: Drivers/SmsSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Sms.Drivers.SmsSettingsDisplayDriver"
+msgid "Providers"
+msgstr ""
+
+#: Drivers/SmsTaskDisplayDriver.cs
+msgctxt "OrchardCore.Sms.Drivers.SmsTaskDisplayDriver"
+msgid "Message"
+msgstr ""
+
 #: Drivers/SmsTaskDisplayDriver.cs
 msgctxt "OrchardCore.Sms.Drivers.SmsTaskDisplayDriver"
 msgid "Message Body requires a value."
@@ -99,6 +114,11 @@ msgstr "Le corps du message nécessite une valeur."
 msgctxt "OrchardCore.Sms.Drivers.SmsTaskDisplayDriver"
 msgid "Phone number requires a value."
 msgstr "Le numéro de téléphone nécessite une valeur."
+
+#: Drivers/SmsTestDisplayDriver.cs
+msgctxt "OrchardCore.Sms.Drivers.SmsTestDisplayDriver"
+msgid "General"
+msgstr ""
 
 #: Drivers/TwilioSecretMigrationDisplayDriver.cs
 msgctxt "OrchardCore.Sms.Drivers.TwilioSecretMigrationDisplayDriver"
@@ -137,6 +157,16 @@ msgstr "Veuillez fournir un numéro de téléphone valide."
 
 #: Drivers/TwilioSettingsDisplayDriver.cs
 msgctxt "OrchardCore.Sms.Drivers.TwilioSettingsDisplayDriver"
+msgid "Twilio"
+msgstr ""
+
+#: Drivers/TwilioSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Sms.Drivers.TwilioSettingsDisplayDriver"
+msgid "Twilio provider"
+msgstr ""
+
+#: Drivers/TwilioSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Sms.Drivers.TwilioSettingsDisplayDriver"
 msgid "You have successfully disabled the default SMS provider. The SMS service is now disable and will remain disabled until you designate a new default provider."
 msgstr "Vous avez désactivé avec succès le fournisseur de SMS par défaut. Le service SMS est maintenant désactivé et restera désactivé jusqu'à ce que vous désigniez un nouveau fournisseur par défaut."
 
@@ -144,26 +174,6 @@ msgstr "Vous avez désactivé avec succès le fournisseur de SMS par défaut. Le
 msgctxt "OrchardCore.Sms.Views.Admin.Test"
 msgid "No SMS providers are available. Enable at least one SMS provider feature."
 msgstr "Aucun fournisseur de SMS n'est disponible. Activez au moins une fonctionnalité de fournisseur de SMS."
-
-#: Views/Admin/Test.cshtml
-msgctxt "OrchardCore.Sms.Views.Admin.Test"
-msgid "Phone Number"
-msgstr "Numéro de téléphone"
-
-#: Views/Admin/Test.cshtml
-msgctxt "OrchardCore.Sms.Views.Admin.Test"
-msgid "Phone number must include a country code. For example, +1 for United States."
-msgstr "Le numéro de téléphone doit inclure un code de pays. Par exemple, +1 pour les États-Unis."
-
-#: Views/Admin/Test.cshtml
-msgctxt "OrchardCore.Sms.Views.Admin.Test"
-msgid "Provider"
-msgstr "Fournisseur"
-
-#: Views/Admin/Test.cshtml
-msgctxt "OrchardCore.Sms.Views.Admin.Test"
-msgid "Select a provider"
-msgstr "Sélectionner un fournisseur"
 
 #: Views/Admin/Test.cshtml
 msgctxt "OrchardCore.Sms.Views.Admin.Test"
@@ -225,6 +235,26 @@ msgctxt "OrchardCore.Sms.Views.SmsSettings.Edit"
 msgid "Select a provider"
 msgstr "Sélectionner un fournisseur"
 
+#: Views/SmsTestGeneral.Edit.cshtml
+msgctxt "OrchardCore.Sms.Views.SmsTestGeneral.Edit"
+msgid "Phone Number"
+msgstr ""
+
+#: Views/SmsTestGeneral.Edit.cshtml
+msgctxt "OrchardCore.Sms.Views.SmsTestGeneral.Edit"
+msgid "Phone number must include a country code. For example, +1 for United States."
+msgstr ""
+
+#: Views/SmsTestGeneral.Edit.cshtml
+msgctxt "OrchardCore.Sms.Views.SmsTestGeneral.Edit"
+msgid "Provider"
+msgstr ""
+
+#: Views/SmsTestGeneral.Edit.cshtml
+msgctxt "OrchardCore.Sms.Views.SmsTestGeneral.Edit"
+msgid "Select a provider"
+msgstr ""
+
 #: Views/TwilioSettings.Edit.cshtml
 msgctxt "OrchardCore.Sms.Views.TwilioSettings.Edit"
 msgid "Account SID"
@@ -249,9 +279,4 @@ msgstr "Numéro de téléphone"
 msgctxt "OrchardCore.Sms.Views.TwilioSettings.Edit"
 msgid "Phone number must include a country code. For example, +1 for United States."
 msgstr "Le numéro de téléphone doit inclure un code de pays. Par exemple, +33 pour la France."
-
-#: Views/TwilioSettings.Edit.cshtml
-msgctxt "OrchardCore.Sms.Views.TwilioSettings.Edit"
-msgid "Twilio Account Info"
-msgstr "Informations sur le compte Twilio"
 
