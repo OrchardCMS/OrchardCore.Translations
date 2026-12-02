@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 978\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
-"PO-Revision-Date: 2026-11-03 02:39\n"
+"PO-Revision-Date: 2026-12-02 00:28\n"
 
 #. Format arguments: {0}: e.Message
 #: Controllers/AdminController.cs
@@ -47,10 +47,50 @@ msgctxt "OrchardCore.Elasticsearch.ContentsStartup"
 msgid "Create an Elasticsearch index based on site contents."
 msgstr "基于站点内容创建 Elasticsearch 索引。"
 
+#: Drivers/ElasticIndexDeploymentStepDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Core.Deployment.ElasticIndexDeploymentStepDriver"
+msgid "Indexes"
+msgstr ""
+
+#: Drivers/ElasticIndexRebuildDeploymentStepDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Core.Deployment.ElasticIndexRebuildDeploymentStepDriver"
+msgid "Indexes"
+msgstr ""
+
+#: Drivers/ElasticIndexResetDeploymentStepDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Core.Deployment.ElasticIndexResetDeploymentStepDriver"
+msgid "Indexes"
+msgstr ""
+
+#: Drivers/ContentPartFieldIndexSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Drivers.ContentPartFieldIndexSettingsDisplayDriver"
+msgid "Indexing"
+msgstr ""
+
+#: Drivers/ContentPickerFieldElasticEditorSettingsDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Drivers.ContentPickerFieldElasticEditorSettingsDriver"
+msgid "Editor"
+msgstr ""
+
+#: Drivers/ContentTypePartIndexSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Drivers.ContentTypePartIndexSettingsDisplayDriver"
+msgid "Indexing"
+msgstr ""
+
 #: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
 msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
 msgid "Custom Query"
 msgstr "自定义查询"
+
+#: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
+msgid "Default query"
+msgstr ""
+
+#: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
+msgid "Index settings"
+msgstr ""
 
 #: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
 msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
@@ -74,6 +114,11 @@ msgstr "使用自定义搜索类型时，必须提供默认查询字段。"
 
 #: Drivers/ElasticsearchQueryDisplayDriver.cs
 msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchQueryDisplayDriver"
+msgid "Query"
+msgstr ""
+
+#: Drivers/ElasticsearchQueryDisplayDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchQueryDisplayDriver"
 msgid "The index field is required"
 msgstr "必须提供索引字段"
 
@@ -81,6 +126,11 @@ msgstr "必须提供索引字段"
 msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchQueryDisplayDriver"
 msgid "The query field is required"
 msgstr "必须提供查询字段"
+
+#: Drivers/ElasticsearchQueryRunnerDisplayDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchQueryRunnerDisplayDriver"
+msgid "Query"
+msgstr ""
 
 #. Format arguments: {0}: query.Source; {1}: query.Name
 #: GraphQL/ElasticsearchQueryFieldTypeProvider.cs
@@ -120,11 +170,6 @@ msgstr "配置无效或未找到。请查阅<a href=\"{0}\">文档</a>以了解�
 
 #: Views/Admin/Query.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
-msgid "An optional Json object containing the parameter values for this query."
-msgstr "可选的 JSON 对象，包含此查询的参数值。"
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
 msgid "Elasticsearch Query"
 msgstr "Elasticsearch 查询"
 
@@ -137,23 +182,8 @@ msgstr "在 {1} 毫秒内找到 {0} 个结果"
 
 #: Views/Admin/Query.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
-msgid "Index"
-msgstr "索引"
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
 msgid "NULL"
 msgstr ""
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
-msgid "Parameters"
-msgstr "参数"
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
-msgid "Query"
-msgstr "查询"
 
 #: Views/Admin/Query.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
@@ -167,16 +197,6 @@ msgstr "保存查询"
 
 #: Views/Admin/Query.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
-msgid "Select an index"
-msgstr "选择索引"
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
-msgid "The Elasticsearch index to search on"
-msgstr "要搜索的 Elasticsearch 索引"
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
 msgid "The results displayed in this table are coming from the _source data."
 msgstr "此表中显示的结果来自 _source 数据。"
 
@@ -184,18 +204,6 @@ msgstr "此表中显示的结果来自 _source 数据。"
 msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
 msgid "The results displayed in this table are coming from the field(s) data."
 msgstr "此表中显示的结果来自字段数据。"
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
-msgid "The search query uses the Elasticsearch format. Some documentation can be found here <a target=\"_blank\" href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html\">https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html</a>"
-msgstr "搜索查询使用 Elasticsearch 格式。可在此处找到部分文档：<a target=\"_blank\" href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html\">https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html</a>"
-
-#. Format arguments: {0}: Html.Raw(Url.Action("Query", "Admin", new { area = "OrchardCore.Elasticsearch", query = Model.MatchAllQuery, id = Model.Id }))
-#: Views/Admin/Query.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
-msgid "You can use the <a href=\"{0}\">Match all query</a> to search all documents."
-msgstr "您可以使用<a href=\"{0}\">匹配全部查询</a>来搜索所有文档。"
 
 #: Views/ContentPickerFieldElasticEditorSettings.Edit.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.ContentPickerFieldElasticEditorSettings.Edit"
@@ -214,8 +222,8 @@ msgstr "选中以将此元素的值包含在索引中。"
 
 #: Views/ElasticContentIndexSettings.Edit.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.ElasticContentIndexSettings.Edit"
-msgid "Elasticsearch Index settings"
-msgstr "Elasticsearch 索引设置"
+msgid "Elasticsearch"
+msgstr ""
 
 #: Views/ElasticContentIndexSettings.Edit.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.ElasticContentIndexSettings.Edit"
@@ -297,17 +305,54 @@ msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchIndexProfile.Edit"
 msgid "Store Source Data"
 msgstr "存储源数据"
 
+#: Views/ElasticsearchQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
+msgid "An optional Json object containing the parameter values for this query."
+msgstr ""
+
+#: Views/ElasticsearchQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
+msgid "Index"
+msgstr ""
+
+#: Views/ElasticsearchQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
+msgid "Parameters"
+msgstr ""
+
+#: Views/ElasticsearchQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
+msgid "Query"
+msgstr ""
+
+#: Views/ElasticsearchQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
+msgid "Select an index"
+msgstr ""
+
+#: Views/ElasticsearchQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
+msgid "The Elasticsearch index to search on"
+msgstr ""
+
+#: Views/ElasticsearchQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
+msgid "The search query uses the Elasticsearch format. Some documentation can be found here <a target=\"_blank\" href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html\">https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html</a>"
+msgstr ""
+
+#. Format arguments: {0}: Html.Raw(Url.Action("Query", "Admin", new { area = "OrchardCore.Elasticsearch", query = Model.MatchAllQuery, id = Model.Id }))
+#: Views/ElasticsearchQueryRunner.Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
+msgid "You can use the <a href=\"{0}\">Match all query</a> to search all documents."
+msgstr ""
+
 #. Format arguments: {0}: "{{ term }}"
 #: Views/ElasticsearchQuerySettings.Edit.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQuerySettings.Edit"
 msgid "Create a custom Elasticsearch query to be utilized for each search request. Liquid is supported, so use the <code>{0}</code> template as a substitute for the user-provided search term."
 msgstr "创建一个自定义 Elasticsearch 查询，以用于每个搜索请求。支持 Liquid，因此请使用 <code>{0}</code> 模板替代用户提供的搜索词。"
-
-#: Views/ElasticsearchQuerySettings.Edit.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQuerySettings.Edit"
-msgid "Default Query Settings"
-msgstr "默认查询设置"
 
 #: Views/ElasticsearchQuerySettings.Edit.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQuerySettings.Edit"
