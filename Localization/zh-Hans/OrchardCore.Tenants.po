@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 828\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
-"PO-Revision-Date: 2026-12-01 23:31\n"
+"PO-Revision-Date: 2026-12-04 11:40\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Tenants.AdminMenu"
@@ -59,18 +59,8 @@ msgstr "禁用"
 
 #: Controllers/AdminController.cs
 msgctxt "OrchardCore.Tenants.Controllers.AdminController"
-msgid "Disabled"
-msgstr "已禁用"
-
-#: Controllers/AdminController.cs
-msgctxt "OrchardCore.Tenants.Controllers.AdminController"
 msgid "Enable"
 msgstr "启用"
-
-#: Controllers/AdminController.cs
-msgctxt "OrchardCore.Tenants.Controllers.AdminController"
-msgid "Name"
-msgstr "名称"
 
 #: Controllers/AdminController.cs
 msgctxt "OrchardCore.Tenants.Controllers.AdminController"
@@ -132,11 +122,6 @@ msgstr "您不能禁用默认租户。"
 msgctxt "OrchardCore.Tenants.Controllers.FeatureProfilesController"
 msgid "A feature profile with the same name already exists."
 msgstr "已存在具有相同名称的功能配置文件。"
-
-#: Controllers/FeatureProfilesController.cs
-msgctxt "OrchardCore.Tenants.Controllers.FeatureProfilesController"
-msgid "Delete"
-msgstr "删除"
 
 #: Controllers/FeatureProfilesController.cs
 msgctxt "OrchardCore.Tenants.Controllers.FeatureProfilesController"
@@ -243,22 +228,12 @@ msgstr ""
 
 #: Drivers/EditTenantDisplayDriver.cs
 msgctxt "OrchardCore.Tenants.Drivers.EditTenantDisplayDriver"
-msgid "General"
-msgstr ""
-
-#: Drivers/EditTenantDisplayDriver.cs
-msgctxt "OrchardCore.Tenants.Drivers.EditTenantDisplayDriver"
 msgid "Setup presets"
 msgstr ""
 
 #: Drivers/EditTenantDisplayDriver.cs
 msgctxt "OrchardCore.Tenants.Drivers.EditTenantDisplayDriver"
 msgid "URL"
-msgstr ""
-
-#: Drivers/FeatureProfileDisplayDriver.cs
-msgctxt "OrchardCore.Tenants.Drivers.FeatureProfileDisplayDriver"
-msgid "General"
 msgstr ""
 
 #: FeatureProfilesAdminMenu.cs
@@ -384,15 +359,22 @@ msgctxt "OrchardCore.Tenants.Services.TenantValidator"
 msgid "The url prefix can not contain more than one segment."
 msgstr "Url前缀不能包含多个部分。"
 
+#. Workflow outcome indicating that the activity disabled a tenant; not a current-state badge.
+#: TenantsLocalizationSources.cs
+msgctxt "OrchardCore.Tenants.TenantsLocalizationSources"
+msgid "Disabled"
+msgstr ""
+
+#. Workflow outcome indicating that the activity enabled a tenant; not a current-state badge.
+#: TenantsLocalizationSources.cs
+msgctxt "OrchardCore.Tenants.TenantsLocalizationSources"
+msgid "Enabled"
+msgstr ""
+
 #: TenantsLocalizationSources.cs
 msgctxt "OrchardCore.Tenants.TenantsLocalizationSources"
 msgid "Tenant"
 msgstr ""
-
-#: Views/Admin/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Create"
-msgid "Cancel"
-msgstr "取消"
 
 #: Views/Admin/Create.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Create"
@@ -416,18 +398,8 @@ msgstr "租户"
 
 #: Views/Admin/Edit.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Edit"
-msgid "Cancel"
-msgstr "取消"
-
-#: Views/Admin/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Edit"
 msgid "Edit Tenant"
 msgstr "编辑租户"
-
-#: Views/Admin/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Edit"
-msgid "Save"
-msgstr "保存"
 
 #: Views/Admin/Edit.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Edit"
@@ -438,11 +410,6 @@ msgstr "租户"
 msgctxt "OrchardCore.Tenants.Views.Admin.Index"
 msgid "<strong>Nothing here!</strong> There are no tenants for the moment."
 msgstr "<strong>这里没有内容！</strong> 暂时没有租户。"
-
-#: Views/Admin/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Index"
-msgid "Actions"
-msgstr "操作"
 
 #: Views/Admin/Index.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Index"
@@ -461,18 +428,8 @@ msgstr "数据库"
 
 #: Views/Admin/Index.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Index"
-msgid "Name"
-msgstr "名称"
-
-#: Views/Admin/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Index"
 msgid "Recipe"
 msgstr "配方"
-
-#: Views/Admin/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Index"
-msgid "Search"
-msgstr "搜索"
 
 #: Views/Admin/Index.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Index"
@@ -494,26 +451,11 @@ msgctxt "OrchardCore.Tenants.Views.Admin.Index"
 msgid "selected"
 msgstr "已选择"
 
-#: Views/FeatureProfileEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfileEntry.Buttons.SummaryAdmin"
-msgid "Delete"
-msgstr "删除"
-
-#: Views/FeatureProfileEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfileEntry.Buttons.SummaryAdmin"
-msgid "Edit"
-msgstr "编辑"
-
 #. Format arguments: {0}: Model.Value.Name
 #: Views/FeatureProfileEntry.Checkbox.SummaryAdmin.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Tenants.Views.FeatureProfileEntry.Checkbox.SummaryAdmin"
 msgid "Select {0}"
-msgstr ""
-
-#: Views/FeatureProfileGeneral.Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfileGeneral.Edit"
-msgid "Name"
 msgstr ""
 
 #: Views/FeatureProfileGeneral.Edit.cshtml
@@ -535,11 +477,6 @@ msgstr ""
 
 #: Views/FeatureProfiles/Create.cshtml
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
-msgid "Cancel"
-msgstr ""
-
-#: Views/FeatureProfiles/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
 msgid "Create Feature Profile"
 msgstr "创建功能配置文件"
 
@@ -550,32 +487,7 @@ msgstr "功能配置文件"
 
 #: Views/FeatureProfiles/Create.cshtml
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
-msgid "Save"
-msgstr ""
-
-#: Views/FeatureProfiles/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
-msgid "Save actions"
-msgstr ""
-
-#: Views/FeatureProfiles/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
-msgid "Save and continue"
-msgstr ""
-
-#: Views/FeatureProfiles/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
-msgid "Toggle Dropdown"
-msgstr ""
-
-#: Views/FeatureProfiles/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
 msgid "and continue"
-msgstr ""
-
-#: Views/FeatureProfiles/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
-msgid "Cancel"
 msgstr ""
 
 #: Views/FeatureProfiles/Edit.cshtml
@@ -590,26 +502,6 @@ msgstr "功能配置文件"
 
 #: Views/FeatureProfiles/Edit.cshtml
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
-msgid "Save"
-msgstr ""
-
-#: Views/FeatureProfiles/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
-msgid "Save actions"
-msgstr ""
-
-#: Views/FeatureProfiles/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
-msgid "Save and continue"
-msgstr ""
-
-#: Views/FeatureProfiles/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
-msgid "Toggle Dropdown"
-msgstr ""
-
-#: Views/FeatureProfiles/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
 msgid "and continue"
 msgstr ""
 
@@ -620,11 +512,6 @@ msgstr "<strong>这里没有！</strong> 暂时没有功能简介。"
 
 #: Views/FeatureProfiles/Index.cshtml
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
-msgid "Actions"
-msgstr "操作"
-
-#: Views/FeatureProfiles/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
 msgid "Add Feature Profile"
 msgstr "添加功能配置文件"
 
@@ -632,16 +519,6 @@ msgstr "添加功能配置文件"
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
 msgid "Feature Profiles"
 msgstr "功能配置文件"
-
-#: Views/FeatureProfiles/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
-msgid "Name"
-msgstr "名称"
-
-#: Views/FeatureProfiles/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
-msgid "Search"
-msgstr "搜索"
 
 #: Views/FeatureProfiles/Index.cshtml
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
@@ -687,11 +564,6 @@ msgstr "可选，要创建的租户的说明。"
 msgctxt "OrchardCore.Tenants.Views.Items.CreateTenantTask.Fields.Edit"
 msgid "Description"
 msgstr "描述"
-
-#: Views/Items/CreateTenantTask.Fields.Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.Items.CreateTenantTask.Fields.Edit"
-msgid "Name"
-msgstr "名称"
 
 #: Views/Items/CreateTenantTask.Fields.Edit.cshtml
 msgctxt "OrchardCore.Tenants.Views.Items.CreateTenantTask.Fields.Edit"
@@ -919,18 +791,8 @@ msgstr "您确定要删除此租户？"
 
 #: Views/ManageTenantActionButtons.cshtml
 msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
-msgid "Cancel"
-msgstr "取消"
-
-#: Views/ManageTenantActionButtons.cshtml
-msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
 msgid "Disable"
 msgstr "禁用"
-
-#: Views/ManageTenantActionButtons.cshtml
-msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
-msgid "Edit"
-msgstr "编辑"
 
 #: Views/ManageTenantActionButtons.cshtml
 msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
@@ -939,18 +801,8 @@ msgstr "启用"
 
 #: Views/ManageTenantActionButtons.cshtml
 msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
-msgid "Ok"
-msgstr "确定"
-
-#: Views/ManageTenantActionButtons.cshtml
-msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
 msgid "Reload"
 msgstr "重载"
-
-#: Views/ManageTenantActionButtons.cshtml
-msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
-msgid "Remove"
-msgstr "删除"
 
 #: Views/ManageTenantActionButtons.cshtml
 msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
@@ -996,11 +848,6 @@ msgstr "配方"
 
 #: Views/ShellSettingsEntry.State.SummaryAdmin.cshtml
 msgctxt "OrchardCore.Tenants.Views.ShellSettingsEntry.State.SummaryAdmin"
-msgid "Disabled"
-msgstr "已禁用"
-
-#: Views/ShellSettingsEntry.State.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Tenants.Views.ShellSettingsEntry.State.SummaryAdmin"
 msgid "Initializing"
 msgstr "正在初始化"
 
@@ -1037,11 +884,6 @@ msgstr ""
 #: Views/TenantGeneral.Edit.cshtml
 msgctxt "OrchardCore.Tenants.Views.TenantGeneral.Edit"
 msgid "Description"
-msgstr ""
-
-#: Views/TenantGeneral.Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.TenantGeneral.Edit"
-msgid "Name"
 msgstr ""
 
 #: Views/TenantGeneral.Edit.cshtml
@@ -1215,11 +1057,6 @@ msgstr "创建租户任务"
 
 #: Workflows/Activities/CreateTenantTask.cs
 msgctxt "OrchardCore.Tenants.Workflows.Activities.CreateTenantTask"
-msgid "Done"
-msgstr "完成"
-
-#: Workflows/Activities/CreateTenantTask.cs
-msgctxt "OrchardCore.Tenants.Workflows.Activities.CreateTenantTask"
 msgid "Failed"
 msgstr "失败"
 
@@ -1235,11 +1072,6 @@ msgstr "禁用租户任务"
 
 #: Workflows/Activities/DisableTenantTask.cs
 msgctxt "OrchardCore.Tenants.Workflows.Activities.DisableTenantTask"
-msgid "Disabled"
-msgstr "已禁用"
-
-#: Workflows/Activities/DisableTenantTask.cs
-msgctxt "OrchardCore.Tenants.Workflows.Activities.DisableTenantTask"
 msgid "Failed"
 msgstr "失败"
 
@@ -1250,18 +1082,8 @@ msgstr "启用租户任务"
 
 #: Workflows/Activities/EnableTenantTask.cs
 msgctxt "OrchardCore.Tenants.Workflows.Activities.EnableTenantTask"
-msgid "Enabled"
-msgstr "已启用"
-
-#: Workflows/Activities/EnableTenantTask.cs
-msgctxt "OrchardCore.Tenants.Workflows.Activities.EnableTenantTask"
 msgid "Failed"
 msgstr "失败"
-
-#: Workflows/Activities/SetupTenantTask.cs
-msgctxt "OrchardCore.Tenants.Workflows.Activities.SetupTenantTask"
-msgid "Done"
-msgstr "完成"
 
 #: Workflows/Activities/SetupTenantTask.cs
 msgctxt "OrchardCore.Tenants.Workflows.Activities.SetupTenantTask"
@@ -1273,19 +1095,9 @@ msgctxt "OrchardCore.Tenants.Workflows.Activities.SetupTenantTask"
 msgid "Setup Tenant Task"
 msgstr "创建租户任务"
 
-#: Workflows/Activities/TenantActivity.cs
-msgctxt "OrchardCore.Tenants.Workflows.Activities.TenantActivity"
-msgid "Done"
-msgstr "完成"
-
 #: Workflows/Drivers/CreateTenantTaskDisplayDriver.cs
 msgctxt "OrchardCore.Tenants.Workflows.Drivers.CreateTenantTaskDisplayDriver"
 msgid "Features"
-msgstr ""
-
-#: Workflows/Drivers/CreateTenantTaskDisplayDriver.cs
-msgctxt "OrchardCore.Tenants.Workflows.Drivers.CreateTenantTaskDisplayDriver"
-msgid "General"
 msgstr ""
 
 #: Workflows/Drivers/CreateTenantTaskDisplayDriver.cs
@@ -1316,10 +1128,5 @@ msgstr ""
 #: Workflows/Drivers/SetupTenantTaskDisplayDriver.cs
 msgctxt "OrchardCore.Tenants.Workflows.Drivers.SetupTenantTaskDisplayDriver"
 msgid "Database"
-msgstr ""
-
-#: Workflows/Drivers/SetupTenantTaskDisplayDriver.cs
-msgctxt "OrchardCore.Tenants.Workflows.Drivers.SetupTenantTaskDisplayDriver"
-msgid "General"
 msgstr ""
 
