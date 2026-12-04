@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 838\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
-"PO-Revision-Date: 2026-12-01 23:32\n"
+"PO-Revision-Date: 2026-12-04 11:41\n"
 
 #: ViewModels/ChangePasswordViewModel.cs
 #: ViewModels/EditPasswordViewModel.cs
@@ -107,11 +107,6 @@ msgstr "安全"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Users.AdminMenu"
-msgid "Settings"
-msgstr "设置"
-
-#: AdminMenu.cs
-msgctxt "OrchardCore.Users.AdminMenu"
 msgid "User Login"
 msgstr "用户登录"
 
@@ -124,11 +119,6 @@ msgstr "用户"
 msgctxt "OrchardCore.Users.AuditTrail.AdminMenu"
 msgid "Security"
 msgstr "安全"
-
-#: AuditTrail/AdminMenu.cs
-msgctxt "OrchardCore.Users.AuditTrail.AdminMenu"
-msgid "Settings"
-msgstr "设置"
 
 #: AuditTrail/AdminMenu.cs
 msgctxt "OrchardCore.Users.AuditTrail.AdminMenu"
@@ -265,11 +255,13 @@ msgctxt "OrchardCore.Users.AuditTrail.Services.UserAuditTrailEventConfiguration"
 msgid "Deleted"
 msgstr "已删除"
 
+#. Past audit event indicating that a user was disabled; not a current-state badge.
 #: AuditTrail/Services/UserAuditTrailEventConfiguration.cs
 msgctxt "OrchardCore.Users.AuditTrail.Services.UserAuditTrailEventConfiguration"
 msgid "Disabled"
 msgstr "已禁用"
 
+#. Past audit event indicating that a user was enabled; not a current-state badge.
 #: AuditTrail/Services/UserAuditTrailEventConfiguration.cs
 msgctxt "OrchardCore.Users.AuditTrail.Services.UserAuditTrailEventConfiguration"
 msgid "Enabled"
@@ -309,11 +301,6 @@ msgstr "更改电子邮件"
 msgctxt "OrchardCore.Users.ChangeEmailAdminMenu"
 msgid "Security"
 msgstr "安全"
-
-#: ChangeEmailAdminMenu.cs
-msgctxt "OrchardCore.Users.ChangeEmailAdminMenu"
-msgid "Settings"
-msgstr "设置"
 
 #: Startup.cs
 msgctxt "OrchardCore.Users.ChangeEmailDeploymentStartup"
@@ -400,11 +387,6 @@ msgstr "无法解锁用户。"
 
 #: Controllers/AdminController.cs
 msgctxt "OrchardCore.Users.Controllers.AdminController"
-msgid "Delete"
-msgstr "删除"
-
-#: Controllers/AdminController.cs
-msgctxt "OrchardCore.Users.Controllers.AdminController"
 msgid "Disable"
 msgstr "禁用"
 
@@ -427,11 +409,6 @@ msgstr "启用"
 msgctxt "OrchardCore.Users.Controllers.AdminController"
 msgid "Enabled Users"
 msgstr "已启用的用户"
-
-#: Controllers/AdminController.cs
-msgctxt "OrchardCore.Users.Controllers.AdminController"
-msgid "Name"
-msgstr "名称"
 
 #. Format arguments: {0}: user.UserName
 #: Controllers/AdminController.cs
@@ -899,11 +876,6 @@ msgstr ""
 
 #: Drivers/TwoFactorLoginSettingsDisplayDriver.cs
 msgctxt "OrchardCore.Users.Drivers.TwoFactorLoginSettingsDisplayDriver"
-msgid "General"
-msgstr ""
-
-#: Drivers/TwoFactorLoginSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Users.Drivers.TwoFactorLoginSettingsDisplayDriver"
 msgid "Number of Recovery Codes to Generate should be grater than 0."
 msgstr "要生成的恢复码长度应该大于0。"
 
@@ -1029,11 +1001,6 @@ msgctxt "OrchardCore.Users.RegistrationAdminMenu"
 msgid "Security"
 msgstr "安全"
 
-#: RegistrationAdminMenu.cs
-msgctxt "OrchardCore.Users.RegistrationAdminMenu"
-msgid "Settings"
-msgstr "设置"
-
 #: Startup.cs
 msgctxt "OrchardCore.Users.RegistrationDeploymentStartup"
 msgid "Exports the Registration settings."
@@ -1053,11 +1020,6 @@ msgstr "重置密码"
 msgctxt "OrchardCore.Users.ResetPasswordAdminMenu"
 msgid "Security"
 msgstr "安全"
-
-#: ResetPasswordAdminMenu.cs
-msgctxt "OrchardCore.Users.ResetPasswordAdminMenu"
-msgid "Settings"
-msgstr "设置"
 
 #: Startup.cs
 msgctxt "OrchardCore.Users.ResetPasswordDeploymentStartup"
@@ -1093,6 +1055,12 @@ msgstr ""
 msgctxt "OrchardCore.Users.UsersLocalizationSources"
 msgid "Custom User Settings"
 msgstr "自定义用户设置"
+
+#. Sort option for the user's account username, not a personal name or a technical field identifier.
+#: UsersLocalizationSources.cs
+msgctxt "OrchardCore.Users.UsersLocalizationSources"
+msgid "Name"
+msgstr ""
 
 #: Views/Account/ChangePassword.cshtml
 msgctxt "OrchardCore.Users.Views.Account.ChangePassword"
@@ -1160,11 +1128,6 @@ msgstr "编辑用户"
 msgctxt "OrchardCore.Users.Views.Admin.Edit"
 msgid "Users"
 msgstr "用户"
-
-#: Views/Admin/EditPassword.cshtml
-msgctxt "OrchardCore.Users.Views.Admin.EditPassword"
-msgid "Cancel"
-msgstr "取消"
 
 #: Views/Admin/EditPassword.cshtml
 msgctxt "OrchardCore.Users.Views.Admin.EditPassword"
@@ -1852,11 +1815,6 @@ msgstr ""
 
 #: Views/Items/TwoFactorMethod.Phone.Actions.cshtml
 msgctxt "OrchardCore.Users.Views.Items.TwoFactorMethod.Phone.Actions"
-msgid "Edit"
-msgstr "编辑"
-
-#: Views/Items/TwoFactorMethod.Phone.Actions.cshtml
-msgctxt "OrchardCore.Users.Views.Items.TwoFactorMethod.Phone.Actions"
 msgid "Verified"
 msgstr "已验证"
 
@@ -2027,11 +1985,6 @@ msgstr "用户名筛选。"
 
 #: Views/Items/UsersAdminFilters-Name.Thumbnail.cshtml
 msgctxt "OrchardCore.Users.Views.Items.UsersAdminFilters-Name.Thumbnail"
-msgid "Name"
-msgstr "名称"
-
-#: Views/Items/UsersAdminFilters-Name.Thumbnail.cshtml
-msgctxt "OrchardCore.Users.Views.Items.UsersAdminFilters-Name.Thumbnail"
 msgid "Supports logical operators and groups"
 msgstr "支持逻辑运算符和分组"
 
@@ -2074,11 +2027,6 @@ msgstr "接受单个值"
 msgctxt "OrchardCore.Users.Views.Items.UsersAdminFilters-Status.Thumbnail"
 msgid "Filters on a user status."
 msgstr "用户状态筛选。"
-
-#: Views/Items/UsersAdminFilters-Status.Thumbnail.cshtml
-msgctxt "OrchardCore.Users.Views.Items.UsersAdminFilters-Status.Thumbnail"
-msgid "Status"
-msgstr "状态"
 
 #: Views/Items/ValidateUserTask.Fields.Design.cshtml
 msgctxt "OrchardCore.Users.Views.Items.ValidateUserTask.Fields.Design"
@@ -2710,11 +2658,6 @@ msgstr "确认电子邮件"
 
 #: Views/UserActionsMenu.cshtml
 msgctxt "OrchardCore.Users.Views.UserActionsMenu"
-msgid "Delete"
-msgstr "删除"
-
-#: Views/UserActionsMenu.cshtml
-msgctxt "OrchardCore.Users.Views.UserActionsMenu"
 msgid "Disable"
 msgstr "禁用"
 
@@ -2745,11 +2688,6 @@ msgstr "解锁用户"
 
 #: Views/UserButtons.cshtml
 msgctxt "OrchardCore.Users.Views.UserButtons"
-msgid "Edit"
-msgstr "编辑"
-
-#: Views/UserButtons.cshtml
-msgctxt "OrchardCore.Users.Views.UserButtons"
 msgid "View"
 msgstr "查看"
 
@@ -2774,11 +2712,6 @@ msgstr "确定此用户使用的默认文化。"
 msgctxt "OrchardCore.Users.Views.UserEmail.Edit"
 msgid "Email"
 msgstr "电子邮件"
-
-#: Views/UserFields.cshtml
-msgctxt "OrchardCore.Users.Views.UserFields"
-msgid "Disabled"
-msgstr "已禁用"
 
 #: Views/UserFields.cshtml
 msgctxt "OrchardCore.Users.Views.UserFields"
@@ -2834,28 +2767,13 @@ msgstr "密码确认"
 
 #: Views/UserInfo.cshtml
 msgctxt "OrchardCore.Users.Views.UserInfo"
-msgid "Disabled"
-msgstr "已禁用"
-
-#: Views/UserInfo.cshtml
-msgctxt "OrchardCore.Users.Views.UserInfo"
 msgid "Email"
 msgstr "电子邮件"
 
 #: Views/UserInfo.cshtml
 msgctxt "OrchardCore.Users.Views.UserInfo"
-msgid "Enabled"
-msgstr "已启用"
-
-#: Views/UserInfo.cshtml
-msgctxt "OrchardCore.Users.Views.UserInfo"
 msgid "Phone Number"
 msgstr "电话号码"
-
-#: Views/UserInfo.cshtml
-msgctxt "OrchardCore.Users.Views.UserInfo"
-msgid "Status"
-msgstr "状态"
 
 #: Views/UserInfo.cshtml
 msgctxt "OrchardCore.Users.Views.UserInfo"
@@ -2979,16 +2897,6 @@ msgctxt "OrchardCore.Users.Views.UserRolesMeta"
 msgid "The roles this user has"
 msgstr "用户拥有的角色"
 
-#: Views/UserSaveButtons.Edit.cshtml
-msgctxt "OrchardCore.Users.Views.UserSaveButtons.Edit"
-msgid "Cancel"
-msgstr "取消"
-
-#: Views/UserSaveButtons.Edit.cshtml
-msgctxt "OrchardCore.Users.Views.UserSaveButtons.Edit"
-msgid "Save"
-msgstr "保存"
-
 #: Views/UserSecurity.cshtml
 msgctxt "OrchardCore.Users.Views.UserSecurity"
 msgid "There are no security settings to manage."
@@ -3021,11 +2929,6 @@ msgstr ""
 
 #: Views/UserSecurityPasskeys.cshtml
 msgctxt "OrchardCore.Users.Views.UserSecurityPasskeys"
-msgid "Name"
-msgstr ""
-
-#: Views/UserSecurityPasskeys.cshtml
-msgctxt "OrchardCore.Users.Views.UserSecurityPasskeys"
 msgid "Never used"
 msgstr ""
 
@@ -3041,17 +2944,7 @@ msgstr ""
 
 #: Views/UserSecurityPasskeys.cshtml
 msgctxt "OrchardCore.Users.Views.UserSecurityPasskeys"
-msgid "Remove"
-msgstr ""
-
-#: Views/UserSecurityPasskeys.cshtml
-msgctxt "OrchardCore.Users.Views.UserSecurityPasskeys"
 msgid "Rename"
-msgstr ""
-
-#: Views/UserSecurityPasskeys.cshtml
-msgctxt "OrchardCore.Users.Views.UserSecurityPasskeys"
-msgid "Save"
 msgstr ""
 
 #: Views/UserSecurityPasskeys.cshtml
@@ -3102,11 +2995,6 @@ msgstr ""
 #: Views/UserSecurityTwoFactor.cshtml
 msgctxt "OrchardCore.Users.Views.UserSecurityTwoFactor"
 msgid "Enable"
-msgstr ""
-
-#: Views/UserSecurityTwoFactor.cshtml
-msgctxt "OrchardCore.Users.Views.UserSecurityTwoFactor"
-msgid "Enabled"
 msgstr ""
 
 #: Views/UserSecurityTwoFactor.cshtml
@@ -3239,11 +3127,6 @@ msgstr "禁用双重验证"
 
 #: Views/UsersAdminList.cshtml
 msgctxt "OrchardCore.Users.Views.UsersAdminList"
-msgid "Actions"
-msgstr "操作"
-
-#: Views/UsersAdminList.cshtml
-msgctxt "OrchardCore.Users.Views.UsersAdminList"
 msgid "Roles"
 msgstr "角色"
 
@@ -3256,11 +3139,6 @@ msgstr "用户"
 msgctxt "OrchardCore.Users.Views.UsersAdminList"
 msgid "selected"
 msgstr "已选择"
-
-#: Views/UsersAdminList.Fields.BulkActions.cshtml
-msgctxt "OrchardCore.Users.Views.UsersAdminList.Fields.BulkActions"
-msgid "Actions"
-msgstr "操作"
 
 #. Format arguments: {0}: @item.Text.ToLower()
 #: Views/UsersAdminListBulkActions.cshtml
@@ -3391,11 +3269,6 @@ msgstr "仅启用的用户"
 
 #: Views/UsersAdminListSearch.cshtml
 msgctxt "OrchardCore.Users.Views.UsersAdminListSearch"
-msgid "Search"
-msgstr "搜索"
-
-#: Views/UsersAdminListSearch.cshtml
-msgctxt "OrchardCore.Users.Views.UsersAdminListSearch"
 msgid "Single"
 msgstr "单个"
 
@@ -3449,18 +3322,8 @@ msgstr "分配用户角色任务"
 
 #: Workflows/Activities/AssignUserRoleTask.cs
 msgctxt "OrchardCore.Users.Workflows.Activities.AssignUserRoleTask"
-msgid "Done"
-msgstr "完成"
-
-#: Workflows/Activities/AssignUserRoleTask.cs
-msgctxt "OrchardCore.Users.Workflows.Activities.AssignUserRoleTask"
 msgid "Failed"
 msgstr "失败"
-
-#: Workflows/Activities/RegisterUserTask.cs
-msgctxt "OrchardCore.Users.Workflows.Activities.RegisterUserTask"
-msgid "Done"
-msgstr "完成"
 
 #: Workflows/Activities/RegisterUserTask.cs
 msgctxt "OrchardCore.Users.Workflows.Activities.RegisterUserTask"
@@ -3481,11 +3344,6 @@ msgstr ""
 msgctxt "OrchardCore.Users.Workflows.Activities.RegisterUserTask"
 msgid "Valid"
 msgstr "有效"
-
-#: Workflows/Activities/UserActivity.cs
-msgctxt "OrchardCore.Users.Workflows.Activities.UserActivity"
-msgid "Done"
-msgstr "完成"
 
 #: Workflows/Activities/UserConfirmedEvent.cs
 msgctxt "OrchardCore.Users.Workflows.Activities.UserConfirmedEvent"
