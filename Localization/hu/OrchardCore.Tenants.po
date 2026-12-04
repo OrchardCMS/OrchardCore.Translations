@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 828\n"
 "Language-Team: Hungarian\n"
 "Language: hu_HU\n"
-"PO-Revision-Date: 2026-12-01 23:30\n"
+"PO-Revision-Date: 2026-12-04 11:39\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Tenants.AdminMenu"
@@ -59,18 +59,8 @@ msgstr "Letiltás"
 
 #: Controllers/AdminController.cs
 msgctxt "OrchardCore.Tenants.Controllers.AdminController"
-msgid "Disabled"
-msgstr "Letiltva"
-
-#: Controllers/AdminController.cs
-msgctxt "OrchardCore.Tenants.Controllers.AdminController"
 msgid "Enable"
 msgstr "Engedélyezés"
-
-#: Controllers/AdminController.cs
-msgctxt "OrchardCore.Tenants.Controllers.AdminController"
-msgid "Name"
-msgstr "Név"
 
 #: Controllers/AdminController.cs
 msgctxt "OrchardCore.Tenants.Controllers.AdminController"
@@ -132,11 +122,6 @@ msgstr "Az alapértelmezett bérlőt nem lehet letiltani."
 msgctxt "OrchardCore.Tenants.Controllers.FeatureProfilesController"
 msgid "A feature profile with the same name already exists."
 msgstr "Már létezik ilyen nevű szolgáltatásprofil."
-
-#: Controllers/FeatureProfilesController.cs
-msgctxt "OrchardCore.Tenants.Controllers.FeatureProfilesController"
-msgid "Delete"
-msgstr "Törlés"
 
 #: Controllers/FeatureProfilesController.cs
 msgctxt "OrchardCore.Tenants.Controllers.FeatureProfilesController"
@@ -243,22 +228,12 @@ msgstr ""
 
 #: Drivers/EditTenantDisplayDriver.cs
 msgctxt "OrchardCore.Tenants.Drivers.EditTenantDisplayDriver"
-msgid "General"
-msgstr ""
-
-#: Drivers/EditTenantDisplayDriver.cs
-msgctxt "OrchardCore.Tenants.Drivers.EditTenantDisplayDriver"
 msgid "Setup presets"
 msgstr ""
 
 #: Drivers/EditTenantDisplayDriver.cs
 msgctxt "OrchardCore.Tenants.Drivers.EditTenantDisplayDriver"
 msgid "URL"
-msgstr ""
-
-#: Drivers/FeatureProfileDisplayDriver.cs
-msgctxt "OrchardCore.Tenants.Drivers.FeatureProfileDisplayDriver"
-msgid "General"
 msgstr ""
 
 #: FeatureProfilesAdminMenu.cs
@@ -384,15 +359,22 @@ msgctxt "OrchardCore.Tenants.Services.TenantValidator"
 msgid "The url prefix can not contain more than one segment."
 msgstr "Az URL-előtag nem tartalmazhat egynél több szegmenst."
 
+#. Workflow outcome indicating that the activity disabled a tenant; not a current-state badge.
+#: TenantsLocalizationSources.cs
+msgctxt "OrchardCore.Tenants.TenantsLocalizationSources"
+msgid "Disabled"
+msgstr ""
+
+#. Workflow outcome indicating that the activity enabled a tenant; not a current-state badge.
+#: TenantsLocalizationSources.cs
+msgctxt "OrchardCore.Tenants.TenantsLocalizationSources"
+msgid "Enabled"
+msgstr ""
+
 #: TenantsLocalizationSources.cs
 msgctxt "OrchardCore.Tenants.TenantsLocalizationSources"
 msgid "Tenant"
 msgstr "Bérlő"
-
-#: Views/Admin/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Create"
-msgid "Cancel"
-msgstr "Mégse"
 
 #: Views/Admin/Create.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Create"
@@ -416,18 +398,8 @@ msgstr "Bérlők"
 
 #: Views/Admin/Edit.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Edit"
-msgid "Cancel"
-msgstr "Mégse"
-
-#: Views/Admin/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Edit"
 msgid "Edit Tenant"
 msgstr "Bérlő szerkesztése"
-
-#: Views/Admin/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Edit"
-msgid "Save"
-msgstr "Mentés"
 
 #: Views/Admin/Edit.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Edit"
@@ -438,11 +410,6 @@ msgstr "Bérlők"
 msgctxt "OrchardCore.Tenants.Views.Admin.Index"
 msgid "<strong>Nothing here!</strong> There are no tenants for the moment."
 msgstr "<strong>Itt nincs még semmi!</strong> Jelenleg nincs bérlő."
-
-#: Views/Admin/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Index"
-msgid "Actions"
-msgstr "Műveletek"
 
 #: Views/Admin/Index.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Index"
@@ -461,18 +428,8 @@ msgstr "Adatbázis"
 
 #: Views/Admin/Index.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Index"
-msgid "Name"
-msgstr "Név"
-
-#: Views/Admin/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Index"
 msgid "Recipe"
 msgstr "Recept"
-
-#: Views/Admin/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.Admin.Index"
-msgid "Search"
-msgstr "Keresés"
 
 #: Views/Admin/Index.cshtml
 msgctxt "OrchardCore.Tenants.Views.Admin.Index"
@@ -494,27 +451,12 @@ msgctxt "OrchardCore.Tenants.Views.Admin.Index"
 msgid "selected"
 msgstr "kiválasztva"
 
-#: Views/FeatureProfileEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfileEntry.Buttons.SummaryAdmin"
-msgid "Delete"
-msgstr "Törlés"
-
-#: Views/FeatureProfileEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfileEntry.Buttons.SummaryAdmin"
-msgid "Edit"
-msgstr "Szerkesztés"
-
 #. Format arguments: {0}: Model.Value.Name
 #: Views/FeatureProfileEntry.Checkbox.SummaryAdmin.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Tenants.Views.FeatureProfileEntry.Checkbox.SummaryAdmin"
 msgid "Select {0}"
 msgstr "{0} kiválasztása"
-
-#: Views/FeatureProfileGeneral.Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfileGeneral.Edit"
-msgid "Name"
-msgstr ""
 
 #: Views/FeatureProfileGeneral.Edit.cshtml
 msgctxt "OrchardCore.Tenants.Views.FeatureProfileGeneral.Edit"
@@ -535,11 +477,6 @@ msgstr ""
 
 #: Views/FeatureProfiles/Create.cshtml
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
-msgid "Cancel"
-msgstr ""
-
-#: Views/FeatureProfiles/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
 msgid "Create Feature Profile"
 msgstr "Szolgáltatásprofil létrehozása"
 
@@ -550,32 +487,7 @@ msgstr "Szolgáltatásprofilok"
 
 #: Views/FeatureProfiles/Create.cshtml
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
-msgid "Save"
-msgstr ""
-
-#: Views/FeatureProfiles/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
-msgid "Save actions"
-msgstr ""
-
-#: Views/FeatureProfiles/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
-msgid "Save and continue"
-msgstr ""
-
-#: Views/FeatureProfiles/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
-msgid "Toggle Dropdown"
-msgstr ""
-
-#: Views/FeatureProfiles/Create.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Create"
 msgid "and continue"
-msgstr ""
-
-#: Views/FeatureProfiles/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
-msgid "Cancel"
 msgstr ""
 
 #: Views/FeatureProfiles/Edit.cshtml
@@ -590,26 +502,6 @@ msgstr "Szolgáltatásprofilok"
 
 #: Views/FeatureProfiles/Edit.cshtml
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
-msgid "Save"
-msgstr ""
-
-#: Views/FeatureProfiles/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
-msgid "Save actions"
-msgstr ""
-
-#: Views/FeatureProfiles/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
-msgid "Save and continue"
-msgstr ""
-
-#: Views/FeatureProfiles/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
-msgid "Toggle Dropdown"
-msgstr ""
-
-#: Views/FeatureProfiles/Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Edit"
 msgid "and continue"
 msgstr ""
 
@@ -620,11 +512,6 @@ msgstr "<strong>Itt nincs még semmi!</strong> Jelenleg nincs szolgáltatásprof
 
 #: Views/FeatureProfiles/Index.cshtml
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
-msgid "Actions"
-msgstr "Műveletek"
-
-#: Views/FeatureProfiles/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
 msgid "Add Feature Profile"
 msgstr "Szolgáltatásprofil hozzáadása"
 
@@ -632,16 +519,6 @@ msgstr "Szolgáltatásprofil hozzáadása"
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
 msgid "Feature Profiles"
 msgstr "Szolgáltatásprofilok"
-
-#: Views/FeatureProfiles/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
-msgid "Name"
-msgstr "Név"
-
-#: Views/FeatureProfiles/Index.cshtml
-msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
-msgid "Search"
-msgstr "Keresés"
 
 #: Views/FeatureProfiles/Index.cshtml
 msgctxt "OrchardCore.Tenants.Views.FeatureProfiles.Index"
@@ -687,11 +564,6 @@ msgstr "(Nem kötelező) A létrehozandó bérlő leírása."
 msgctxt "OrchardCore.Tenants.Views.Items.CreateTenantTask.Fields.Edit"
 msgid "Description"
 msgstr "Leírás"
-
-#: Views/Items/CreateTenantTask.Fields.Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.Items.CreateTenantTask.Fields.Edit"
-msgid "Name"
-msgstr "Név"
 
 #: Views/Items/CreateTenantTask.Fields.Edit.cshtml
 msgctxt "OrchardCore.Tenants.Views.Items.CreateTenantTask.Fields.Edit"
@@ -919,18 +791,8 @@ msgstr "Biztosan eltávolítja ezt a bérlőt?"
 
 #: Views/ManageTenantActionButtons.cshtml
 msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
-msgid "Cancel"
-msgstr "Mégse"
-
-#: Views/ManageTenantActionButtons.cshtml
-msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
 msgid "Disable"
 msgstr "Letiltás"
-
-#: Views/ManageTenantActionButtons.cshtml
-msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
-msgid "Edit"
-msgstr "Szerkesztés"
 
 #: Views/ManageTenantActionButtons.cshtml
 msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
@@ -939,18 +801,8 @@ msgstr "Engedélyezés"
 
 #: Views/ManageTenantActionButtons.cshtml
 msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
-msgid "Ok"
-msgstr "OK"
-
-#: Views/ManageTenantActionButtons.cshtml
-msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
 msgid "Reload"
 msgstr "Újratöltés"
-
-#: Views/ManageTenantActionButtons.cshtml
-msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
-msgid "Remove"
-msgstr "Eltávolítás"
 
 #: Views/ManageTenantActionButtons.cshtml
 msgctxt "OrchardCore.Tenants.Views.ManageTenantActionButtons"
@@ -996,11 +848,6 @@ msgstr "Recept"
 
 #: Views/ShellSettingsEntry.State.SummaryAdmin.cshtml
 msgctxt "OrchardCore.Tenants.Views.ShellSettingsEntry.State.SummaryAdmin"
-msgid "Disabled"
-msgstr "Letiltva"
-
-#: Views/ShellSettingsEntry.State.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Tenants.Views.ShellSettingsEntry.State.SummaryAdmin"
 msgid "Initializing"
 msgstr "Inicializálás"
 
@@ -1037,11 +884,6 @@ msgstr ""
 #: Views/TenantGeneral.Edit.cshtml
 msgctxt "OrchardCore.Tenants.Views.TenantGeneral.Edit"
 msgid "Description"
-msgstr ""
-
-#: Views/TenantGeneral.Edit.cshtml
-msgctxt "OrchardCore.Tenants.Views.TenantGeneral.Edit"
-msgid "Name"
 msgstr ""
 
 #: Views/TenantGeneral.Edit.cshtml
@@ -1215,11 +1057,6 @@ msgstr "Bérlő létrehozása feladat"
 
 #: Workflows/Activities/CreateTenantTask.cs
 msgctxt "OrchardCore.Tenants.Workflows.Activities.CreateTenantTask"
-msgid "Done"
-msgstr "Kész"
-
-#: Workflows/Activities/CreateTenantTask.cs
-msgctxt "OrchardCore.Tenants.Workflows.Activities.CreateTenantTask"
 msgid "Failed"
 msgstr "Sikertelen"
 
@@ -1235,11 +1072,6 @@ msgstr "Bérlő letiltása feladat"
 
 #: Workflows/Activities/DisableTenantTask.cs
 msgctxt "OrchardCore.Tenants.Workflows.Activities.DisableTenantTask"
-msgid "Disabled"
-msgstr "Letiltva"
-
-#: Workflows/Activities/DisableTenantTask.cs
-msgctxt "OrchardCore.Tenants.Workflows.Activities.DisableTenantTask"
 msgid "Failed"
 msgstr "Sikertelen"
 
@@ -1250,18 +1082,8 @@ msgstr "Bérlő engedélyezése feladat"
 
 #: Workflows/Activities/EnableTenantTask.cs
 msgctxt "OrchardCore.Tenants.Workflows.Activities.EnableTenantTask"
-msgid "Enabled"
-msgstr "Engedélyezve"
-
-#: Workflows/Activities/EnableTenantTask.cs
-msgctxt "OrchardCore.Tenants.Workflows.Activities.EnableTenantTask"
 msgid "Failed"
 msgstr "Sikertelen"
-
-#: Workflows/Activities/SetupTenantTask.cs
-msgctxt "OrchardCore.Tenants.Workflows.Activities.SetupTenantTask"
-msgid "Done"
-msgstr "Kész"
 
 #: Workflows/Activities/SetupTenantTask.cs
 msgctxt "OrchardCore.Tenants.Workflows.Activities.SetupTenantTask"
@@ -1273,19 +1095,9 @@ msgctxt "OrchardCore.Tenants.Workflows.Activities.SetupTenantTask"
 msgid "Setup Tenant Task"
 msgstr "Bérlő telepítése feladat"
 
-#: Workflows/Activities/TenantActivity.cs
-msgctxt "OrchardCore.Tenants.Workflows.Activities.TenantActivity"
-msgid "Done"
-msgstr "Kész"
-
 #: Workflows/Drivers/CreateTenantTaskDisplayDriver.cs
 msgctxt "OrchardCore.Tenants.Workflows.Drivers.CreateTenantTaskDisplayDriver"
 msgid "Features"
-msgstr ""
-
-#: Workflows/Drivers/CreateTenantTaskDisplayDriver.cs
-msgctxt "OrchardCore.Tenants.Workflows.Drivers.CreateTenantTaskDisplayDriver"
-msgid "General"
 msgstr ""
 
 #: Workflows/Drivers/CreateTenantTaskDisplayDriver.cs
@@ -1316,10 +1128,5 @@ msgstr ""
 #: Workflows/Drivers/SetupTenantTaskDisplayDriver.cs
 msgctxt "OrchardCore.Tenants.Workflows.Drivers.SetupTenantTaskDisplayDriver"
 msgid "Database"
-msgstr ""
-
-#: Workflows/Drivers/SetupTenantTaskDisplayDriver.cs
-msgctxt "OrchardCore.Tenants.Workflows.Drivers.SetupTenantTaskDisplayDriver"
-msgid "General"
 msgstr ""
 
