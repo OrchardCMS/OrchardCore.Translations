@@ -26,11 +26,6 @@ msgctxt "OrchardCore.Features.AdminMenu"
 msgid "Tools"
 msgstr "Eszközök"
 
-#: Controllers/AdminController.cs
-msgctxt "OrchardCore.Features.Controllers.AdminController"
-msgid "Please select one or more features."
-msgstr "Válasszon ki egy vagy több funkciót."
-
 #. Format arguments: {0}: count; {1}: string.Join(", ", features.Select(f => f.Name ?? f.Id))
 #: Controllers/AdminController.cs
 #, csharp-format
@@ -48,11 +43,6 @@ msgid "The feature {1} was enabled."
 msgid_plural "The following features were enabled: {1}."
 msgstr[0] "A(z) {1} funkció engedélyezve lett."
 msgstr[1] "A következő funkciók engedélyezve lettek: {1}."
-
-#: Controllers/AdminController.cs
-msgctxt "OrchardCore.Features.Controllers.AdminController"
-msgid "This feature is always enabled and cannot be disabled."
-msgstr "Ez a funkció mindig engedélyezett, és nem tiltható le."
 
 #: Controllers/AdminController.cs
 msgctxt "OrchardCore.Features.Controllers.AdminController"
@@ -89,38 +79,13 @@ msgstr "<strong>Semmi nincs itt!</strong> A keresés vagy a szűrők nem adtak e
 
 #: Views/Admin/Features.cshtml
 msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Actions"
-msgstr "Műveletek"
-
-#: Views/Admin/Features.cshtml
-msgctxt "OrchardCore.Features.Views.Admin.Features"
 msgid "Any status"
 msgstr "Bármely állapot"
 
 #: Views/Admin/Features.cshtml
 msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Bulk Actions"
-msgstr "Tömeges műveletek"
-
-#: Views/Admin/Features.cshtml
-msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Dependencies"
-msgstr "Függőségek"
-
-#: Views/Admin/Features.cshtml
-msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Disable"
-msgstr "Letiltás"
-
-#: Views/Admin/Features.cshtml
-msgctxt "OrchardCore.Features.Views.Admin.Features"
 msgid "Disabled only"
 msgstr "Csak letiltottak"
-
-#: Views/Admin/Features.cshtml
-msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Enable"
-msgstr "Engedélyezés"
 
 #: Views/Admin/Features.cshtml
 msgctxt "OrchardCore.Features.Views.Admin.Features"
@@ -159,16 +124,6 @@ msgctxt "OrchardCore.Features.Views.Admin.Features"
 msgid "Hide on demand"
 msgstr "Igény szerinti funkciók elrejtése"
 
-#: Views/Admin/Features.cshtml
-msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Name"
-msgstr "Név"
-
-#: Views/Admin/Features.cshtml
-msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Search"
-msgstr "Keresés"
-
 #. Format arguments: {0}: "__VISIBLE__", totalFeatures; {1}: "__TOTAL__", totalFeatures
 #: Views/Admin/Features.cshtml
 #, csharp-format
@@ -178,109 +133,8 @@ msgstr "{0} / {1} funkció megjelenítése"
 
 #: Views/Admin/Features.cshtml
 msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Status"
-msgstr "Állapot"
-
-#: Views/Admin/Features.cshtml
-msgctxt "OrchardCore.Features.Views.Admin.Features"
 msgid "Visibility"
 msgstr "Láthatóság"
-
-#. Format arguments: {0}: featureName
-#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
-msgid "Are you sure you want to disable the {0} feature? Continue?"
-msgstr "Biztosan le szeretné tiltani a(z) {0} funkciót? Folytatja?"
-
-#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
-msgid "Disable"
-msgstr "Letiltás"
-
-#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
-msgid "Disable Feature"
-msgstr "Funkció letiltása"
-
-#. Format arguments: {0}: featureName; {1}: enabledDependentFeatures
-#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
-msgid "Disabling the {0} feature will also disable the following dependent features:{1}Continue?"
-msgstr "A(z) {0} funkció letiltása a következő függő funkciókat is letiltja:{1}Folytatja?"
-
-#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
-msgid "Enable"
-msgstr "Engedélyezés"
-
-#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
-msgid "No"
-msgstr "Nem"
-
-#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
-msgid "This feature is always enabled and cannot be manually disabled."
-msgstr "Ez a funkció mindig engedélyezett, ezért nem tiltható le kézzel."
-
-#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
-msgid "This feature is automatically disabled based on dependency and cannot be manually enabled."
-msgstr "Ez a funkció függőség alapján automatikusan le van tiltva, ezért nem engedélyezhető kézzel."
-
-#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
-msgid "This feature is automatically enabled based on dependency and cannot be manually disabled."
-msgstr "Ez a funkció függőség alapján automatikusan engedélyezett, ezért nem tiltható le kézzel."
-
-#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
-msgid "Yes"
-msgstr "Igen"
-
-#: Views/FeatureEntry.DefaultMeta.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.DefaultMeta.SummaryAdmin"
-msgid "Disabled"
-msgstr "Letiltva"
-
-#: Views/FeatureEntry.DefaultMeta.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.DefaultMeta.SummaryAdmin"
-msgid "Enabled"
-msgstr "Engedélyezve"
-
-#: Views/FeatureEntry.DefaultMeta.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.DefaultMeta.SummaryAdmin"
-msgid "This feature is always enabled."
-msgstr "Ez a funkció mindig engedélyezett."
-
-#: Views/FeatureEntry.DefaultMeta.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.DefaultMeta.SummaryAdmin"
-msgid "This feature is disabled."
-msgstr "Ez a funkció le van tiltva."
-
-#: Views/FeatureEntry.DefaultMeta.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.DefaultMeta.SummaryAdmin"
-msgid "This feature is enabled."
-msgstr "Ez a funkció engedélyezve van."
-
-#: Views/FeatureEntry.DefaultTags.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.DefaultTags.SummaryAdmin"
-msgid "Show indirect dependencies"
-msgstr "Közvetett függőségek megjelenítése"
-
-#: Views/FeatureEntry.DefaultTags.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Features.Views.FeatureEntry.DefaultTags.SummaryAdmin"
-msgid "This dependency is not available."
-msgstr "Ez a függőség nem érhető el."
-
-#. Format arguments: {0}: "__COUNT__", 0; {1}: categoryName
-#: Views/FeaturesGroupToolbar.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Features.Views.FeaturesGroupToolbar"
-msgid "Select all {0} features grouped under {1} category"
-msgstr "A(z) {1} kategóriába tartozó összes {0} funkció kijelölése"
 
 #: Views/Items/AllFeaturesDeploymentStep.Fields.Edit.cshtml
 msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Edit"
@@ -311,10 +165,3 @@ msgstr "Összes funkció"
 msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Thumbnail"
 msgid "Exports the state of all features."
 msgstr "Exportálja az összes funkció állapotát."
-
-#. Format arguments: {0}: Model.Value.Feature.Descriptor.Name
-#: Views/FeatureEntry.Checkbox.SummaryAdmin.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Features.Views.FeatureEntry.Checkbox.SummaryAdmin"
-msgid "Select {0}"
-msgstr "{0} kijelölése"
