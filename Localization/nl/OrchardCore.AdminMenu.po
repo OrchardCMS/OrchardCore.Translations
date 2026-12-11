@@ -1,20 +1,19 @@
-#
 msgid ""
 msgstr ""
 "Project-Id-Version: orchard-core\n"
-"PO-Revision-Date: 2026-11-03 01:05\n"
-"Language-Team: Dutch\n"
-"Language: nl_NL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-OrchardCore-Catalog-Schema: 1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Crowdin-File: /main/Localization/OrchardCore.AdminMenu.pot\n"
-"X-Crowdin-File-ID: 698\n"
-"X-Crowdin-Language: nl\n"
 "X-Crowdin-Project: orchard-core\n"
 "X-Crowdin-Project-ID: 307044\n"
-"X-OrchardCore-Catalog-Schema: 1\n"
+"X-Crowdin-Language: nl\n"
+"X-Crowdin-File: /main/Localization/OrchardCore.AdminMenu.pot\n"
+"X-Crowdin-File-ID: 698\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"PO-Revision-Date: 2026-12-11 16:45\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.AdminMenu.AdminMenu"
@@ -30,6 +29,16 @@ msgstr "Hulpmiddelen"
 msgctxt "OrchardCore.AdminMenu.AdminMenuLocalizationSources"
 msgid "Admin Menus"
 msgstr "Beheermenus"
+
+#: AdminNodes/LinkAdminNodeDriver.cs
+msgctxt "OrchardCore.AdminMenu.AdminNodes.LinkAdminNodeDriver"
+msgid "Link"
+msgstr "Koppeling"
+
+#: AdminNodes/PlaceholderAdminNodeDriver.cs
+msgctxt "OrchardCore.AdminMenu.AdminNodes.PlaceholderAdminNodeDriver"
+msgid "Placeholder"
+msgstr "Plaatshouder"
 
 #: Controllers/MenuController.cs
 msgctxt "OrchardCore.AdminMenu.Controllers.MenuController"
@@ -91,6 +100,16 @@ msgctxt "OrchardCore.AdminMenu.Controllers.NodeController"
 msgid "The admin node has validation errors."
 msgstr "Het beheerder knooppunt heeft validatiefouten."
 
+#: Deployment/AdminMenuDeploymentStepDriver.cs
+msgctxt "OrchardCore.AdminMenu.Deployment.AdminMenuDeploymentStepDriver"
+msgid "Admin menus"
+msgstr "Beheermenus"
+
+#: Drivers/AdminNodePositionDisplayDriver.cs
+msgctxt "OrchardCore.AdminMenu.Drivers.AdminNodePositionDisplayDriver"
+msgid "Position"
+msgstr "Positie"
+
 #. Format arguments: {0}
 #: Permissions.cs
 #, csharp-format
@@ -112,6 +131,38 @@ msgstr "Inschakelen"
 msgctxt "OrchardCore.AdminMenu.Views.AdminMenuEntry.Buttons.SummaryAdmin"
 msgid "Edit Nodes"
 msgstr "Knooppunten bewerken"
+
+#. Format arguments: {0}: Model.Value.AdminMenu.Name
+#: Views/AdminMenuEntry.Checkbox.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.AdminMenu.Views.AdminMenuEntry.Checkbox.SummaryAdmin"
+msgid "Select {0}"
+msgstr "Selecteer {0}"
+
+#: Views/AdminNodePosition.Edit.cshtml
+msgctxt "OrchardCore.AdminMenu.Views.AdminNodePosition.Edit"
+msgid "Position Order"
+msgstr "Positievolgorde"
+
+#: Views/AdminNodePosition.Edit.cshtml
+msgctxt "OrchardCore.AdminMenu.Views.AdminNodePosition.Edit"
+msgid "Selection Priority"
+msgstr "Selectieprioriteit"
+
+#: Views/AdminNodePosition.Edit.cshtml
+msgctxt "OrchardCore.AdminMenu.Views.AdminNodePosition.Edit"
+msgid "The position order of this link in the admin menu."
+msgstr "De positievolgorde van deze koppeling in het beheermenu."
+
+#: Views/AdminNodePosition.Edit.cshtml
+msgctxt "OrchardCore.AdminMenu.Views.AdminNodePosition.Edit"
+msgid "The priority of this link to be displayed as active instead of another one when both are pointing to the same url. The link with the highest value has the active status in the navigation."
+msgstr "De prioriteit waarmee deze koppeling actief wordt weergegeven in plaats van een andere koppeling wanneer beide naar dezelfde URL verwijzen. De koppeling met de hoogste waarde krijgt de actieve status in de navigatie."
+
+#: Views/Items/AdminMenuDeploymentStep.Fields.Edit.cshtml
+msgctxt "OrchardCore.AdminMenu.Views.Items.AdminMenuDeploymentStep.Fields.Edit"
+msgid "Adds all the admin menus to the plan."
+msgstr "Voegt alle beheermenus toe aan het plan."
 
 #: Views/Items/AdminMenuDeploymentStep.Fields.Summary.cshtml
 msgctxt "OrchardCore.AdminMenu.Views.Items.AdminMenuDeploymentStep.Fields.Summary"
@@ -147,6 +198,13 @@ msgstr "Koppelingstekst"
 msgctxt "OrchardCore.AdminMenu.Views.Items.LinkAdminNode.Fields.TreeEdit"
 msgid "Link Url"
 msgstr "Koppeling URL"
+
+#. Format arguments: {0}: "{0}"
+#: Views/Items/LinkAdminNode.Fields.TreeEdit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.AdminMenu.Views.Items.LinkAdminNode.Fields.TreeEdit"
+msgid "No permissions match {0}"
+msgstr "Geen machtigingen komen overeen met {0}"
 
 #: Views/Items/LinkAdminNode.Fields.TreeEdit.cshtml
 msgctxt "OrchardCore.AdminMenu.Views.Items.LinkAdminNode.Fields.TreeEdit"
@@ -213,6 +271,11 @@ msgctxt "OrchardCore.AdminMenu.Views.Items.LinkAdminNode.Fields.TreeEdit"
 msgid "The url of the link. A link will be shown only if it or one of their children have a url. The url will be relative to the root of the admin site"
 msgstr "De URL van de link. Een link wordt alleen weergegeven als deze of een van de onderliggende items een URL heeft. De URL is relatief ten opzichte van de hoofdmap van de beheersite."
 
+#: Views/Items/LinkAdminNode.Fields.TreeEdit.cshtml
+msgctxt "OrchardCore.AdminMenu.Views.Items.LinkAdminNode.Fields.TreeEdit"
+msgid "Type to search"
+msgstr "Typ om te zoeken"
+
 #: Views/Items/LinkAdminNode.Fields.TreeSummary.cshtml
 msgctxt "OrchardCore.AdminMenu.Views.Items.LinkAdminNode.Fields.TreeSummary"
 msgid "Link"
@@ -237,6 +300,13 @@ msgstr "Icoon"
 msgctxt "OrchardCore.AdminMenu.Views.Items.PlaceholderAdminNode.Fields.TreeEdit"
 msgid "Link Text"
 msgstr "Link tekst"
+
+#. Format arguments: {0}: "{0}"
+#: Views/Items/PlaceholderAdminNode.Fields.TreeEdit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.AdminMenu.Views.Items.PlaceholderAdminNode.Fields.TreeEdit"
+msgid "No permissions match {0}"
+msgstr "Geen machtigingen komen overeen met {0}"
 
 #: Views/Items/PlaceholderAdminNode.Fields.TreeEdit.cshtml
 msgctxt "OrchardCore.AdminMenu.Views.Items.PlaceholderAdminNode.Fields.TreeEdit"
@@ -267,6 +337,11 @@ msgstr "De bevoegdheden die nodig zijn om dit menu-item weer te geven (optioneel
 msgctxt "OrchardCore.AdminMenu.Views.Items.PlaceholderAdminNode.Fields.TreeEdit"
 msgid "The text of the menu item as it will be shown in the tree."
 msgstr "De tekst van het menu-item zoals het zal worden weergegeven in de boomstructuur."
+
+#: Views/Items/PlaceholderAdminNode.Fields.TreeEdit.cshtml
+msgctxt "OrchardCore.AdminMenu.Views.Items.PlaceholderAdminNode.Fields.TreeEdit"
+msgid "Type to search"
+msgstr "Typ om te zoeken"
 
 #: Views/Items/PlaceholderAdminNode.Fields.TreeSummary.cshtml
 msgctxt "OrchardCore.AdminMenu.Views.Items.PlaceholderAdminNode.Fields.TreeSummary"
@@ -443,78 +518,3 @@ msgctxt "OrchardCore.AdminMenu.Views.Node.List"
 msgid "There was an error when moving the tree node."
 msgstr "Er is een fout opgetreden bij het verplaatsen van het knooppunt."
 
-#: AdminNodes/LinkAdminNodeDriver.cs
-msgctxt "OrchardCore.AdminMenu.AdminNodes.LinkAdminNodeDriver"
-msgid "Link"
-msgstr "Koppeling"
-
-#: AdminNodes/PlaceholderAdminNodeDriver.cs
-msgctxt "OrchardCore.AdminMenu.AdminNodes.PlaceholderAdminNodeDriver"
-msgid "Placeholder"
-msgstr "Plaatshouder"
-
-#: Deployment/AdminMenuDeploymentStepDriver.cs
-msgctxt "OrchardCore.AdminMenu.Deployment.AdminMenuDeploymentStepDriver"
-msgid "Admin menus"
-msgstr "Beheermenus"
-
-#: Drivers/AdminNodePositionDisplayDriver.cs
-msgctxt "OrchardCore.AdminMenu.Drivers.AdminNodePositionDisplayDriver"
-msgid "Position"
-msgstr "Positie"
-
-#. Format arguments: {0}: Model.Value.AdminMenu.Name
-#: Views/AdminMenuEntry.Checkbox.SummaryAdmin.cshtml
-#, csharp-format
-msgctxt "OrchardCore.AdminMenu.Views.AdminMenuEntry.Checkbox.SummaryAdmin"
-msgid "Select {0}"
-msgstr "Selecteer {0}"
-
-#: Views/AdminNodePosition.Edit.cshtml
-msgctxt "OrchardCore.AdminMenu.Views.AdminNodePosition.Edit"
-msgid "Position Order"
-msgstr "Positievolgorde"
-
-#: Views/AdminNodePosition.Edit.cshtml
-msgctxt "OrchardCore.AdminMenu.Views.AdminNodePosition.Edit"
-msgid "Selection Priority"
-msgstr "Selectieprioriteit"
-
-#: Views/AdminNodePosition.Edit.cshtml
-msgctxt "OrchardCore.AdminMenu.Views.AdminNodePosition.Edit"
-msgid "The position order of this link in the admin menu."
-msgstr "De positievolgorde van deze koppeling in het beheermenu."
-
-#: Views/AdminNodePosition.Edit.cshtml
-msgctxt "OrchardCore.AdminMenu.Views.AdminNodePosition.Edit"
-msgid "The priority of this link to be displayed as active instead of another one when both are pointing to the same url. The link with the highest value has the active status in the navigation."
-msgstr "De prioriteit waarmee deze koppeling actief wordt weergegeven in plaats van een andere koppeling wanneer beide naar dezelfde URL verwijzen. De koppeling met de hoogste waarde krijgt de actieve status in de navigatie."
-
-#: Views/Items/AdminMenuDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.AdminMenu.Views.Items.AdminMenuDeploymentStep.Fields.Edit"
-msgid "Adds all the admin menus to the plan."
-msgstr "Voegt alle beheermenus toe aan het plan."
-
-#. Format arguments: {0}: "{0}"
-#: Views/Items/LinkAdminNode.Fields.TreeEdit.cshtml
-#, csharp-format
-msgctxt "OrchardCore.AdminMenu.Views.Items.LinkAdminNode.Fields.TreeEdit"
-msgid "No permissions match {0}"
-msgstr "Geen machtigingen komen overeen met {0}"
-
-#: Views/Items/LinkAdminNode.Fields.TreeEdit.cshtml
-msgctxt "OrchardCore.AdminMenu.Views.Items.LinkAdminNode.Fields.TreeEdit"
-msgid "Type to search"
-msgstr "Typ om te zoeken"
-
-#. Format arguments: {0}: "{0}"
-#: Views/Items/PlaceholderAdminNode.Fields.TreeEdit.cshtml
-#, csharp-format
-msgctxt "OrchardCore.AdminMenu.Views.Items.PlaceholderAdminNode.Fields.TreeEdit"
-msgid "No permissions match {0}"
-msgstr "Geen machtigingen komen overeen met {0}"
-
-#: Views/Items/PlaceholderAdminNode.Fields.TreeEdit.cshtml
-msgctxt "OrchardCore.AdminMenu.Views.Items.PlaceholderAdminNode.Fields.TreeEdit"
-msgid "Type to search"
-msgstr "Typ om te zoeken"
