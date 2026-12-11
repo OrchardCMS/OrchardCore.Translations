@@ -1,20 +1,19 @@
-#
 msgid ""
 msgstr ""
 "Project-Id-Version: orchard-core\n"
-"PO-Revision-Date: 2026-11-12 18:22\n"
-"Language-Team: Dutch\n"
-"Language: nl_NL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-OrchardCore-Catalog-Schema: 1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Crowdin-File: /main/Localization/OrchardCore.DataPipelines.pot\n"
-"X-Crowdin-File-ID: 1017\n"
-"X-Crowdin-Language: nl\n"
 "X-Crowdin-Project: orchard-core\n"
 "X-Crowdin-Project-ID: 307044\n"
-"X-OrchardCore-Catalog-Schema: 1\n"
+"X-Crowdin-Language: nl\n"
+"X-Crowdin-File: /main/Localization/OrchardCore.DataPipelines.pot\n"
+"X-Crowdin-File-ID: 1017\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"PO-Revision-Date: 2026-12-11 17:08\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.DataPipelines.AdminMenu"
@@ -150,6 +149,11 @@ msgstr "Gegevens"
 #: DataPipelinesLocalizationSources.cs
 msgctxt "OrchardCore.DataPipelines.DataPipelinesLocalizationSources"
 msgid "Data Pipelines"
+msgstr "Gegevenspijplijnen"
+
+#: Deployment/DataPipelinesDeploymentStepDriver.cs
+msgctxt "OrchardCore.DataPipelines.Deployment.DataPipelinesDeploymentStepDriver"
+msgid "Data pipelines"
 msgstr "Gegevenspijplijnen"
 
 #: Drivers/TransformStepDisplayDrivers.cs
@@ -301,7 +305,7 @@ msgstr "Schakel de functie Gebruikers in om links met gebruikers te delen."
 #, csharp-format
 msgctxt "OrchardCore.DataPipelines.SharedLinks.SharedLinkManager"
 msgid "Open {0}"
-msgstr "Open {0}"
+msgstr ""
 
 #. Format arguments: {0}: count; {1}: expires
 #: SharedLinks/SharedLinkManager.cs
@@ -909,6 +913,11 @@ msgstr "Pijplijn openen"
 
 #: Views/Admin/Runs.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Admin.Runs"
+msgid "Pipeline"
+msgstr "Pijplijn"
+
+#: Views/Admin/Runs.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.Admin.Runs"
 msgid "Queued"
 msgstr "In wachtrij"
 
@@ -945,6 +954,11 @@ msgstr "Gestart door"
 msgctxt "OrchardCore.DataPipelines.Views.Admin.Runs"
 msgid "The runs of {0}, the most recent first."
 msgstr "De uitvoeringen van {0}, met de meest recente eerst."
+
+#: Views/Admin/Runs.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.Admin.Runs"
+msgid "Version"
+msgstr "Versie"
 
 #: Views/Aggregate.Fields.Design.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Aggregate.Fields.Design"
@@ -1184,6 +1198,11 @@ msgctxt "OrchardCore.DataPipelines.Views.CreateFile.Fields.Edit"
 msgid "Worksheet names"
 msgstr "Werkbladnamen"
 
+#: Views/DataPipelineCreateGeneral.Edit.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineCreateGeneral.Edit"
+msgid "You design the pipeline next: add a source to read data from, then the steps that transform and deliver it."
+msgstr "Hierna ontwerpt u de pijplijn: voeg een bron toe om gegevens uit te lezen en vervolgens de stappen die deze gegevens omzetten en afleveren."
+
 #: Views/DataPipelineDesigner/DataPipelineDesignerSettings.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.DataPipelineDesigner.DataPipelineDesignerSettings"
 msgid "A disabled pipeline doesn't run, whether it is started by a user or a workflow."
@@ -1198,6 +1217,158 @@ msgstr "Beschrijving"
 msgctxt "OrchardCore.DataPipelines.Views.DataPipelineDesigner.DataPipelineDesignerSettings"
 msgid "What the pipeline does, shown in the list of pipelines."
 msgstr "Wat de pijplijn doet, weergegeven in de lijst met pijplijnen."
+
+#. Format arguments: {0}: pipeline.Name
+#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
+msgid "Are you sure you want to delete the pipeline '{0}', its versions and its run history?"
+msgstr "Weet u zeker dat u de pijplijn '{0}', de versies en de uitvoeringsgeschiedenis wilt verwijderen?"
+
+#. Format arguments: {0}: pipeline.Name
+#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
+msgid "Forget what the runs of the pipeline '{0}' kept, such as how far its sources read new rows? Its next run starts over, and may deliver data again."
+msgstr "De gegevens wissen die uitvoeringen van pijplijn '{0}' hebben bijgehouden, zoals tot waar de bronnen nieuwe rijen hebben gelezen? De volgende uitvoering begint opnieuw en kan gegevens opnieuw afleveren."
+
+#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
+msgid "Run"
+msgstr "Uitvoeren"
+
+#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
+msgid "Run history"
+msgstr "Uitvoeringsgeschiedenis"
+
+#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
+msgid "Run now"
+msgstr "Nu uitvoeren"
+
+#. Format arguments: {0}: pipeline.Name
+#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
+msgid "Run the pipeline '{0}' now?"
+msgstr "De pijplijn '{0}' nu uitvoeren?"
+
+#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
+msgid "Start over"
+msgstr "Opnieuw beginnen"
+
+#: Views/DataPipelineEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Buttons.SummaryAdmin"
+msgid "View"
+msgstr "Bekijken"
+
+#: Views/DataPipelineEntry.LastRun.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.LastRun.SummaryAdmin"
+msgid "Last run"
+msgstr "Laatste uitvoering"
+
+#: Views/DataPipelineEntry.Modified.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Modified.SummaryAdmin"
+msgid "Modified"
+msgstr "Gewijzigd"
+
+#: Views/DataPipelineEntry.Status.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Status.SummaryAdmin"
+msgid "Draft"
+msgstr "Concept"
+
+#: Views/DataPipelineEntry.Status.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Status.SummaryAdmin"
+msgid "Publish the pipeline to run it."
+msgstr "Publiceer de pijplijn om deze uit te voeren."
+
+#: Views/DataPipelineEntry.Status.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Status.SummaryAdmin"
+msgid "The published version runs."
+msgstr "De gepubliceerde versie wordt uitgevoerd."
+
+#: Views/DataPipelineEntry.Status.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Status.SummaryAdmin"
+msgid "Unpublished changes"
+msgstr "Niet-gepubliceerde wijzigingen"
+
+#. Format arguments: {0}: pipeline.PublishedVersionNumber
+#: Views/DataPipelineEntry.Status.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Status.SummaryAdmin"
+msgid "Version {0}"
+msgstr "Versie {0}"
+
+#: Views/DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin"
+msgid "Cancel the run"
+msgstr "De uitvoering annuleren"
+
+#: Views/DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin"
+msgid "Cancel this run?"
+msgstr "Deze uitvoering annuleren?"
+
+#: Views/DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin"
+msgid "Open the pipeline"
+msgstr "De pijplijn openen"
+
+#: Views/DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin"
+msgid "Run history of the pipeline"
+msgstr "Uitvoeringsgeschiedenis van de pijplijn"
+
+#: Views/DataPipelineRunEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Buttons.SummaryAdmin"
+msgid "Details"
+msgstr ""
+
+#: Views/DataPipelineRunEntry.Duration.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Duration.SummaryAdmin"
+msgid "Duration"
+msgstr "Duur"
+
+#. Format arguments: {0}: (completed - started).TotalSeconds
+#: Views/DataPipelineRunEntry.Duration.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Duration.SummaryAdmin"
+msgid "{0:N1} s"
+msgstr ""
+
+#: Views/DataPipelineRunEntry.Queued.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Queued.SummaryAdmin"
+msgid "Queued"
+msgstr "In wachtrij geplaatst"
+
+#: Views/DataPipelineRunEntry.Trigger.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Trigger.SummaryAdmin"
+msgid "Started by"
+msgstr "Gestart door"
+
+#: Views/DataPipelineRunEntry.Version.SummaryAdmin.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Version.SummaryAdmin"
+msgid "The version that ran"
+msgstr "De uitgevoerde versie"
+
+#. Format arguments: {0}: run.VersionNumber
+#: Views/DataPipelineRunEntry.Version.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Version.SummaryAdmin"
+msgid "Version {0}"
+msgstr "Versie {0}"
+
+#: Views/DataPipelineRunsFilters.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunsFilters"
+msgid "Every status"
+msgstr "Alle statussen"
+
+#: Views/DataPipelineRunsFilters.cshtml
+msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunsFilters"
+msgid "Filter by status"
+msgstr "Filteren op status"
 
 #: Views/DataPipelineStepTitle.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.DataPipelineStepTitle.Edit"
@@ -1224,8 +1395,8 @@ msgstr[1] "{0} velden"
 msgctxt "OrchardCore.DataPipelines.Views.DataSource.Fields.Design"
 msgid "1 filter"
 msgid_plural "{0} filters"
-msgstr[0] "1 filter"
-msgstr[1] "{0} filters"
+msgstr[0] ""
+msgstr[1] ""
 
 #: Views/DataSource.Fields.Design.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.DataSource.Fields.Design"
@@ -1292,7 +1463,7 @@ msgstr "Te lezen velden"
 #: Views/DataSource.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.DataSource.Fields.Edit"
 msgid "Filters"
-msgstr "Filters"
+msgstr ""
 
 #: Views/DataSource.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.DataSource.Fields.Edit"
@@ -1319,7 +1490,7 @@ msgstr "Alleen de rijen die aan alle filters voldoen, worden gelezen. Datums en 
 #: Views/DataSource.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.DataSource.Fields.Edit"
 msgid "Parameters"
-msgstr "Parameters"
+msgstr ""
 
 #: Views/DataSource.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.DataSource.Fields.Edit"
@@ -1547,7 +1718,7 @@ msgstr "Gegevenspijplijn"
 #: Views/Items/RunDataPipelineTask.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Items.RunDataPipelineTask.Fields.Edit"
 msgid "Parameters"
-msgstr "Parameters"
+msgstr ""
 
 #: Views/Items/RunDataPipelineTask.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Items.RunDataPipelineTask.Fields.Edit"
@@ -1604,17 +1775,17 @@ msgstr "Volledige join"
 #: Views/Join.Fields.Design.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Join.Fields.Design"
 msgid "Inner join"
-msgstr "Inner join"
+msgstr ""
 
 #: Views/Join.Fields.Design.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Join.Fields.Design"
 msgid "Left join"
-msgstr "Left join"
+msgstr ""
 
 #: Views/Join.Fields.Design.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Join.Fields.Design"
 msgid "Right join"
-msgstr "Right join"
+msgstr ""
 
 #: Views/Join.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Join.Fields.Edit"
@@ -1918,7 +2089,7 @@ msgstr[1] "{0} ontvangers"
 #: Views/SendByEmail.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendByEmail.Fields.Edit"
 msgid "Bcc"
-msgstr "Bcc"
+msgstr ""
 
 #: Views/SendByEmail.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendByEmail.Fields.Edit"
@@ -1933,7 +2104,7 @@ msgstr "Standaard wordt er geen e-mail verzonden wanneer de stap geen bestanden 
 #: Views/SendByEmail.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendByEmail.Fields.Edit"
 msgid "Cc"
-msgstr "Cc"
+msgstr ""
 
 #: Views/SendByEmail.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendByEmail.Fields.Edit"
@@ -2015,7 +2186,7 @@ msgstr "Bearer-token"
 #: Views/SendToWebApi.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendToWebApi.Fields.Edit"
 msgid "Body"
-msgstr "Body"
+msgstr ""
 
 #: Views/SendToWebApi.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendToWebApi.Fields.Edit"
@@ -2030,12 +2201,12 @@ msgstr "Formulierveld"
 #: Views/SendToWebApi.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendToWebApi.Fields.Edit"
 msgid "Header"
-msgstr "Header"
+msgstr ""
 
 #: Views/SendToWebApi.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendToWebApi.Fields.Edit"
 msgid "Headers"
-msgstr "Headers"
+msgstr ""
 
 #: Views/SendToWebApi.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendToWebApi.Fields.Edit"
@@ -2115,12 +2286,12 @@ msgstr "Time-out (seconden)"
 #: Views/SendToWebApi.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendToWebApi.Fields.Edit"
 msgid "Token"
-msgstr "Token"
+msgstr ""
 
 #: Views/SendToWebApi.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendToWebApi.Fields.Edit"
 msgid "URL"
-msgstr "URL"
+msgstr ""
 
 #: Views/SendToWebApi.Fields.Edit.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.SendToWebApi.Fields.Edit"
@@ -2468,7 +2639,7 @@ msgstr "Functie"
 #: Views/Shared/DataPipelineMeasureRow.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Shared.DataPipelineMeasureRow"
 msgid "Maximum"
-msgstr "Maximum"
+msgstr ""
 
 #: Views/Shared/DataPipelineMeasureRow.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Shared.DataPipelineMeasureRow"
@@ -2478,7 +2649,7 @@ msgstr "Mediaan"
 #: Views/Shared/DataPipelineMeasureRow.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Shared.DataPipelineMeasureRow"
 msgid "Minimum"
-msgstr "Minimum"
+msgstr ""
 
 #: Views/Shared/DataPipelineMeasureRow.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Shared.DataPipelineMeasureRow"
@@ -2538,7 +2709,7 @@ msgstr "Tekst"
 #: Views/Shared/DataPipelineSelectedFieldRow.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Shared.DataPipelineSelectedFieldRow"
 msgid "Type"
-msgstr "Type"
+msgstr ""
 
 #: Views/Shared/DataPipelineSortRow.cshtml
 msgctxt "OrchardCore.DataPipelines.Views.Shared.DataPipelineSortRow"
@@ -2696,8 +2867,8 @@ msgstr "De bron bekijken"
 msgctxt "OrchardCore.DataPipelines.Views.SharedLinksAdmin.Index"
 msgid "{0} item"
 msgid_plural "{0} items"
-msgstr[0] "{0} item"
-msgstr[1] "{0} items"
+msgstr[0] ""
+msgstr[1] ""
 
 #. Format arguments: {0}: link.Uses; {1}: link.MaxUses
 #: Views/SharedLinksAdmin/Index.cshtml
@@ -3031,174 +3202,3 @@ msgctxt "OrchardCore.DataSources.Users.UsersDataSource"
 msgid "Users"
 msgstr "Gebruikers"
 
-#: Deployment/DataPipelinesDeploymentStepDriver.cs
-msgctxt "OrchardCore.DataPipelines.Deployment.DataPipelinesDeploymentStepDriver"
-msgid "Data pipelines"
-msgstr "Gegevenspijplijnen"
-
-#: Views/Admin/Runs.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.Admin.Runs"
-msgid "Pipeline"
-msgstr "Pijplijn"
-
-#: Views/Admin/Runs.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.Admin.Runs"
-msgid "Version"
-msgstr "Versie"
-
-#: Views/DataPipelineCreateGeneral.Edit.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineCreateGeneral.Edit"
-msgid "You design the pipeline next: add a source to read data from, then the steps that transform and deliver it."
-msgstr "Hierna ontwerpt u de pijplijn: voeg een bron toe om gegevens uit te lezen en vervolgens de stappen die deze gegevens omzetten en afleveren."
-
-#. Format arguments: {0}: pipeline.Name
-#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
-#, csharp-format
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
-msgid "Are you sure you want to delete the pipeline '{0}', its versions and its run history?"
-msgstr "Weet u zeker dat u de pijplijn '{0}', de versies en de uitvoeringsgeschiedenis wilt verwijderen?"
-
-#. Format arguments: {0}: pipeline.Name
-#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
-#, csharp-format
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
-msgid "Forget what the runs of the pipeline '{0}' kept, such as how far its sources read new rows? Its next run starts over, and may deliver data again."
-msgstr "De gegevens wissen die uitvoeringen van pijplijn '{0}' hebben bijgehouden, zoals tot waar de bronnen nieuwe rijen hebben gelezen? De volgende uitvoering begint opnieuw en kan gegevens opnieuw afleveren."
-
-#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
-msgid "Run"
-msgstr "Uitvoeren"
-
-#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
-msgid "Run history"
-msgstr "Uitvoeringsgeschiedenis"
-
-#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
-msgid "Run now"
-msgstr "Nu uitvoeren"
-
-#. Format arguments: {0}: pipeline.Name
-#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
-#, csharp-format
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
-msgid "Run the pipeline '{0}' now?"
-msgstr "De pijplijn '{0}' nu uitvoeren?"
-
-#: Views/DataPipelineEntry.ActionsMenuItems.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.ActionsMenuItems.SummaryAdmin"
-msgid "Start over"
-msgstr "Opnieuw beginnen"
-
-#: Views/DataPipelineEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Buttons.SummaryAdmin"
-msgid "View"
-msgstr "Bekijken"
-
-#: Views/DataPipelineEntry.LastRun.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.LastRun.SummaryAdmin"
-msgid "Last run"
-msgstr "Laatste uitvoering"
-
-#: Views/DataPipelineEntry.Modified.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Modified.SummaryAdmin"
-msgid "Modified"
-msgstr "Gewijzigd"
-
-#: Views/DataPipelineEntry.Status.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Status.SummaryAdmin"
-msgid "Draft"
-msgstr "Concept"
-
-#: Views/DataPipelineEntry.Status.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Status.SummaryAdmin"
-msgid "Publish the pipeline to run it."
-msgstr "Publiceer de pijplijn om deze uit te voeren."
-
-#: Views/DataPipelineEntry.Status.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Status.SummaryAdmin"
-msgid "The published version runs."
-msgstr "De gepubliceerde versie wordt uitgevoerd."
-
-#: Views/DataPipelineEntry.Status.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Status.SummaryAdmin"
-msgid "Unpublished changes"
-msgstr "Niet-gepubliceerde wijzigingen"
-
-#. Format arguments: {0}: pipeline.PublishedVersionNumber
-#: Views/DataPipelineEntry.Status.SummaryAdmin.cshtml
-#, csharp-format
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineEntry.Status.SummaryAdmin"
-msgid "Version {0}"
-msgstr "Versie {0}"
-
-#: Views/DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin"
-msgid "Cancel the run"
-msgstr "De uitvoering annuleren"
-
-#: Views/DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin"
-msgid "Cancel this run?"
-msgstr "Deze uitvoering annuleren?"
-
-#: Views/DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin"
-msgid "Open the pipeline"
-msgstr "De pijplijn openen"
-
-#: Views/DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.ActionsMenuItems.SummaryAdmin"
-msgid "Run history of the pipeline"
-msgstr "Uitvoeringsgeschiedenis van de pijplijn"
-
-#: Views/DataPipelineRunEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Buttons.SummaryAdmin"
-msgid "Details"
-msgstr "Details"
-
-#: Views/DataPipelineRunEntry.Duration.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Duration.SummaryAdmin"
-msgid "Duration"
-msgstr "Duur"
-
-#. Format arguments: {0}: (completed - started).TotalSeconds
-#: Views/DataPipelineRunEntry.Duration.SummaryAdmin.cshtml
-#, csharp-format
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Duration.SummaryAdmin"
-msgid "{0:N1} s"
-msgstr "{0:N1} s"
-
-#: Views/DataPipelineRunEntry.Queued.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Queued.SummaryAdmin"
-msgid "Queued"
-msgstr "In wachtrij geplaatst"
-
-#: Views/DataPipelineRunEntry.Trigger.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Trigger.SummaryAdmin"
-msgid "Started by"
-msgstr "Gestart door"
-
-#: Views/DataPipelineRunEntry.Version.SummaryAdmin.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Version.SummaryAdmin"
-msgid "The version that ran"
-msgstr "De uitgevoerde versie"
-
-#. Format arguments: {0}: run.VersionNumber
-#: Views/DataPipelineRunEntry.Version.SummaryAdmin.cshtml
-#, csharp-format
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunEntry.Version.SummaryAdmin"
-msgid "Version {0}"
-msgstr "Versie {0}"
-
-#: Views/DataPipelineRunsFilters.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunsFilters"
-msgid "Every status"
-msgstr "Alle statussen"
-
-#: Views/DataPipelineRunsFilters.cshtml
-msgctxt "OrchardCore.DataPipelines.Views.DataPipelineRunsFilters"
-msgid "Filter by status"
-msgstr "Filteren op status"
