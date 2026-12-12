@@ -105,3 +105,632 @@ msgstr "Téma váltása"
 msgctxt "TheAdmin.Views.Layout"
 msgid "More actions"
 msgstr "További műveletek"
+
+#: Controllers/SchemesController.cs
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "Enter the name of a font, or several separated by commas, or leave it empty to use the font of the text. A name holds only letters, digits, spaces, dashes, underscores and dots."
+msgstr "Adjon meg egy betűtípus nevét, vagy vesszővel elválasztva több nevet, vagy hagyja üresen a szöveg betűtípusának használatához. A név csak betűket, számokat, szóközöket, kötőjeleket, aláhúzásjeleket és pontokat tartalmazhat."
+
+#: Controllers/SchemesController.cs
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "Enter the name of a font, or several separated by commas. A name holds only letters, digits, spaces, dashes, underscores and dots."
+msgstr "Adjon meg egy betűtípus nevét, vagy vesszővel elválasztva több nevet. A név csak betűket, számokat, szóközöket, kötőjeleket, aláhúzásjeleket és pontokat tartalmazhat."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> is now the default scheme."
+msgstr "A(z) <strong>{0}</strong> séma mostantól az alapértelmezett séma."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> is the default scheme and can't be deleted. Set another scheme as the default first."
+msgstr "A(z) <strong>{0}</strong> séma az alapértelmezett séma, ezért nem törölhető. Előbb állítson be másik sémát alapértelmezettként."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was added."
+msgstr "A(z) <strong>{0}</strong> séma hozzáadva."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was deleted."
+msgstr "A(z) <strong>{0}</strong> séma törölve."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was saved."
+msgstr "A(z) <strong>{0}</strong> séma mentve."
+
+#. Format arguments: {0}: scheme.Id; {1}: AdminSchemeLayout.MinContentWidth; {2}: AdminSchemeLayout.MaxContentWidth
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has a ContentWidth out of range: {1} to {2} pixels, or none for the whole width."
+msgstr "A(z) '{0}' séma ContentWidth értéke tartományon kívül esik: {1}–{2} képpont, vagy nincs megadva a teljes szélességhez."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has a FontFamily or HeadingFontFamily that is not a font name or a list of them separated by commas (letters, digits, spaces, dashes, underscores and dots), or a FontScale (0.875 to 1.125), RadiusScale (0 to 1.5) or Density (0.75 to 1.25) out of range."
+msgstr "A(z) '{0}' séma FontFamily vagy HeadingFontFamily értéke nem betűtípusnév vagy vesszővel elválasztott ilyen nevek listája (betűk, számok, szóközök, kötőjelek, aláhúzásjelek és pontok), illetve a FontScale (0,875–1,125), a RadiusScale (0–1,5) vagy a Density (0,75–1,25) értéke tartományon kívül esik."
+
+#. Format arguments: {0}: scheme.Id; {1}: string.Join(", ", invalid)
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has values of the wrong type: {1}. ItemId, Name, the colors and the fonts are strings, LightMenu and HorizontalFormLayout are booleans, Position and ContentWidth are whole numbers, and the other settings are numbers."
+msgstr "A(z) '{0}' séma értékei helytelen típusúak: {1}. Az ItemId, a Name, a színek és a betűtípusok karakterláncok, a LightMenu és a HorizontalFormLayout logikai értékek, a Position és a ContentWidth egész számok, a többi beállítás pedig szám."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' needs a name, four '#rrggbb' colors (Primary, Deep, Ink, Accent), and '#rrggbb' optional colors."
+msgstr "A(z) '{0}' sémának névre, négy '#rrggbb' színre (Primary, Deep, Ink, Accent) és opcionális '#rrggbb' színekre van szüksége."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme id '{0}' is not valid: it must start with a lowercase letter and hold only lowercase letters, digits and dashes."
+msgstr "A(z) '{0}' sémaazonosító érvénytelen: kisbetűvel kell kezdődnie, és csak kisbetűket, számokat és kötőjeleket tartalmazhat."
+
+#. Format arguments: {0}: defaultId
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "There is no scheme '{0}' to make the default scheme."
+msgstr "Nincs '{0}' nevű séma, amelyet alapértelmezettként lehetne beállítani."
+
+#: TheAdminLocalizationSources.cs
+msgctxt "OrchardCore.Themes.TheAdmin.TheAdminLocalizationSources"
+msgid "Admin schemes"
+msgstr "Admin sémák"
+
+#: TheAdminLocalizationSources.cs
+msgctxt "OrchardCore.Themes.TheAdmin.TheAdminLocalizationSources"
+msgid "Theming"
+msgstr "Témázás"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "3 items"
+msgstr "3 elem"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "A field"
+msgstr "Egy mező"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "A record"
+msgstr "Egy rekord"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Another record"
+msgstr "Másik rekord"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Content"
+msgstr "Tartalom"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Content items"
+msgstr "Tartalomelemek"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Draft"
+msgstr "Piszkozat"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Page title"
+msgstr "Oldalcím"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Preview in dark mode"
+msgstr "Előnézet sötét módban"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Preview in light mode"
+msgstr "Előnézet világos módban"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Published"
+msgstr "Közzétéve"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Site"
+msgstr "Webhely"
+
+#. Format arguments: {0}: Model.Value.Scheme.Name
+#: Views/Items/AdminScheme.ActionsMenu.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Items.AdminScheme.ActionsMenu.SummaryAdmin"
+msgid "Delete the scheme {0}? Users who picked it go back to the site's default scheme."
+msgstr "Törli a(z) {0} sémát? Azok a felhasználók, akik ezt választották, visszatérnek a webhely alapértelmezett sémájához."
+
+#: Views/Items/AdminScheme.ActionsMenu.SummaryAdmin.cshtml
+msgctxt "TheAdmin.Views.Items.AdminScheme.ActionsMenu.SummaryAdmin"
+msgid "Set as default"
+msgstr "Beállítás alapértelmezettként"
+
+#: Views/Items/AdminScheme.Fields.SummaryAdmin.cshtml
+msgctxt "TheAdmin.Views.Items.AdminScheme.Fields.SummaryAdmin"
+msgid "Default"
+msgstr "Alapértelmezett"
+
+#. Format arguments: {0}: Model.Value.Scheme.Name
+#: Views/Items/AdminScheme.Swatch.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Items.AdminScheme.Swatch.SummaryAdmin"
+msgid "Colors of {0}"
+msgstr "A(z) {0} színei"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Edit.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Edit"
+msgid "Adds the admin schemes, and the default scheme, to the plan."
+msgstr "Hozzáadja a tervhez az admin sémákat és az alapértelmezett sémát."
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Edit.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Edit"
+msgid "Admin schemes"
+msgstr "Admin sémák"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Summary.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Summary"
+msgid "Adds the admin schemes, and the default scheme, to the plan."
+msgstr "Hozzáadja a tervhez az admin sémákat és az alapértelmezett sémát."
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Summary.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Summary"
+msgid "Admin schemes"
+msgstr "Admin sémák"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Thumbnail"
+msgid "Admin schemes"
+msgstr "Admin sémák"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Thumbnail"
+msgid "Exports the admin schemes (their colors, fonts, sizes, corners and spacing), and the default scheme."
+msgstr "Exportálja az admin sémákat (színeiket, betűtípusaikat, méreteiket, sarkaikat és térközeiket) és az alapértelmezett sémát."
+
+#: Views/Layout.cshtml
+msgctxt "TheAdmin.Views.Layout"
+msgid "Skip to content"
+msgstr "Ugrás a tartalomra"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "A light gray menu with dark text in light mode. The menu is always dark in dark mode."
+msgstr "Világosszürke menü sötét szöveggel világos módban. Sötét módban a menü mindig sötét."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Accent"
+msgstr "Kiemelőszín"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Add scheme"
+msgstr "Séma hozzáadása"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Admin schemes"
+msgstr "Admin sémák"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Advanced"
+msgstr "Speciális"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Automatic"
+msgstr "Automatikus"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Buttons, links and the current page of the menu."
+msgstr "Gombok, hivatkozások és a menü aktuális oldala."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Comfortable"
+msgstr "Kényelmes"
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Comfortable ({0}px)"
+msgstr "Kényelmes ({0} px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Compact"
+msgstr "Tömör"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Content width"
+msgstr "Tartalomszélesség"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Corners"
+msgstr "Sarkok"
+
+#. Format arguments: {0}: value.ToString("0.####", CultureInfo.CurrentCulture)
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Custom ({0})"
+msgstr "Egyéni ({0})"
+
+#. Format arguments: {0}: customWidth
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Custom ({0}px)"
+msgstr "Egyéni ({0} px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Dark page tint"
+msgstr "Sötét oldaltónus"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Deep"
+msgstr "Mély"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Default"
+msgstr "Alapértelmezett"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Density"
+msgstr "Sűrűség"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Edit scheme"
+msgstr "Séma szerkesztése"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Font"
+msgstr "Betűtípus"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Font size"
+msgstr "Betűméret"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Full width"
+msgstr "Teljes szélesség"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Heading font"
+msgstr "Címsorbetűtípus"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Headings and the top of the menu. The tint of the page, borders and dark mode surfaces is taken from it."
+msgstr "Címsorok és a menü teteje. Ezekből származik az oldal, a szegélyek és a sötét mód felületeinek tónusa."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Horizontal form layout"
+msgstr "Vízszintes űrlapelrendezés"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How colorful those surfaces are, from 0 (gray) to 1. Worked out from the deep color when empty."
+msgstr "Milyen színesek ezek a felületek, 0 (szürke) és 1 között. Üresen a mély színből számítja ki."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How much space controls and the rows of lists take. Compact fits more on a page."
+msgstr "Mennyi helyet foglalnak a vezérlők és a listák sorai. A tömör elrendezés több elemet fér el egy oldalon."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How round the corners of cards, buttons and fields are."
+msgstr "Mennyire lekerekítettek a kártyák, gombok és mezők sarkai."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How wide the content of the admin pages can be. On a wider screen it is centered, and the buttons of the bottom action bar end where it ends. A user can still switch to the full width from the top bar."
+msgstr "Milyen széles lehet az adminisztrációs oldalak tartalma. Szélesebb képernyőn középre igazodik, és az alsó műveletsáv gombjai ugyanott érnek véget. A felhasználó a felső sávból továbbra is átválthat teljes szélességre."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Ink"
+msgstr "Tintaszín"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Leave a setting empty to work it out from the four colors."
+msgstr "Hagyjon egy beállítást üresen, hogy a rendszer a négy színből számítsa ki."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Light menu"
+msgstr "Világos menü"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Links and highlights on dark surfaces, in the menu and in dark mode."
+msgstr "Hivatkozások és kiemelések sötét felületeken, a menüben és sötét módban."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "List toolbar"
+msgstr "Lista eszköztár"
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Narrow ({0}px)"
+msgstr "Keskeny ({0} px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Page"
+msgstr "Oldal"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Page tint"
+msgstr "Oldaltónus"
+
+#. Format arguments: {0}: color.Label.Value
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Pick the {0} color"
+msgstr "Válassza ki a(z) {0} színt"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Position"
+msgstr "Pozíció"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Preview"
+msgstr "Előnézet"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Primary"
+msgstr "Elsődleges"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Round"
+msgstr "Lekerekített"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Same as the text"
+msgstr "Megegyezik a szöveggel"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Scheme"
+msgstr "Séma"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Shows the label of each field of the admin forms beside its editor instead of above it, on screens at least as wide as a tablet."
+msgstr "A felügyeleti űrlapok minden mezőjének címkéjét a szerkesztő mellett, és nem felette jeleníti meg legalább táblagépméretű képernyőn."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Square"
+msgstr "Négyzetes"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Subtle"
+msgstr "Enyhe"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Surface hue"
+msgstr "Felületárnyalat"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Surface saturation"
+msgstr "Felületi telítettség"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "System font"
+msgstr "Rendszerbetűtípus"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Text on primary"
+msgstr "Szöveg az elsődleges színen"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The bar above the records of a list. The primary when empty."
+msgstr "A listaelemek feletti sáv. Üresen az elsődleges szín."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The base size of the text. Headings, labels and controls follow it."
+msgstr "A szöveg alapmérete. A címsorok, címkék és vezérlők ehhez igazodnak."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The bottom of the menu, the darkest surface."
+msgstr "A menü alsó része, a legsötétebb felület."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The color of both ends of the page's gradient in dark mode. The accent and the primary when empty."
+msgstr "Az oldal színátmenetének két végpontja sötét módban. Üresen a kiemelőszín és az elsődleges szín."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The color of both ends of the page's gradient in light mode. The primary and the accent when empty."
+msgstr "Az oldal színátmenetének két végpontja világos módban. Üresen az elsődleges szín és a kiemelőszín."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The font of page titles and headings. The font of the text when empty."
+msgstr "Az oldalcímek és címsorok betűtípusa. Üresen a szöveg betűtípusa."
+
+#. Format arguments: {0}: defaultFont
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The font of the text. {0}, the font of the theme, when empty. Type the name of another font, e.g. a font installed on your users' devices, or several separated by commas."
+msgstr "A szöveg betűtípusa. Üresen {0}, a téma betűtípusa. Írjon be egy másik betűtípus nevét, például a felhasználók eszközein telepített betűtípust, vagy vesszővel elválasztva több nevet."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The hue of the page, borders and dark mode surfaces, from 0 to 360. The deep color's when empty."
+msgstr "Az oldal, a szegélyek és a sötét mód felületeinek árnyalata 0 és 360 között. Üresen a mély szín árnyalata."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The name users see in the scheme picker."
+msgstr "A felhasználók által a sémaválasztóban látott név."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The page in light mode. A pale tone of the hue when empty."
+msgstr "Az oldal világos módban. Üresen az árnyalat halvány tónusa."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The text of buttons and of the current page. White, or a dark color on a light primary, when empty."
+msgstr "A gombok és az aktuális oldal szövege. Üresen fehér, vagy világos elsődleges szín esetén sötét szín."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Themes"
+msgstr "Témák"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Typography and shape"
+msgstr "Tipográfia és forma"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Where a color would be too faint for its text, the theme deepens it; the preview shows the result."
+msgstr "Ha egy szín túl halvány lenne a szöveghez, a téma sötétíti; az eredményt az előnézet mutatja."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Where the scheme sits in the pickers, lowest first."
+msgstr "Hol jelenjen meg a séma a választókban, a legalacsonyabb értéktől kezdve."
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Wide ({0}px)"
+msgstr "Széles ({0} px)"
+
+#. Format arguments: {0}: (16 * scale).ToString("0.##", CultureInfo.CurrentCulture)
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "{0} px"
+msgstr "{0} px"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "<strong>Nothing here!</strong> There are no schemes for the moment."
+msgstr "<strong>Itt nincs semmi!</strong> Jelenleg nincs egyetlen séma sem."
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Add scheme"
+msgstr "Séma hozzáadása"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Admin schemes"
+msgstr "Admin sémák"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Colors"
+msgstr "Színek"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "The schemes users can pick for the admin. Each is made of four colors, from which the admin derives its other colors, light and dark, and of its fonts, sizes, corners and spacing. The theme adds its own schemes once; edit or delete them like any other. The default scheme is used by everyone who has not picked their own."
+msgstr "Az adminisztrációban választható sémák. Mindegyik négy színből áll, amelyekből az admin felület származtatja további világos és sötét színeit, valamint a betűtípusokat, méreteket, sarkokat és térközöket. A téma egyszer hozzáadja saját sémáit; ezek ugyanúgy szerkeszthetők vagy törölhetők, mint a többi. Az alapértelmezett sémát mindenki használja, aki nem választott másikat."
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Themes"
+msgstr "Témák"
+
+#: Views/ThemeEntrySchemesButton.cshtml
+msgctxt "TheAdmin.Views.ThemeEntrySchemesButton"
+msgid "Schemes"
+msgstr "Sémák"
+
+#: Views/ToggleContentWidth.cshtml
+msgctxt "TheAdmin.Views.ToggleContentWidth"
+msgid "Full width"
+msgstr "Teljes szélesség"
+
+#: Views/ToggleTheme.cshtml
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "Mode"
+msgstr "Mód"
+
+#: Views/ToggleTheme.cshtml
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "Scheme"
+msgstr "Séma"
+
+#. Format arguments: {0}: scheme.Name
+#: Views/ToggleTheme.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "{0} (default)"
+msgstr "{0} (alapértelmezett)"
