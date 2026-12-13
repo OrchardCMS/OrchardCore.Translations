@@ -191,20 +191,28 @@ Before launching any child, verify `manifest.json` contains the verified absolut
 `--source-root` instead.
 
 Follow the manifest's `prompts` array, not a directory glob that could pick up old
-jobs. Read each listed `prompt_file` fully, including its source root, source
-project, and per-entry references. Pass that entire content to the child; chat
-children do not inherit a source checkout or the caller's working directory.
-Create **exactly one new chat child session for each prompt**, using
-`create_session` with:
+jobs. For each `prompt_file`, resolve its absolute path on the child's host and
+compute its SHA-256 digest. Verify its source root and response path against the
+manifest. Chat children do not inherit a source checkout or the caller's working
+directory, so pass the absolute prompt path and digest explicitly. Create
+**exactly one new chat child session for each prompt**, using `create_session` with:
 
 ```text
 name: a short culture/catalog/batch label
 session_kind: "chat"
 coordinate_with_creator: true
 notify_on_idle: "once"
-kickoff.prompt: the entire generated prompt file, verbatim
+kickoff.prompt: "Read the entire UTF-8 prompt at <absolute path>, verify its
+  SHA-256 is <digest>, and follow it. If the file cannot be read or the digest
+  differs, stop and report the blocker. Translate the complete Input yourself;
+  write only the specified JSON response and do not edit PO/POT catalogs."
 kickoff.mode: "interactive"
 ```
+
+The child must read the entire file before translating. If the prompt artifact is
+not accessible on the child's host or the digest does not match, report the
+blocker rather than translating from a partial prompt. Keep the prompt unchanged
+until its response has been imported.
 
 **Omit `kickoff.model`, `kickoff.reasoning_effort`, and `kickoff.context_tier`.**
 `create_session` inherits the creating session's model, effort, and context tier
