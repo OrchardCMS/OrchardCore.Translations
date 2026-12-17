@@ -1,20 +1,19 @@
-#
 msgid ""
 msgstr ""
 "Project-Id-Version: orchard-core\n"
-"PO-Revision-Date: 2026-11-12 17:57\n"
-"Language-Team: Dutch\n"
-"Language: nl_NL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-OrchardCore-Catalog-Schema: 1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Crowdin-File: /main/Localization/OrchardCore.Taxonomies.pot\n"
-"X-Crowdin-File-ID: 822\n"
-"X-Crowdin-Language: nl\n"
 "X-Crowdin-Project: orchard-core\n"
 "X-Crowdin-Project-ID: 307044\n"
-"X-OrchardCore-Catalog-Schema: 1\n"
+"X-Crowdin-Language: nl\n"
+"X-Crowdin-File: /main/Localization/OrchardCore.Taxonomies.pot\n"
+"X-Crowdin-File-ID: 822\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"PO-Revision-Date: 2026-12-11 17:07\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Taxonomies.AdminMenu"
@@ -102,7 +101,12 @@ msgctxt "OrchardCore.Taxonomies.Permissions"
 msgid "Manage taxonomies"
 msgstr "Taxonomieën beheren"
 
-#. Format arguments: {0}: taxonomy?.DisplayText
+#: Settings/TaxonomyContentsAdminListSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Taxonomies.Settings.TaxonomyContentsAdminListSettingsDisplayDriver"
+msgid "Taxonomies"
+msgstr "Taxonomieën"
+
+#. Format arguments: {0}: taxonomyDisplayText
 #: Views/Admin/Create.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Taxonomies.Views.Admin.Create"
@@ -121,7 +125,14 @@ msgctxt "OrchardCore.Taxonomies.Views.Admin.Create"
 msgid "New {0}"
 msgstr "Nieuw {0}"
 
-#. Format arguments: {0}: localizedTypeDisplayName, taxonomy?.DisplayText
+#. Format arguments: {0}: taxonomyDisplayText
+#: Views/Admin/Create.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Taxonomies.Views.Admin.Create"
+msgid "You are editing a draft of the <strong>{0}</strong> taxonomy. Visitors won't see your changes until the taxonomy is published."
+msgstr "U bewerkt een concept van de taxonomie <strong>{0}</strong>. Bezoekers zien uw wijzigingen pas nadat de taxonomie is gepubliceerd."
+
+#. Format arguments: {0}: localizedTypeDisplayName, taxonomyDisplayText
 #: Views/Admin/Edit.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Taxonomies.Views.Admin.Edit"
@@ -132,6 +143,13 @@ msgstr "{0} bewerken"
 msgctxt "OrchardCore.Taxonomies.Views.Admin.Edit"
 msgid "Manage Content"
 msgstr "Inhoud beheren"
+
+#. Format arguments: {0}: taxonomyDisplayText
+#: Views/Admin/Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Taxonomies.Views.Admin.Edit"
+msgid "You are editing a draft of the <strong>{0}</strong> taxonomy. Visitors won't see your changes until the taxonomy is published."
+msgstr "U bewerkt een concept van de taxonomie <strong>{0}</strong>. Bezoekers zien uw wijzigingen pas nadat de taxonomie is gepubliceerd."
 
 #: Views/Content.TermAdmin.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.Content.TermAdmin"
@@ -150,7 +168,7 @@ msgstr "Filteren op {0}"
 #, csharp-format
 msgctxt "OrchardCore.Taxonomies.Views.ContentsAdminListTaxonomyFilter"
 msgid "{0}"
-msgstr "{0}"
+msgstr ""
 
 #: Views/TaxonomyContentsAdminListSettings.Edit.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TaxonomyContentsAdminListSettings.Edit"
@@ -165,22 +183,46 @@ msgstr "De taxonomieën waarmee in de inhoudslijst wordt gefilterd."
 #: Views/TaxonomyField-Tags.DisplayOption.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.DisplayOption"
 msgid "Tags"
-msgstr "Tags"
+msgstr ""
+
+#: Views/TaxonomyField-Tags.Edit.cshtml
+msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
+msgid "Clear"
+msgstr "Wissen"
+
+#. Format arguments: {0}: "{0}"
+#: Views/TaxonomyField-Tags.Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
+msgid "Create the tag: {0}"
+msgstr "Tag maken: {0}"
 
 #: Views/TaxonomyField-Tags.Edit.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
 msgid "Error creating tag"
 msgstr "Fout bij het maken van de tag"
 
+#. Format arguments: {0}: "{0}"
+#: Views/TaxonomyField-Tags.Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
+msgid "No tags match {0}"
+msgstr "Geen tags komen overeen met {0}"
+
 #: Views/TaxonomyField-Tags.Edit.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
 msgid "The taxonomy could not be found. Please check the settings for this field."
 msgstr "De taxonomie kon niet worden gevonden. Controleer de instellingen voor dit veld."
 
+#: Views/TaxonomyField-Tags.Edit.cshtml
+msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
+msgid "Type to search"
+msgstr "Typ om te zoeken"
+
 #: Views/TaxonomyField-Tags.Option.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Option"
 msgid "Tags"
-msgstr "Tags"
+msgstr ""
 
 #: Views/TaxonomyField.Edit.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField.Edit"
@@ -251,7 +293,7 @@ msgstr "Geeft aan of slechts één element kan worden geselecteerd."
 #: Views/TaxonomyFieldTagsEditorSettings.Edit.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TaxonomyFieldTagsEditorSettings.Edit"
 msgid "Open"
-msgstr "Open"
+msgstr ""
 
 #: Views/TaxonomyFieldTagsEditorSettings.Edit.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TaxonomyFieldTagsEditorSettings.Edit"
@@ -285,55 +327,13 @@ msgctxt "OrchardCore.Taxonomies.Views.Term"
 msgid "The list is empty"
 msgstr "De lijst is leeg"
 
+#: Views/TermEditorActions.cshtml
+msgctxt "OrchardCore.Taxonomies.Views.TermEditorActions"
+msgid "Save Term"
+msgstr "Term opslaan"
+
 #: Views/TermPart.cshtml
 msgctxt "OrchardCore.Taxonomies.Views.TermPart"
 msgid "The list is empty"
 msgstr "De lijst is leeg"
 
-#: Settings/TaxonomyContentsAdminListSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Taxonomies.Settings.TaxonomyContentsAdminListSettingsDisplayDriver"
-msgid "Taxonomies"
-msgstr "Taxonomieën"
-
-#. Format arguments: {0}: taxonomyDisplayText
-#: Views/Admin/Create.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Taxonomies.Views.Admin.Create"
-msgid "You are editing a draft of the <strong>{0}</strong> taxonomy. Visitors won't see your changes until the taxonomy is published."
-msgstr "U bewerkt een concept van de taxonomie <strong>{0}</strong>. Bezoekers zien uw wijzigingen pas nadat de taxonomie is gepubliceerd."
-
-#. Format arguments: {0}: taxonomyDisplayText
-#: Views/Admin/Edit.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Taxonomies.Views.Admin.Edit"
-msgid "You are editing a draft of the <strong>{0}</strong> taxonomy. Visitors won't see your changes until the taxonomy is published."
-msgstr "U bewerkt een concept van de taxonomie <strong>{0}</strong>. Bezoekers zien uw wijzigingen pas nadat de taxonomie is gepubliceerd."
-
-#: Views/TaxonomyField-Tags.Edit.cshtml
-msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
-msgid "Clear"
-msgstr "Wissen"
-
-#. Format arguments: {0}: "{0}"
-#: Views/TaxonomyField-Tags.Edit.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
-msgid "Create the tag: {0}"
-msgstr "Tag maken: {0}"
-
-#. Format arguments: {0}: "{0}"
-#: Views/TaxonomyField-Tags.Edit.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
-msgid "No tags match {0}"
-msgstr "Geen tags komen overeen met {0}"
-
-#: Views/TaxonomyField-Tags.Edit.cshtml
-msgctxt "OrchardCore.Taxonomies.Views.TaxonomyField-Tags.Edit"
-msgid "Type to search"
-msgstr "Typ om te zoeken"
-
-#: Views/TermEditorActions.cshtml
-msgctxt "OrchardCore.Taxonomies.Views.TermEditorActions"
-msgid "Save Term"
-msgstr "Term opslaan"

@@ -1,20 +1,19 @@
-#
 msgid ""
 msgstr ""
 "Project-Id-Version: orchard-core\n"
-"PO-Revision-Date: 2026-11-03 01:55\n"
-"Language-Team: Dutch\n"
-"Language: nl_NL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-OrchardCore-Catalog-Schema: 1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Crowdin-File: /main/Localization/OrchardCore.Settings.pot\n"
-"X-Crowdin-File-ID: 810\n"
-"X-Crowdin-Language: nl\n"
 "X-Crowdin-Project: orchard-core\n"
 "X-Crowdin-Project-ID: 307044\n"
-"X-OrchardCore-Catalog-Schema: 1\n"
+"X-Crowdin-Language: nl\n"
+"X-Crowdin-File: /main/Localization/OrchardCore.Settings.pot\n"
+"X-Crowdin-File-ID: 810\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"PO-Revision-Date: 2026-12-11 17:07\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Settings.AdminMenu"
@@ -31,6 +30,11 @@ msgctxt "OrchardCore.Settings.Controllers.AdminController"
 msgid "Site settings updated successfully."
 msgstr "De site-instellingen zijn bijgewerkt."
 
+#: Deployment/SiteSettingsDeploymentStepDriver.cs
+msgctxt "OrchardCore.Settings.Deployment.SiteSettingsDeploymentStepDriver"
+msgid "Site settings"
+msgstr "Site-instellingen"
+
 #: Startup.cs
 msgctxt "OrchardCore.Settings.DeploymentStartup"
 msgid "Debugging settings"
@@ -41,10 +45,50 @@ msgctxt "OrchardCore.Settings.DeploymentStartup"
 msgid "Exports the debugging settings."
 msgstr "Exporteert de debuginstellingen."
 
+#: Drivers/DebugSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Settings.Drivers.DebugSettingsDisplayDriver"
+msgid "Shapes"
+msgstr "Vormen"
+
+#: Drivers/DefaultSiteSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
+msgid "Cache"
+msgstr ""
+
+#: Drivers/DefaultSiteSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
+msgid "Dynamic cache"
+msgstr "Dynamische cache"
+
 #: Drivers/DefaultSiteSettingsDisplayDriver.cs
 msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
 msgid "Enter at least one page size when page size selection is allowed."
 msgstr "Voer ten minste één paginagrootte in wanneer paginagrootteselectie is toegestaan."
+
+#: Drivers/DefaultSiteSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
+msgid "Pagination"
+msgstr "Paginering"
+
+#: Drivers/DefaultSiteSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
+msgid "Regional settings"
+msgstr "Regionale instellingen"
+
+#: Drivers/DefaultSiteSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
+msgid "Resources"
+msgstr "Bronnen"
+
+#: Drivers/DefaultSiteSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
+msgid "Scripts and stylesheets"
+msgstr "Scripts en stylesheets"
+
+#: Drivers/DefaultSiteSettingsDisplayDriver.cs
+msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
+msgid "Site"
+msgstr ""
 
 #: Drivers/DefaultSiteSettingsDisplayDriver.cs
 msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
@@ -140,6 +184,48 @@ msgctxt "OrchardCore.Settings.Views.Settings-Cache.Edit"
 msgid "From environment — enabled in Production, disabled otherwise"
 msgstr "Uit omgeving — ingeschakeld in Production, anders uitgeschakeld"
 
+#: Views/Settings-Pagination.Edit.cshtml
+msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
+msgid "A comma-separated list of the page size values users can select from, for example 10, 25, 50, 100."
+msgstr "Een kommagescheiden lijst met de paginagroottewaarden waaruit gebruikers kunnen kiezen, bijvoorbeeld 10, 25, 50, 100."
+
+#: Views/Settings-Pagination.Edit.cshtml
+msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
+msgid "Allow users to change the page size on listing pages"
+msgstr "Gebruikers toestaan de paginagrootte te wijzigen op overzichtspagina's"
+
+#: Views/Settings-Pagination.Edit.cshtml
+msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
+msgid "Page size"
+msgstr "Paginagrootte"
+
+#: Views/Settings-Pagination.Edit.cshtml
+msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
+msgid "Page size options"
+msgstr "Paginagrootte-opties"
+
+#: Views/Settings-Pagination.Edit.cshtml
+msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
+msgid "Page size selection"
+msgstr "Paginagrootteselectie"
+
+#: Views/Settings-Pagination.Edit.cshtml
+msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
+msgid "The default page size."
+msgstr "De standaard paginagrootte."
+
+#. Format arguments: {0}: Model.MaxPageSize
+#: Views/Settings-Pagination.Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
+msgid "Values cannot exceed the maximum page size of {0}."
+msgstr "Waarden mogen de maximale paginagrootte van {0} niet overschrijden."
+
+#: Views/Settings-Pagination.Edit.cshtml
+msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
+msgid "When enabled, a selector is shown on listing pages so users can choose how many items are displayed per page."
+msgstr "Indien ingeschakeld, wordt er op overzichtspagina's een keuzemenu weergegeven waarmee gebruikers kunnen kiezen hoeveel items per pagina worden weergegeven."
+
 #: Views/Settings-Reload.Wrapper.cshtml
 msgctxt "OrchardCore.Settings.Views.Settings-Reload.Wrapper"
 msgid "The website might be restarted upon saving the settings, potentially leading to temporary unresponsiveness during the process."
@@ -230,93 +316,6 @@ msgctxt "OrchardCore.Settings.Views.Settings-Site.Edit"
 msgid "The site name."
 msgstr "De naam van de site."
 
-#: Deployment/SiteSettingsDeploymentStepDriver.cs
-msgctxt "OrchardCore.Settings.Deployment.SiteSettingsDeploymentStepDriver"
-msgid "Site settings"
-msgstr "Site-instellingen"
-
-#: Drivers/DebugSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Settings.Drivers.DebugSettingsDisplayDriver"
-msgid "Shapes"
-msgstr "Vormen"
-
-#: Drivers/DefaultSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
-msgid "Cache"
-msgstr "Cache"
-
-#: Drivers/DefaultSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
-msgid "Dynamic cache"
-msgstr "Dynamische cache"
-
-#: Drivers/DefaultSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
-msgid "Pagination"
-msgstr "Paginering"
-
-#: Drivers/DefaultSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
-msgid "Regional settings"
-msgstr "Regionale instellingen"
-
-#: Drivers/DefaultSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
-msgid "Resources"
-msgstr "Bronnen"
-
-#: Drivers/DefaultSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
-msgid "Scripts and stylesheets"
-msgstr "Scripts en stylesheets"
-
-#: Drivers/DefaultSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Settings.Drivers.DefaultSiteSettingsDisplayDriver"
-msgid "Site"
-msgstr "Site"
-
-#: Views/Settings-Pagination.Edit.cshtml
-msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
-msgid "A comma-separated list of the page size values users can select from, for example 10, 25, 50, 100."
-msgstr "Een kommagescheiden lijst met de paginagroottewaarden waaruit gebruikers kunnen kiezen, bijvoorbeeld 10, 25, 50, 100."
-
-#: Views/Settings-Pagination.Edit.cshtml
-msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
-msgid "Allow users to change the page size on listing pages"
-msgstr "Gebruikers toestaan de paginagrootte te wijzigen op overzichtspagina's"
-
-#: Views/Settings-Pagination.Edit.cshtml
-msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
-msgid "Page size"
-msgstr "Paginagrootte"
-
-#: Views/Settings-Pagination.Edit.cshtml
-msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
-msgid "Page size options"
-msgstr "Paginagrootte-opties"
-
-#: Views/Settings-Pagination.Edit.cshtml
-msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
-msgid "Page size selection"
-msgstr "Paginagrootteselectie"
-
-#: Views/Settings-Pagination.Edit.cshtml
-msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
-msgid "The default page size."
-msgstr "De standaard paginagrootte."
-
-#. Format arguments: {0}: Model.MaxPageSize
-#: Views/Settings-Pagination.Edit.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
-msgid "Values cannot exceed the maximum page size of {0}."
-msgstr "Waarden mogen de maximale paginagrootte van {0} niet overschrijden."
-
-#: Views/Settings-Pagination.Edit.cshtml
-msgctxt "OrchardCore.Settings.Views.Settings-Pagination.Edit"
-msgid "When enabled, a selector is shown on listing pages so users can choose how many items are displayed per page."
-msgstr "Indien ingeschakeld, wordt er op overzichtspagina's een keuzemenu weergegeven waarmee gebruikers kunnen kiezen hoeveel items per pagina worden weergegeven."
-
 #: Views/Settings-TimeZone.Edit.cshtml
 msgctxt "OrchardCore.Settings.Views.Settings-TimeZone.Edit"
 msgid "Default Time Zone"
@@ -331,3 +330,4 @@ msgstr "Bepaalt de standaardtijdzone die wordt gebruikt bij het weergeven en bew
 msgctxt "OrchardCore.Settings.Views.Settings-TimeZone.Edit"
 msgid "Local to server"
 msgstr "Lokale servertijd"
+

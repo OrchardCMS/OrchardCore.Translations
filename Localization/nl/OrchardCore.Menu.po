@@ -1,20 +1,19 @@
-#
 msgid ""
 msgstr ""
 "Project-Id-Version: orchard-core\n"
-"PO-Revision-Date: 2026-11-03 01:42\n"
-"Language-Team: Dutch\n"
-"Language: nl_NL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-OrchardCore-Catalog-Schema: 1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Crowdin-File: /main/Localization/OrchardCore.Menu.pot\n"
-"X-Crowdin-File-ID: 780\n"
-"X-Crowdin-Language: nl\n"
 "X-Crowdin-Project: orchard-core\n"
 "X-Crowdin-Project-ID: 307044\n"
-"X-OrchardCore-Catalog-Schema: 1\n"
+"X-Crowdin-Language: nl\n"
+"X-Crowdin-File: /main/Localization/OrchardCore.Menu.pot\n"
+"X-Crowdin-File-ID: 780\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"PO-Revision-Date: 2026-12-11 17:06\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Menu.AdminMenu"
@@ -69,7 +68,7 @@ msgctxt "OrchardCore.Menu.Services.MenuItemStereotypesProvider"
 msgid "Menu Item"
 msgstr "Menu-item"
 
-#. Format arguments: {0}: menu?.DisplayText
+#. Format arguments: {0}: menuDisplayText
 #: Views/Admin/Create.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Menu.Views.Admin.Create"
@@ -88,7 +87,14 @@ msgctxt "OrchardCore.Menu.Views.Admin.Create"
 msgid "New {0}"
 msgstr "Nieuw {0}"
 
-#. Format arguments: {0}: localizedTypeDisplayName, menu?.DisplayText
+#. Format arguments: {0}: menuDisplayText
+#: Views/Admin/Create.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Menu.Views.Admin.Create"
+msgid "You are editing a draft of the <strong>{0}</strong> menu. Visitors won't see your changes until the menu is published."
+msgstr "U bewerkt een concept van het menu <strong>{0}</strong>. Bezoekers zien uw wijzigingen pas nadat het menu is gepubliceerd."
+
+#. Format arguments: {0}: localizedTypeDisplayName, menuDisplayText
 #: Views/Admin/Edit.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Menu.Views.Admin.Edit"
@@ -99,6 +105,13 @@ msgstr "{0} bewerken"
 msgctxt "OrchardCore.Menu.Views.Admin.Edit"
 msgid "Manage Content"
 msgstr "Inhoud beheren"
+
+#. Format arguments: {0}: menuDisplayText
+#: Views/Admin/Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Menu.Views.Admin.Edit"
+msgid "You are editing a draft of the <strong>{0}</strong> menu. Visitors won't see your changes until the menu is published."
+msgstr "U bewerkt een concept van het menu <strong>{0}</strong>. Bezoekers zien uw wijzigingen pas nadat het menu is gepubliceerd."
 
 #: Views/ContentMenuItemPart.Edit.cshtml
 msgctxt "OrchardCore.Menu.Views.ContentMenuItemPart.Edit"
@@ -235,6 +248,18 @@ msgctxt "OrchardCore.Menu.Views.MenuItem.Thumbnail"
 msgid "Add"
 msgstr "Toevoegen"
 
+#: Views/MenuItemEditorActions.cshtml
+msgctxt "OrchardCore.Menu.Views.MenuItemEditorActions"
+msgid "Save Menu Item"
+msgstr "Menu-item opslaan"
+
+#. Format arguments: {0}: "{0}"
+#: Views/MenuItemPermissionPart.Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Menu.Views.MenuItemPermissionPart.Edit"
+msgid "No permissions match {0}"
+msgstr "Geen machtigingen gevonden voor {0}"
+
 #: Views/MenuItemPermissionPart.Edit.cshtml
 msgctxt "OrchardCore.Menu.Views.MenuItemPermissionPart.Edit"
 msgid "Permissions"
@@ -244,6 +269,11 @@ msgstr "Machtigingen"
 msgctxt "OrchardCore.Menu.Views.MenuItemPermissionPart.Edit"
 msgid "The permissions required to display this menu item (optional)."
 msgstr "De machtigingen die nodig zijn om dit menu-item weer te geven (optioneel)."
+
+#: Views/MenuItemPermissionPart.Edit.cshtml
+msgctxt "OrchardCore.Menu.Views.MenuItemPermissionPart.Edit"
+msgid "Type to search"
+msgstr "Typ om te zoeken"
 
 #: Views/MenuPart.Edit.cshtml
 msgctxt "OrchardCore.Menu.Views.MenuPart.Edit"
@@ -260,33 +290,3 @@ msgctxt "OrchardCore.Menu.Views.MenuPart.Edit"
 msgid "You have reordered the navigation."
 msgstr "U hebt de navigatie opnieuw gerangschikt."
 
-#. Format arguments: {0}: menuDisplayText
-#: Views/Admin/Create.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Menu.Views.Admin.Create"
-msgid "You are editing a draft of the <strong>{0}</strong> menu. Visitors won't see your changes until the menu is published."
-msgstr "U bewerkt een concept van het menu <strong>{0}</strong>. Bezoekers zien uw wijzigingen pas nadat het menu is gepubliceerd."
-
-#. Format arguments: {0}: menuDisplayText
-#: Views/Admin/Edit.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Menu.Views.Admin.Edit"
-msgid "You are editing a draft of the <strong>{0}</strong> menu. Visitors won't see your changes until the menu is published."
-msgstr "U bewerkt een concept van het menu <strong>{0}</strong>. Bezoekers zien uw wijzigingen pas nadat het menu is gepubliceerd."
-
-#: Views/MenuItemEditorActions.cshtml
-msgctxt "OrchardCore.Menu.Views.MenuItemEditorActions"
-msgid "Save Menu Item"
-msgstr "Menu-item opslaan"
-
-#. Format arguments: {0}: "{0}"
-#: Views/MenuItemPermissionPart.Edit.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Menu.Views.MenuItemPermissionPart.Edit"
-msgid "No permissions match {0}"
-msgstr "Geen machtigingen gevonden voor {0}"
-
-#: Views/MenuItemPermissionPart.Edit.cshtml
-msgctxt "OrchardCore.Menu.Views.MenuItemPermissionPart.Edit"
-msgid "Type to search"
-msgstr "Typ om te zoeken"
