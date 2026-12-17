@@ -28,11 +28,6 @@ msgctxt "OrchardCore.Elasticsearch.AdminMenu"
 msgid "Queries"
 msgstr "Запити"
 
-#: AdminMenu.cs
-msgctxt "OrchardCore.Elasticsearch.AdminMenu"
-msgid "Run Elasticsearch Query"
-msgstr "Виконати запит Elasticsearch"
-
 #: Startup.cs
 msgctxt "OrchardCore.Elasticsearch.ContentsStartup"
 msgid "Content in Elasticsearch"
@@ -42,21 +37,6 @@ msgstr "Вміст у Elasticsearch"
 msgctxt "OrchardCore.Elasticsearch.ContentsStartup"
 msgid "Create an Elasticsearch index based on site contents."
 msgstr "Створити індекс Elasticsearch на основі вмісту сайту."
-
-#: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
-msgid "Custom Query"
-msgstr "Власний запит"
-
-#: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
-msgid "Multi-Match Query (Default)"
-msgstr "Запит Multi-Match (за замовчуванням)"
-
-#: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
-msgid "Query String Query"
-msgstr "Запит Query String"
 
 #: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
 msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
@@ -72,18 +52,6 @@ msgstr "Поле запиту за замовчуванням є обов’яз
 msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchQueryDisplayDriver"
 msgid "The index field is required"
 msgstr "Поле «Індекс» є обов’язковим."
-
-#: Drivers/ElasticsearchQueryDisplayDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchQueryDisplayDriver"
-msgid "The query field is required"
-msgstr "Поле «Запит» є обов’язковим."
-
-#. Format arguments: {0}: query.Source; {1}: query.Name
-#: GraphQL/ElasticsearchQueryFieldTypeProvider.cs
-#, csharp-format
-msgctxt "OrchardCore.Elasticsearch.GraphQL.Queries.ElasticsearchQueryFieldTypeProvider"
-msgid "Represents the {0} Query : {1}"
-msgstr "Представляє запит {0}: {1}"
 
 #: Views/Admin/IndexInfo.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.Admin.IndexInfo"
@@ -102,22 +70,12 @@ msgctxt "OrchardCore.Elasticsearch.Views.Admin.IndexInfo"
 msgid "The Elasticsearch index information. For reference only."
 msgstr "Відомості про індекс Elasticsearch. Лише для довідки."
 
-#: Views/Admin/NotConfigured.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.NotConfigured"
-msgid "Elasticsearch is not configured"
-msgstr "Elasticsearch не налаштовано"
-
 #. Format arguments: {0}: documentationUrl
 #: Views/Admin/NotConfigured.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Elasticsearch.Views.Admin.NotConfigured"
 msgid "Your configuration is invalid or not found. Please consult with <a href=\"{0}\">the documentation</a> to learn more."
 msgstr "Конфігурація недійсна або її не знайдено. Докладніше див. у <a href=\"{0}\">документації</a>."
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
-msgid "Elasticsearch Query"
-msgstr "Запит Elasticsearch"
 
 #. Format arguments: {0}: Model.Count.ToString(); {1}: Model.Elapsed.TotalMilliseconds.ToString()
 #: Views/Admin/Query.cshtml
@@ -130,16 +88,6 @@ msgstr "Кількість результатів: {0}; час виконанн�
 msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
 msgid "NULL"
 msgstr "NULL"
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
-msgid "Run Query"
-msgstr "Виконати запит"
-
-#: Views/Admin/Query.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
-msgid "Save Query"
-msgstr "Зберегти запит"
 
 #: Views/Admin/Query.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
@@ -193,11 +141,6 @@ msgstr "Запит"
 
 #: Views/ElasticQuery.Edit.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.ElasticQuery.Edit"
-msgid "Return Content Items"
-msgstr "Повертати елементи вмісту"
-
-#: Views/ElasticQuery.Edit.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.ElasticQuery.Edit"
 msgid "Select an index"
 msgstr "Виберіть індекс"
 
@@ -221,16 +164,6 @@ msgctxt "OrchardCore.Elasticsearch.Views.ElasticQuery.SummaryAdmin"
 msgid "Source"
 msgstr "Джерело"
 
-#: Views/ElasticsearchIndexProfile.ActionsMenuItems.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchIndexProfile.ActionsMenuItems.SummaryAdmin"
-msgid "Index Info"
-msgstr "Відомості про індекс"
-
-#: Views/ElasticsearchIndexProfile.ActionsMenuItems.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchIndexProfile.ActionsMenuItems.SummaryAdmin"
-msgid "Query Index"
-msgstr "Запит до індексу"
-
 #: Views/ElasticsearchIndexProfile.Edit.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchIndexProfile.Edit"
 msgid "Analyzer"
@@ -240,11 +173,6 @@ msgstr "Аналізатор"
 msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchIndexProfile.Edit"
 msgid "Check to store the fields in the index for future retrieval."
 msgstr "Позначте, щоб зберігати поля в індексі для подальшого отримання."
-
-#: Views/ElasticsearchIndexProfile.Edit.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchIndexProfile.Edit"
-msgid "Store Source Data"
-msgstr "Зберігати вихідні дані"
 
 #. Format arguments: {0}: "{{ term }}"
 #: Views/ElasticsearchQuerySettings.Edit.cshtml
@@ -295,18 +223,8 @@ msgstr "Усі"
 
 #: Views/Items/ElasticIndexDeploymentStep.Fields.Summary.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexDeploymentStep.Fields.Summary"
-msgid "Elasticsearch Search Indexes"
-msgstr "Пошукові індекси Elasticsearch"
-
-#: Views/Items/ElasticIndexDeploymentStep.Fields.Summary.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexDeploymentStep.Fields.Summary"
 msgid "No index selected."
 msgstr "Індекс не вибрано."
-
-#: Views/Items/ElasticIndexDeploymentStep.Fields.Thumbnail.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexDeploymentStep.Fields.Thumbnail"
-msgid "Elasticsearch Search Indexes"
-msgstr "Пошукові індекси Elasticsearch"
 
 #: Views/Items/ElasticIndexDeploymentStep.Fields.Thumbnail.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexDeploymentStep.Fields.Thumbnail"
@@ -333,16 +251,6 @@ msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexRebuildDeploymentStep
 msgid "No index selected."
 msgstr "Індекс не вибрано."
 
-#: Views/Items/ElasticIndexRebuildDeploymentStep.Fields.Summary.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexRebuildDeploymentStep.Fields.Summary"
-msgid "Rebuild Elasticsearch Indices"
-msgstr "Перебудувати індекси Elasticsearch"
-
-#: Views/Items/ElasticIndexRebuildDeploymentStep.Fields.Thumbnail.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexRebuildDeploymentStep.Fields.Thumbnail"
-msgid "Rebuild Elasticsearch Indices"
-msgstr "Перебудувати індекси Elasticsearch"
-
 #: Views/Items/ElasticIndexRebuildDeploymentStep.Fields.Thumbnail.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexRebuildDeploymentStep.Fields.Thumbnail"
 msgid "Rebuild all or specified Elasticsearch indices."
@@ -353,11 +261,6 @@ msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexResetDeploymentStep.F
 msgid "Include all Elasticsearch indices."
 msgstr "Включити всі індекси Elasticsearch."
 
-#: Views/Items/ElasticIndexResetDeploymentStep.Fields.Edit.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexResetDeploymentStep.Fields.Edit"
-msgid "The Elasticsearch Indices to reset as part of the plan."
-msgstr "Індекси Elasticsearch, які потрібно скинути в межах плану."
-
 #: Views/Items/ElasticIndexResetDeploymentStep.Fields.Summary.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexResetDeploymentStep.Fields.Summary"
 msgid "All"
@@ -367,16 +270,6 @@ msgstr "Усі"
 msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexResetDeploymentStep.Fields.Summary"
 msgid "No index selected."
 msgstr "Індекс не вибрано."
-
-#: Views/Items/ElasticIndexResetDeploymentStep.Fields.Summary.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexResetDeploymentStep.Fields.Summary"
-msgid "Reset Elasticsearch Indices"
-msgstr "Скинути індекси Elasticsearch"
-
-#: Views/Items/ElasticIndexResetDeploymentStep.Fields.Thumbnail.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexResetDeploymentStep.Fields.Thumbnail"
-msgid "Reset Elasticsearch Indices"
-msgstr "Скинути індекси Elasticsearch"
 
 #: Views/Items/ElasticIndexResetDeploymentStep.Fields.Thumbnail.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexResetDeploymentStep.Fields.Thumbnail"
@@ -408,65 +301,10 @@ msgctxt "OrchardCore.Localization.DataAnnotations.DataAnnotationsDefaultErrorMes
 msgid "The Query field is required."
 msgstr "Поле «Запит» є обов’язковим."
 
-#: Drivers/ElasticIndexDeploymentStepDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Core.Deployment.ElasticIndexDeploymentStepDriver"
-msgid "Indexes"
-msgstr "Індекси"
-
-#: Drivers/ElasticIndexRebuildDeploymentStepDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Core.Deployment.ElasticIndexRebuildDeploymentStepDriver"
-msgid "Indexes"
-msgstr "Індекси"
-
-#: Drivers/ElasticIndexResetDeploymentStepDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Core.Deployment.ElasticIndexResetDeploymentStepDriver"
-msgid "Indexes"
-msgstr "Індекси"
-
-#: Drivers/ContentPartFieldIndexSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Drivers.ContentPartFieldIndexSettingsDisplayDriver"
-msgid "Indexing"
-msgstr "Індексування"
-
-#: Drivers/ContentPickerFieldElasticEditorSettingsDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Drivers.ContentPickerFieldElasticEditorSettingsDriver"
-msgid "Editor"
-msgstr "Редактор"
-
-#: Drivers/ContentTypePartIndexSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Drivers.ContentTypePartIndexSettingsDisplayDriver"
-msgid "Indexing"
-msgstr "Індексування"
-
-#: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
-msgid "Default query"
-msgstr "Запит за замовчуванням"
-
-#: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
-msgid "Index settings"
-msgstr "Параметри індексу"
-
-#: Drivers/ElasticsearchQueryDisplayDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchQueryDisplayDriver"
-msgid "Query"
-msgstr "Запит"
-
-#: Drivers/ElasticsearchQueryRunnerDisplayDriver.cs
-msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchQueryRunnerDisplayDriver"
-msgid "Query"
-msgstr "Запит"
-
 #: Views/ElasticContentIndexSettings.Edit.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.ElasticContentIndexSettings.Edit"
 msgid "Elasticsearch"
 msgstr "Elasticsearch"
-
-#: Views/ElasticsearchQueryRunner.Edit.cshtml
-msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
-msgid "An optional Json object containing the parameter values for this query."
-msgstr "Необов’язковий об’єкт JSON, що містить значення параметрів цього запиту."
 
 #: Views/ElasticsearchQueryRunner.Edit.cshtml
 msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
@@ -504,3 +342,115 @@ msgstr "Запит для пошуку має формат Elasticsearch. Док
 msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
 msgid "You can use the <a href=\"{0}\">Match all query</a> to search all documents."
 msgstr "Можна скористатися запитом <a href=\"{0}\">Match all</a>, щоб шукати всі документи."
+
+#: AdminMenu.cs
+msgctxt "OrchardCore.Elasticsearch.AdminMenu"
+msgid "Run Elasticsearch query"
+msgstr "Запустити запит Elasticsearch"
+
+#: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
+msgid "Custom query"
+msgstr "Користувацький запит"
+
+#: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
+msgid "Multi-match query (default)"
+msgstr "Багатокритеріальний запит (за замовчуванням)"
+
+#: Drivers/ElasticsearchIndexProfileDisplayDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchIndexProfileDisplayDriver"
+msgid "Query string query"
+msgstr "Запит рядка запиту"
+
+#: Drivers/ElasticsearchQueryDisplayDriver.cs
+msgctxt "OrchardCore.Elasticsearch.Drivers.ElasticsearchQueryDisplayDriver"
+msgid "The query field is required."
+msgstr "Поле запиту є обов’язковим."
+
+#. Format arguments: {0}: query.Source; {1}: query.Name
+#: GraphQL/ElasticsearchQueryFieldTypeProvider.cs
+#, csharp-format
+msgctxt "OrchardCore.Elasticsearch.GraphQL.Queries.ElasticsearchQueryFieldTypeProvider"
+msgid "Represents the {0} query: {1}"
+msgstr "Представляє запит {0}: {1}"
+
+#: Views/Admin/NotConfigured.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.Admin.NotConfigured"
+msgid "Elasticsearch is not configured."
+msgstr "Elasticsearch не налаштовано."
+
+#: Views/Admin/Query.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
+msgid "Elasticsearch query"
+msgstr "Запит Elasticsearch"
+
+#: Views/Admin/Query.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
+msgid "Run query"
+msgstr "Виконати запит"
+
+#: Views/Admin/Query.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.Admin.Query"
+msgid "Save query"
+msgstr "Зберегти запит"
+
+#: Views/ElasticQuery.Edit.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticQuery.Edit"
+msgid "Return content items"
+msgstr "Повернути елементи вмісту"
+
+#: Views/ElasticsearchIndexProfile.ActionsMenuItems.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchIndexProfile.ActionsMenuItems.SummaryAdmin"
+msgid "Index info"
+msgstr "Відомості про індекс"
+
+#: Views/ElasticsearchIndexProfile.ActionsMenuItems.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchIndexProfile.ActionsMenuItems.SummaryAdmin"
+msgid "Query index"
+msgstr "Запит до індексу"
+
+#: Views/ElasticsearchIndexProfile.Edit.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchIndexProfile.Edit"
+msgid "Store source data"
+msgstr "Зберігати вихідні дані"
+
+#: Views/ElasticsearchQueryRunner.Edit.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.ElasticsearchQueryRunner.Edit"
+msgid "An optional JSON object containing the parameter values for this query."
+msgstr "Необов’язковий об’єкт JSON, що містить значення параметрів для цього запиту."
+
+#: Views/Items/ElasticIndexDeploymentStep.Fields.Summary.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexDeploymentStep.Fields.Summary"
+msgid "Elasticsearch search indexes"
+msgstr "Пошукові індекси Elasticsearch"
+
+#: Views/Items/ElasticIndexDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexDeploymentStep.Fields.Thumbnail"
+msgid "Elasticsearch search indexes"
+msgstr "Пошукові індекси Elasticsearch"
+
+#: Views/Items/ElasticIndexRebuildDeploymentStep.Fields.Summary.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexRebuildDeploymentStep.Fields.Summary"
+msgid "Rebuild Elasticsearch indices"
+msgstr "Перебудувати індекси Elasticsearch"
+
+#: Views/Items/ElasticIndexRebuildDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexRebuildDeploymentStep.Fields.Thumbnail"
+msgid "Rebuild Elasticsearch indices"
+msgstr "Перебудувати індекси Elasticsearch"
+
+#: Views/Items/ElasticIndexResetDeploymentStep.Fields.Edit.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexResetDeploymentStep.Fields.Edit"
+msgid "The Elasticsearch indices to reset as part of the plan."
+msgstr "Індекси Elasticsearch, які потрібно скинути в рамках плану."
+
+#: Views/Items/ElasticIndexResetDeploymentStep.Fields.Summary.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexResetDeploymentStep.Fields.Summary"
+msgid "Reset Elasticsearch indices"
+msgstr "Скинути індекси Elasticsearch"
+
+#: Views/Items/ElasticIndexResetDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "OrchardCore.Elasticsearch.Views.Items.ElasticIndexResetDeploymentStep.Fields.Thumbnail"
+msgid "Reset Elasticsearch indices"
+msgstr "Скинути індекси Elasticsearch"

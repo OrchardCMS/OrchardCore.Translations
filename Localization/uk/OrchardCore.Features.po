@@ -53,11 +53,6 @@ msgctxt "OrchardCore.Features.Controllers.AdminController"
 msgid "Uncategorized"
 msgstr "Без категорії"
 
-#: FeaturesLocalizationSources.cs
-msgctxt "OrchardCore.Features.FeaturesLocalizationSources"
-msgid "All Features"
-msgstr "Усі функції"
-
 #. Format arguments: {0}: count; {1}: string.Join(", ", features.Select(f => f.Name ?? f.Id))
 #: Services/ModuleService.cs
 #, csharp-format
@@ -154,21 +149,6 @@ msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Edit"
 msgid "Ignore disabled features"
 msgstr "Ігнорувати вимкнені функції"
 
-#: Views/Items/AllFeaturesDeploymentStep.Fields.Summary.cshtml
-msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Summary"
-msgid "Adds all features and their state to the plan. Features should be placed before other steps that depend on the state of the sites features."
-msgstr "Додає всі функції і їхній стан до цього плану. Функції необхідно розмістити перед іншими кроками, що залежать від функцій сайтів."
-
-#: Views/Items/AllFeaturesDeploymentStep.Fields.Summary.cshtml
-msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Summary"
-msgid "All Features"
-msgstr "Всі функції"
-
-#: Views/Items/AllFeaturesDeploymentStep.Fields.Thumbnail.cshtml
-msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Thumbnail"
-msgid "All Features"
-msgstr "Всі функції"
-
 #: Views/Items/AllFeaturesDeploymentStep.Fields.Thumbnail.cshtml
 msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Thumbnail"
 msgid "Exports the state of all features."
@@ -178,11 +158,6 @@ msgstr "Експортує стан усіх функцій."
 msgctxt "OrchardCore.Features.Controllers.AdminController"
 msgid "There were no changes to apply."
 msgstr "Немає змін для застосування."
-
-#: Deployment/AllFeaturesDeploymentStepDriver.cs
-msgctxt "OrchardCore.Features.Deployment.AllFeaturesDeploymentStepDriver"
-msgid "Features"
-msgstr "Функції"
 
 #: Views/Admin/FeatureDetails.cshtml
 msgctxt "OrchardCore.Features.Views.Admin.FeatureDetails"
@@ -326,11 +301,6 @@ msgstr "Застосувати"
 
 #: Views/Admin/Features.cshtml
 msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Apply and Restart"
-msgstr "Застосувати й перезапустити"
-
-#: Views/Admin/Features.cshtml
-msgctxt "OrchardCore.Features.Views.Admin.Features"
 msgid "Apply changes"
 msgstr "Застосувати зміни"
 
@@ -345,11 +315,6 @@ msgstr "Застосування змін призведе до перезапу
 msgctxt "OrchardCore.Features.Views.Admin.Features"
 msgid "Disabled with {0}"
 msgstr "Вимкнено разом із {0}"
-
-#: Views/Admin/Features.cshtml
-msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Discard Changes"
-msgstr "Відхилити зміни"
 
 #. Format arguments: {0}: group.Category
 #: Views/Admin/Features.cshtml
@@ -474,3 +439,83 @@ msgstr "Цю функцію ввімкнено, оскільки від неї �
 msgctxt "OrchardCore.Features.Views.FeatureEntry.Toggle.SummaryAdmin"
 msgid "This feature is enabled when a feature depending on it is enabled."
 msgstr "Цю функцію ввімкнено, коли ввімкнено функцію, що від неї залежить."
+
+#: FeaturesLocalizationSources.cs
+msgctxt "OrchardCore.Features.FeaturesLocalizationSources"
+msgid "All features"
+msgstr "Усі функції"
+
+#. Card name.
+#: FeaturesLocalizationSources.cs
+msgctxt "OrchardCore.Features.FeaturesLocalizationSources"
+msgid "Features"
+msgstr "Функції"
+
+#: Views/Admin/Features.cshtml
+msgctxt "OrchardCore.Features.Views.Admin.Features"
+msgid "Apply and restart"
+msgstr "Застосувати й перезапустити"
+
+#: Views/Admin/Features.cshtml
+msgctxt "OrchardCore.Features.Views.Admin.Features"
+msgid "Discard changes"
+msgstr "Відхилити зміни"
+
+#. Format arguments: {0}: featureName
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Are you sure you want to disable the {0} feature? Continue?"
+msgstr "Чи справді потрібно вимкнути функцію {0}? Продовжити?"
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Disable"
+msgstr "Вимкнути"
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Disable feature"
+msgstr "Вимкнути функцію"
+
+#. Format arguments: {0}: featureName; {1}: enabledDependentFeatures
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Disabling the {0} feature will also disable the following dependent features:{1}Continue?"
+msgstr "Вимкнення функції {0} також призведе до вимкнення таких залежних функцій:{1}Продовжити?"
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Enable"
+msgstr "Увімкнути"
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "This feature is always enabled and cannot be manually disabled."
+msgstr "Ця функція завжди ввімкнена, і її не можна вимкнути вручну."
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "This feature is automatically disabled based on dependency and cannot be manually enabled."
+msgstr "Ця функція автоматично вимикається через залежність, і її не можна ввімкнути вручну."
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "This feature is automatically enabled based on dependency and cannot be manually disabled."
+msgstr "Ця функція автоматично вмикається через залежність, і її не можна вимкнути вручну."
+
+#: Views/Items/AllFeaturesDeploymentStep.Fields.Summary.cshtml
+msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Summary"
+msgid "Adds all features and their state to the plan. Features should be placed before other steps that depend on the state of the site's features."
+msgstr "Додає до плану всі функції та їхній стан. Крок із функціями слід розміщувати перед іншими кроками, які залежать від стану функцій сайту."
+
+#: Views/Items/AllFeaturesDeploymentStep.Fields.Summary.cshtml
+msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Summary"
+msgid "All features"
+msgstr "Усі функції"
+
+#: Views/Items/AllFeaturesDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Thumbnail"
+msgid "All features"
+msgstr "Усі функції"

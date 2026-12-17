@@ -28,11 +28,6 @@ msgstr "Вказано недійсний тип контенту."
 
 #: GraphQL/ContainedInputObjectType.cs
 msgctxt "OrchardCore.Lists.GraphQL.ContainedInputObjectType"
-msgid "the content item id of the parent list of the content item to filter"
-msgstr "ідентифікатор елемента контенту батьківського списку елемента контенту для фільтрації"
-
-#: GraphQL/ContainedInputObjectType.cs
-msgctxt "OrchardCore.Lists.GraphQL.ContainedInputObjectType"
 msgid "the list part of the content item"
 msgstr "частина списку елемента контенту"
 
@@ -110,16 +105,6 @@ msgctxt "OrchardCore.Lists.RemotePublishing.MetaWeblogHandler"
 msgid "The media path is invalid."
 msgstr "Шлях до медіафайлу недійсний."
 
-#: RemotePublishing/MetaWeblogHandler.cs
-msgctxt "OrchardCore.Lists.RemotePublishing.MetaWeblogHandler"
-msgid "The specified Blog Post doesn't exist anymore. Please create a new Blog Post."
-msgstr "Вказаний допис в блозі більше не існує. Будь ласка, створіть новий допис у блозі."
-
-#: RemotePublishing/MetaWeblogHandler.cs
-msgctxt "OrchardCore.Lists.RemotePublishing.MetaWeblogHandler"
-msgid "The username or e-mail or password provided is incorrect."
-msgstr "Введене ім'я користувача, електронна адреса або пароль неправильні."
-
 #. Format arguments: {0}: extension
 #: RemotePublishing/MetaWeblogHandler.cs
 #, csharp-format
@@ -176,11 +161,6 @@ msgstr "Оберіть тип контенту"
 msgctxt "OrchardCore.Lists.Views.Items.ListsAdminNode.Fields.TreeSummary"
 msgid "Lists"
 msgstr "Списки"
-
-#: Views/Items/ListsAdminNode.Fields.TreeThumbnail.cshtml
-msgctxt "OrchardCore.Lists.Views.Items.ListsAdminNode.Fields.TreeThumbnail"
-msgid "Adds links for list content items"
-msgstr "Додає посилання для елементів контенту списку"
 
 #: Views/Items/ListsAdminNode.Fields.TreeThumbnail.cshtml
 msgctxt "OrchardCore.Lists.Views.Items.ListsAdminNode.Fields.TreeThumbnail"
@@ -252,16 +232,6 @@ msgctxt "OrchardCore.Lists.Views.ListPartFeed.Edit"
 msgid "Feed items count"
 msgstr "Кількість елементів каналу"
 
-#: Views/ListPartFeed.Edit.cshtml
-msgctxt "OrchardCore.Lists.Views.ListPartFeed.Edit"
-msgid "Feed proxy Url"
-msgstr "Url-адреса проксі-сервера каналу"
-
-#: Views/ListPartFeed.Edit.cshtml
-msgctxt "OrchardCore.Lists.Views.ListPartFeed.Edit"
-msgid "Provide a custom public url which will be used to proxy the local rss feed."
-msgstr "Надайте власну публічну Url-адресу, яка використовуватиметься для проксі-сервера локального RSS-каналу."
-
 #. Format arguments: {0}: Url.Action("Index", "Feed", new { area = "OrchardCore.Feeds", ContentItemId = Model.ContentItem.ContentItemId }, Context.Request.Scheme)
 #: Views/ListPartFeed.Edit.cshtml
 #, csharp-format
@@ -290,18 +260,6 @@ msgstr "Редагувати {0}"
 
 #: Views/ListPartNavigationAdmin.cshtml
 msgctxt "OrchardCore.Lists.Views.ListPartNavigationAdmin"
-msgid "List Items"
-msgstr "Елементи списку"
-
-#. Format arguments: {0}: D[Model.ContainedContentTypeDefinitions[0].DisplayName, DataLocalizationContext.ContentType]
-#: Views/ListPartNavigationAdmin.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Lists.Views.ListPartNavigationAdmin"
-msgid "List {0} Items"
-msgstr "Список елементів типу {0}"
-
-#: Views/ListPartNavigationAdmin.cshtml
-msgctxt "OrchardCore.Lists.Views.ListPartNavigationAdmin"
 msgid "New"
 msgstr "Новий"
 
@@ -317,21 +275,6 @@ msgstr "Відмітьте цю опцію, щоб показувати заго
 
 #: Views/ListPartSettings.Edit.cshtml
 msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
-msgid "Contained Content Types"
-msgstr "Включені типи контенту"
-
-#: Views/ListPartSettings.Edit.cshtml
-msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
-msgid "Enable Ordering"
-msgstr "Увімкнути Порядок"
-
-#: Views/ListPartSettings.Edit.cshtml
-msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
-msgid "Page Size"
-msgstr "Розмір сторінки"
-
-#: Views/ListPartSettings.Edit.cshtml
-msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
 msgid "Show container's header"
 msgstr "Показувати заголовок контейнера"
 
@@ -339,11 +282,6 @@ msgstr "Показувати заголовок контейнера"
 msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
 msgid "Show full pager"
 msgstr "Показувати повну пагінацію"
-
-#: Views/ListPartSettings.Edit.cshtml
-msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
-msgid "The content types that this list can contain, e.g. Blog Post for a Blog."
-msgstr "Типи контенту, які може містити цей список, наприклад, допис для блогу."
 
 #: Views/ListPartSettings.Edit.cshtml
 msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
@@ -355,19 +293,82 @@ msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
 msgid "When enabled, the list uses a full pager with numbered pages. Note: This requires an additional database query to determine the total item count."
 msgstr "Якщо ввімкнено, для списку використовуватиметься повна пагінація з номерами сторінок. Примітка: для визначення загальної кількості елементів потрібен додатковий запит до бази даних."
 
+#: GraphQL/ContainedInputObjectType.cs
+msgctxt "OrchardCore.Lists.GraphQL.ContainedInputObjectType"
+msgid "the content item ID of the parent list of the content item to filter"
+msgstr "ідентифікатор елемента вмісту батьківського списку елемента вмісту, за яким потрібно виконати фільтрування"
+
+#. Card name.
+#: ListsLocalizationSources.cs
+msgctxt "OrchardCore.Lists.ListsLocalizationSources"
+msgid "Lists"
+msgstr "Списки"
+
+#: RemotePublishing/MetaWeblogHandler.cs
+msgctxt "OrchardCore.Lists.RemotePublishing.MetaWeblogHandler"
+msgid "The specified blog post doesn't exist anymore. Please create a new blog post."
+msgstr "Указаного допису блогу більше не існує. Створіть новий допис блогу."
+
+#: RemotePublishing/MetaWeblogHandler.cs
+msgctxt "OrchardCore.Lists.RemotePublishing.MetaWeblogHandler"
+msgid "The username, e-mail or password provided is incorrect."
+msgstr "Введені ім'я користувача, адреса електронної пошти або пароль неправильні."
+
+#: Views/Items/ListsAdminNode.Fields.TreeThumbnail.cshtml
+msgctxt "OrchardCore.Lists.Views.Items.ListsAdminNode.Fields.TreeThumbnail"
+msgid "Adds links for list content items."
+msgstr "Додає посилання на елементи вмісту списку."
+
+#: Views/ListPartFeed.Edit.cshtml
+msgctxt "OrchardCore.Lists.Views.ListPartFeed.Edit"
+msgid "Feed proxy URL"
+msgstr "URL-адреса проксі-сервера стрічки"
+
+#: Views/ListPartFeed.Edit.cshtml
+msgctxt "OrchardCore.Lists.Views.ListPartFeed.Edit"
+msgid "Provide a custom public URL which will be used to proxy the local RSS feed."
+msgstr "Укажіть власну загальнодоступну URL-адресу, яка використовуватиметься як проксі-сервер для локальної RSS-стрічки."
+
+#: Views/ListPartNavigationAdmin.cshtml
+msgctxt "OrchardCore.Lists.Views.ListPartNavigationAdmin"
+msgid "List items"
+msgstr "Елементи списку"
+
+#. Format arguments: {0}: D[Model.ContainedContentTypeDefinitions[0].DisplayName, DataLocalizationContext.ContentType]
+#: Views/ListPartNavigationAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Lists.Views.ListPartNavigationAdmin"
+msgid "List {0} items"
+msgstr "Список елементів типу {0}"
+
+#: Views/ListPartSettings.Edit.cshtml
+msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
+msgid "Contained content types"
+msgstr "Типи вмісту списку"
+
+#: Views/ListPartSettings.Edit.cshtml
+msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
+msgid "Enable ordering"
+msgstr "Увімкнути впорядкування"
+
+#: Views/ListPartSettings.Edit.cshtml
+msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
+msgid "Page size"
+msgstr "Кількість елементів на сторінці"
+
+#: Views/ListPartSettings.Edit.cshtml
+msgctxt "OrchardCore.Lists.Views.ListPartSettings.Edit"
+msgid "The content types that this list can contain, e.g. 'Blog Post' for a 'Blog'."
+msgstr "Типи вмісту, які може містити цей список, наприклад «Допис блогу» для типу «Блог»."
+
 #: Views/ListPartSummaryAdmin.cshtml
 msgctxt "OrchardCore.Lists.Views.ListPartSummaryAdmin"
-msgid "List Items"
+msgid "List items"
 msgstr "Елементи списку"
 
 #. Format arguments: {0}: D[Model.ContainedContentTypes[0], DataLocalizationContext.ContentType]
 #: Views/ListPartSummaryAdmin.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Lists.Views.ListPartSummaryAdmin"
-msgid "List {0} Items"
+msgid "List {0} items"
 msgstr "Список елементів типу {0}"
-
-#: AdminNodes/ListsAdminNodeDriver.cs
-msgctxt "OrchardCore.Lists.AdminNodes.ListsAdminNodeDriver"
-msgid "Lists"
-msgstr "Списки"
