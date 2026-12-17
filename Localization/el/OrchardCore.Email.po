@@ -28,7 +28,7 @@ msgstr "Email"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Email.AdminMenu"
-msgid "Email Test"
+msgid "Email test"
 msgstr "Δοκιμή email"
 
 #: AdminMenu.cs
@@ -118,7 +118,7 @@ msgstr "Αποστολέας"
 
 #: Views/Items/EmailTask.Fields.Edit.cshtml
 msgctxt "OrchardCore.Email.Views.Items.EmailTask.Fields.Edit"
-msgid "The \"reply to\" email address. Required if you want email replies be sent to a different address than the \"From\" address. With Liquid support."
+msgid "The \"reply to\" email address. Required if you want email replies to be sent to a different address than the \"From\" address. With Liquid support."
 msgstr "Το διεύθυνση email \"απάντηση σε\". Εάν θέλετε οι απαντήσεις μέσω email να αποστέλλονται σε διαφορετική διεύθυνση από τη διεύθυνση \"Από\", τότε πρέπει να συμπληρωθεί. Με υποστήριξη Liquid."
 
 #: Views/Items/EmailTask.Fields.Edit.cshtml
@@ -143,7 +143,7 @@ msgstr "Η λίστα διευθύνσεων ηλεκτρονικού ταχυδ
 
 #: Views/Items/EmailTask.Fields.Edit.cshtml
 msgctxt "OrchardCore.Email.Views.Items.EmailTask.Fields.Edit"
-msgid "The sender's email address. Required if not the same than the \"From\" email address. With Liquid support."
+msgid "The sender's email address. Required if not the same as the \"From\" email address. With Liquid support."
 msgstr "Η διεύθυνση email του αποστολέα. Απαιτείται αν είναι διαφορική από τη διεύθυνση email \"Από\". Με υποστήριξη Liquid."
 
 #: Views/Items/EmailTask.Fields.Thumbnail.cshtml
@@ -168,31 +168,24 @@ msgstr "Απέτυχε"
 
 #: ViewModels/EmailTestViewModel.cs
 msgctxt "OrchardCore.Localization.DataAnnotations.DataAnnotationsDefaultErrorMessages"
-msgid "Invalid Email."
+msgid "Invalid email."
 msgstr "Μη έγκυρο email."
 
-#: Drivers/EmailSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Email.Drivers.EmailSettingsDisplayDriver"
+#. Card name.
+#: EmailLocalizationSources.cs
+msgctxt "OrchardCore.Email.EmailLocalizationSources"
 msgid "Default provider"
 msgstr "Προεπιλεγμένος πάροχος"
 
-#: Drivers/EmailSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Email.Drivers.EmailSettingsDisplayDriver"
+#. Tab name.
+#: EmailLocalizationSources.cs
+msgctxt "OrchardCore.Email.EmailLocalizationSources"
 msgid "Providers"
 msgstr "Πάροχοι"
 
-#: Drivers/EmailTestDisplayDriver.cs
-msgctxt "OrchardCore.Email.Drivers.EmailTestDisplayDriver"
-msgid "Addresses"
-msgstr "Διευθύνσεις"
-
-#: Drivers/EmailTestDisplayDriver.cs
-msgctxt "OrchardCore.Email.Drivers.EmailTestDisplayDriver"
-msgid "Message"
-msgstr "Μήνυμα"
-
-#: Drivers/EmailTestDisplayDriver.cs
-msgctxt "OrchardCore.Email.Drivers.EmailTestDisplayDriver"
+#. Card name.
+#: EmailLocalizationSources.cs
+msgctxt "OrchardCore.Email.EmailLocalizationSources"
 msgid "Provider"
 msgstr "Πάροχος"
 
@@ -208,18 +201,13 @@ msgstr "Κοινοποίηση (Cc)"
 
 #: Views/EmailTestAddresses.Edit.cshtml
 msgctxt "OrchardCore.Email.Views.EmailTestAddresses.Edit"
-msgid "Reply To"
+msgid "Reply to"
 msgstr "Απάντηση προς"
 
 #: Views/EmailTestAddresses.Edit.cshtml
 msgctxt "OrchardCore.Email.Views.EmailTestAddresses.Edit"
 msgid "Sender"
 msgstr "Αποστολέας"
-
-#: Views/EmailTestAddresses.Edit.cshtml
-msgctxt "OrchardCore.Email.Views.EmailTestAddresses.Edit"
-msgid "The sender is optional, it is useful when the email author is different than the email submitter."
-msgstr "Ο αποστολέας είναι προαιρετικός και είναι χρήσιμος όταν ο συντάκτης του email διαφέρει από αυτόν που το υποβάλλει."
 
 #: Views/EmailTestAddresses.Edit.cshtml
 msgctxt "OrchardCore.Email.Views.EmailTestAddresses.Edit"
@@ -258,12 +246,12 @@ msgstr "Μορφή"
 
 #: Views/Items/EmailTaskMessage.Fields.Edit.cshtml
 msgctxt "OrchardCore.Email.Views.Items.EmailTaskMessage.Fields.Edit"
-msgid "HTML Body"
+msgid "HTML body"
 msgstr "Σώμα HTML"
 
 #: Views/Items/EmailTaskMessage.Fields.Edit.cshtml
 msgctxt "OrchardCore.Email.Views.Items.EmailTaskMessage.Fields.Edit"
-msgid "Html"
+msgid "HTML"
 msgstr "HTML"
 
 #: Views/Items/EmailTaskMessage.Fields.Edit.cshtml
@@ -278,7 +266,7 @@ msgstr "Απλό κείμενο"
 
 #: Views/Items/EmailTaskMessage.Fields.Edit.cshtml
 msgctxt "OrchardCore.Email.Views.Items.EmailTaskMessage.Fields.Edit"
-msgid "Text Body"
+msgid "Text body"
 msgstr "Σώμα απλού κειμένου"
 
 #: Views/Items/EmailTaskMessage.Fields.Edit.cshtml
@@ -306,12 +294,19 @@ msgctxt "OrchardCore.Email.Workflows.Activities.EmailTask"
 msgid "The result of sending the email."
 msgstr "Το αποτέλεσμα της αποστολής του email."
 
-#: Workflows/Drivers/EmailTaskDisplayDriver.cs
-msgctxt "OrchardCore.Email.Workflows.Drivers.EmailTaskDisplayDriver"
+#. Card name.
+#: EmailLocalizationSources.cs
+msgctxt "OrchardCore.Email.EmailLocalizationSources"
 msgid "Addresses"
 msgstr "Διευθύνσεις"
 
-#: Workflows/Drivers/EmailTaskDisplayDriver.cs
-msgctxt "OrchardCore.Email.Workflows.Drivers.EmailTaskDisplayDriver"
+#. Card name.
+#: EmailLocalizationSources.cs
+msgctxt "OrchardCore.Email.EmailLocalizationSources"
 msgid "Message"
 msgstr "Μήνυμα"
+
+#: Views/EmailTestAddresses.Edit.cshtml
+msgctxt "OrchardCore.Email.Views.EmailTestAddresses.Edit"
+msgid "The sender is optional. It is useful when the email author is different from the email submitter."
+msgstr "Ο αποστολέας είναι προαιρετικός. Είναι χρήσιμος όταν ο συντάκτης του email είναι διαφορετικός από το άτομο που το υποβάλλει."

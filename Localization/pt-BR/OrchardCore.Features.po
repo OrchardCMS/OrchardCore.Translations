@@ -51,7 +51,7 @@ msgstr "Sem categoria"
 
 #: FeaturesLocalizationSources.cs
 msgctxt "OrchardCore.Features.FeaturesLocalizationSources"
-msgid "All Features"
+msgid "All features"
 msgstr "Todos os recursos"
 
 #. Format arguments: {0}: count; {1}: string.Join(", ", features.Select(f => f.Name ?? f.Id))
@@ -148,17 +148,17 @@ msgstr "Ignorar recursos desativados"
 
 #: Views/Items/AllFeaturesDeploymentStep.Fields.Summary.cshtml
 msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Summary"
-msgid "Adds all features and their state to the plan. Features should be placed before other steps that depend on the state of the sites features."
+msgid "Adds all features and their state to the plan. Features should be placed before other steps that depend on the state of the site's features."
 msgstr "Adiciona todos os recursos e seus estados ao plano. Os recursos devem ser colocados antes de outras etapas que dependem do estado dos recursos dos sites."
 
 #: Views/Items/AllFeaturesDeploymentStep.Fields.Summary.cshtml
 msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Summary"
-msgid "All Features"
+msgid "All features"
 msgstr "Todos os Recursos"
 
 #: Views/Items/AllFeaturesDeploymentStep.Fields.Thumbnail.cshtml
 msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Thumbnail"
-msgid "All Features"
+msgid "All features"
 msgstr "Todos os Recursos"
 
 #: Views/Items/AllFeaturesDeploymentStep.Fields.Thumbnail.cshtml
@@ -171,8 +171,9 @@ msgctxt "OrchardCore.Features.Controllers.AdminController"
 msgid "There were no changes to apply."
 msgstr "Não havia alterações a aplicar."
 
-#: Deployment/AllFeaturesDeploymentStepDriver.cs
-msgctxt "OrchardCore.Features.Deployment.AllFeaturesDeploymentStepDriver"
+#. Card name.
+#: FeaturesLocalizationSources.cs
+msgctxt "OrchardCore.Features.FeaturesLocalizationSources"
 msgid "Features"
 msgstr "Recursos"
 
@@ -318,7 +319,7 @@ msgstr "Aplicar"
 
 #: Views/Admin/Features.cshtml
 msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Apply and Restart"
+msgid "Apply and restart"
 msgstr "Aplicar e reiniciar"
 
 #: Views/Admin/Features.cshtml
@@ -340,7 +341,7 @@ msgstr "Desativado com {0}"
 
 #: Views/Admin/Features.cshtml
 msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Discard Changes"
+msgid "Discard changes"
 msgstr "Descartar alterações"
 
 #. Format arguments: {0}: group.Category
@@ -466,3 +467,47 @@ msgstr "Este recurso está ativado porque outro recurso depende dele."
 msgctxt "OrchardCore.Features.Views.FeatureEntry.Toggle.SummaryAdmin"
 msgid "This feature is enabled when a feature depending on it is enabled."
 msgstr "Este recurso é ativado quando um recurso que depende dele é ativado."
+
+#. Format arguments: {0}: featureName
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Are you sure you want to disable the {0} feature? Continue?"
+msgstr "Tem certeza de que deseja desativar o recurso {0}? Deseja continuar?"
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Disable"
+msgstr "Desativar"
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Disable feature"
+msgstr "Desativar recurso"
+
+#. Format arguments: {0}: featureName; {1}: enabledDependentFeatures
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Disabling the {0} feature will also disable the following dependent features:{1}Continue?"
+msgstr "Desativar o recurso {0} também desativará os seguintes recursos dependentes:{1}Deseja continuar?"
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Enable"
+msgstr "Ativar"
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "This feature is always enabled and cannot be manually disabled."
+msgstr "Este recurso está sempre habilitado e não pode ser desabilitado manualmente."
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "This feature is automatically disabled based on dependency and cannot be manually enabled."
+msgstr "Este recurso é desabilitado automaticamente devido a uma dependência e não pode ser habilitado manualmente."
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "This feature is automatically enabled based on dependency and cannot be manually disabled."
+msgstr "Este recurso é habilitado automaticamente devido a uma dependência e não pode ser desabilitado manualmente."
