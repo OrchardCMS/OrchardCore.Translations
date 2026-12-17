@@ -99,22 +99,12 @@ msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
 msgid "Are you sure you want to {0} these items?"
 msgstr "Ви впевнені, що хочете {0} ці елементи?"
 
-#: Views/AdminListToolbar.cshtml
-msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
-msgid "Bulk Action"
-msgstr "Масова дія"
-
 #. Format arguments: {0}: startIndex; {1}: endIndex
 #: Views/AdminListToolbar.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
 msgid "Items {0} to {1}"
 msgstr "Елементи з {0} до {1}"
-
-#: Views/AdminListToolbar.cshtml
-msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
-msgid "Select All"
-msgstr "Вибрати все"
 
 #. Format arguments: {0}: count
 #: Views/AdminListToolbar.cshtml
@@ -217,26 +207,6 @@ msgctxt "OrchardCore.Admin.Views.QuickNavigationNavbarItem"
 msgid "to open"
 msgstr "щоб відкрити"
 
-#: Views/VisitSiteNavbarItem.cshtml
-msgctxt "OrchardCore.Admin.Views.VisitSiteNavbarItem"
-msgid "Visit Site"
-msgstr "Відвідати Сайт"
-
-#: Drivers/AdminSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Admin.Drivers.AdminSiteSettingsDisplayDriver"
-msgid "Appearance"
-msgstr "Зовнішній вигляд"
-
-#: Drivers/AdminSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Admin.Drivers.AdminSiteSettingsDisplayDriver"
-msgid "Lists"
-msgstr "Списки"
-
-#: Drivers/AdminSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Admin.Drivers.AdminSiteSettingsDisplayDriver"
-msgid "Navigation"
-msgstr "Навігація"
-
 #: Views/AdminSettings-Lists.Edit.cshtml
 msgctxt "OrchardCore.Admin.Views.AdminSettings-Lists.Edit"
 msgid "Grid"
@@ -271,16 +241,6 @@ msgstr "Використовувати значення конфігурації
 msgctxt "OrchardCore.Admin.Views.AdminSettings-Lists.Edit"
 msgid "Whether each list shows a selector with the available layouts. A user's choice is kept in a cookie, per list, and applies to that user only. The layout above stays the one every list starts from."
 msgstr "Чи відображатиме кожен список перемикач доступних макетів. Вибір користувача зберігається в окремому для кожного списку файлі cookie й застосовується лише до цього користувача. Заданий вище макет залишається початковим для кожного списку."
-
-#: Views/AdminSettings-Navigation.Edit.cshtml
-msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
-msgid "Display New menu"
-msgstr "Показувати меню «Створити»"
-
-#: Views/AdminSettings-Navigation.Edit.cshtml
-msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
-msgid "Enable Admin Menu filter"
-msgstr "Увімкнути фільтр меню адміністратора"
 
 #: Views/AdminSettings-Navigation.Edit.cshtml
 msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
@@ -324,11 +284,6 @@ msgstr "Розділ, що містить поточну сторінку, за�
 
 #: Views/AdminSettings-Navigation.Edit.cshtml
 msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
-msgid "Whether a New menu is displayed in the admin menu."
-msgstr "Чи відображається меню «Створити» в меню адміністратора."
-
-#: Views/AdminSettings-Navigation.Edit.cshtml
-msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
 msgid "Whether a filter input is displayed above the admin menu."
 msgstr "Чи відображається поле фільтра над меню адміністратора."
 
@@ -347,7 +302,75 @@ msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
 msgid "Actions layout"
 msgstr "Відображення дій"
 
+#. Card name.
+#: AdminLocalizationSources.cs
+msgctxt "OrchardCore.Admin.AdminLocalizationSources"
+msgid "Appearance"
+msgstr "Зовнішній вигляд"
+
+#. Card name.
+#: AdminLocalizationSources.cs
+msgctxt "OrchardCore.Admin.AdminLocalizationSources"
+msgid "Lists"
+msgstr "Списки"
+
+#. Card name.
+#: AdminLocalizationSources.cs
+msgctxt "OrchardCore.Admin.AdminLocalizationSources"
+msgid "Navigation"
+msgstr "Навігація"
+
+#: Views/AdminListToolbar.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
+msgid "Bulk action"
+msgstr "Масова дія"
+
+#: Views/AdminListToolbar.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
+msgid "Select all"
+msgstr "Вибрати все"
+
+#: Views/AdminSettings-Navigation.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
+msgid "Display 'New' menu"
+msgstr "Відображати меню «Створити»"
+
+#: Views/AdminSettings-Navigation.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
+msgid "Enable admin menu filter"
+msgstr "Увімкнути фільтр меню адміністратора"
+
+#: Views/AdminSettings-Navigation.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
+msgid "Whether a 'New' menu is displayed in the admin menu."
+msgstr "Чи відображається меню «Створити» в меню адміністратора."
+
 #: Views/AdminSettings.Edit.cshtml
 msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
-msgid "How the actions of each list row and the secondary actions of the bottom action bar of edit pages are displayed: as buttons, or in a single compact menu. On small screens the secondary actions of the bottom action bar are always in a menu. Use the configuration default to inherit from appsettings.json."
-msgstr "Як відображаються дії кожного рядка списку та додаткові дії на нижній панелі редагування: окремими кнопками чи в одному компактному меню. На малих екранах додаткові дії нижньої панелі завжди відображаються в меню. Використовуйте значення конфігурації за замовчуванням, щоб успадкувати його з appsettings.json."
+msgid "How long a success notification stays displayed before it closes by itself. Use 0 to keep it displayed until the user closes it, so that everyone has the time to read it. Leave empty to inherit from appsettings.json."
+msgstr "Як довго відображається сповіщення про успішне виконання, перш ніж автоматично закритися. Укажіть 0, щоб воно залишалося на екрані, доки користувач не закриє його, аби кожен мав час його прочитати. Залиште поле порожнім, щоб успадкувати значення з appsettings.json."
+
+#: Views/AdminSettings.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
+msgid "List rows can show buttons, a compact menu, or a split button with a default action. On edit pages, secondary actions go into a menu when Menu or Split button is selected, or on small screens. Use the configuration default to inherit from appsettings.json."
+msgstr "Рядки списків можуть містити кнопки, компактне меню або розділену кнопку з дією за замовчуванням. На сторінках редагування додаткові дії розміщуються в меню, якщо вибрано «Меню» або «Розділена кнопка», а також на малих екранах. Використовуйте значення конфігурації за замовчуванням, щоб успадкувати його з appsettings.json."
+
+#: Views/AdminSettings.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
+msgid "Split button"
+msgstr "Розділена кнопка"
+
+#: Views/AdminSettings.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
+msgid "Success notifications delay"
+msgstr "Затримка закриття сповіщень про успішне виконання"
+
+#: Views/AdminSettings.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
+msgid "s"
+msgstr "с"
+
+#: Views/VisitSiteNavbarItem.cshtml
+msgctxt "OrchardCore.Admin.Views.VisitSiteNavbarItem"
+msgid "Visit site"
+msgstr "Відвідати сайт"
