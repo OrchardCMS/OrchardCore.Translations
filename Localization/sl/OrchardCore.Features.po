@@ -55,7 +55,7 @@ msgstr "Nekategorizirano"
 
 #: FeaturesLocalizationSources.cs
 msgctxt "OrchardCore.Features.FeaturesLocalizationSources"
-msgid "All Features"
+msgid "All features"
 msgstr "Vse funkcije"
 
 #. Format arguments: {0}: count; {1}: string.Join(", ", features.Select(f => f.Name ?? f.Id))
@@ -156,17 +156,17 @@ msgstr "Prezri onemogočene funkcije"
 
 #: Views/Items/AllFeaturesDeploymentStep.Fields.Summary.cshtml
 msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Summary"
-msgid "Adds all features and their state to the plan. Features should be placed before other steps that depend on the state of the sites features."
+msgid "Adds all features and their state to the plan. Features should be placed before other steps that depend on the state of the site's features."
 msgstr "V načrt doda vse funkcije in njihovo stanje. Funkcije je treba umestiti pred druge korake, ki so odvisni od stanja funkcij spletnega mesta."
 
 #: Views/Items/AllFeaturesDeploymentStep.Fields.Summary.cshtml
 msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Summary"
-msgid "All Features"
+msgid "All features"
 msgstr "Vse funkcije"
 
 #: Views/Items/AllFeaturesDeploymentStep.Fields.Thumbnail.cshtml
 msgctxt "OrchardCore.Features.Views.Items.AllFeaturesDeploymentStep.Fields.Thumbnail"
-msgid "All Features"
+msgid "All features"
 msgstr "Vse funkcije"
 
 #: Views/Items/AllFeaturesDeploymentStep.Fields.Thumbnail.cshtml
@@ -179,8 +179,9 @@ msgctxt "OrchardCore.Features.Controllers.AdminController"
 msgid "There were no changes to apply."
 msgstr "Sprememb za uveljavitev ni."
 
-#: Deployment/AllFeaturesDeploymentStepDriver.cs
-msgctxt "OrchardCore.Features.Deployment.AllFeaturesDeploymentStepDriver"
+#. Card name.
+#: FeaturesLocalizationSources.cs
+msgctxt "OrchardCore.Features.FeaturesLocalizationSources"
 msgid "Features"
 msgstr "Funkcije"
 
@@ -326,7 +327,7 @@ msgstr "Uveljavi"
 
 #: Views/Admin/Features.cshtml
 msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Apply and Restart"
+msgid "Apply and restart"
 msgstr "Uveljavi in znova zaženi"
 
 #: Views/Admin/Features.cshtml
@@ -348,7 +349,7 @@ msgstr "Onemogočena skupaj s funkcijo {0}"
 
 #: Views/Admin/Features.cshtml
 msgctxt "OrchardCore.Features.Views.Admin.Features"
-msgid "Discard Changes"
+msgid "Discard changes"
 msgstr "Zavrzi spremembe"
 
 #. Format arguments: {0}: group.Category
@@ -474,3 +475,47 @@ msgstr "Ta funkcija je omogočena, ker je od nje odvisna druga funkcija."
 msgctxt "OrchardCore.Features.Views.FeatureEntry.Toggle.SummaryAdmin"
 msgid "This feature is enabled when a feature depending on it is enabled."
 msgstr "Ta funkcija je omogočena, ko je omogočena funkcija, ki je od nje odvisna."
+
+#. Format arguments: {0}: featureName
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Are you sure you want to disable the {0} feature? Continue?"
+msgstr ""
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Disable"
+msgstr ""
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Disable feature"
+msgstr ""
+
+#. Format arguments: {0}: featureName; {1}: enabledDependentFeatures
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Disabling the {0} feature will also disable the following dependent features:{1}Continue?"
+msgstr ""
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "Enable"
+msgstr ""
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "This feature is always enabled and cannot be manually disabled."
+msgstr ""
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "This feature is automatically disabled based on dependency and cannot be manually enabled."
+msgstr ""
+
+#: Views/FeatureEntry.Buttons.SummaryAdmin.cshtml
+msgctxt "OrchardCore.Features.Views.FeatureEntry.Buttons.SummaryAdmin"
+msgid "This feature is automatically enabled based on dependency and cannot be manually disabled."
+msgstr ""
