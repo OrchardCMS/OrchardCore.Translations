@@ -41,11 +41,6 @@ msgctxt "OrchardCore.Media.AdminMenu"
 msgid "Profiles"
 msgstr "Profile"
 
-#: AdminMenu.cs
-msgctxt "OrchardCore.Media.AdminMenu"
-msgid "Settings"
-msgstr "Einstellungen"
-
 #: Controllers/AdminController.cs
 msgctxt "OrchardCore.Media.Controllers.AdminController"
 msgid "Unspecified"
@@ -84,23 +79,8 @@ msgstr "Zuschneiden"
 
 #: Controllers/MediaProfilesController.cs
 msgctxt "OrchardCore.Media.Controllers.MediaProfilesController"
-msgid "Custom Size"
-msgstr "Benutzerdefinierte Größe"
-
-#: Controllers/MediaProfilesController.cs
-msgctxt "OrchardCore.Media.Controllers.MediaProfilesController"
 msgid "Default"
 msgstr "Standard"
-
-#: Controllers/MediaProfilesController.cs
-msgctxt "OrchardCore.Media.Controllers.MediaProfilesController"
-msgid "Default (Max)"
-msgstr "Standard (Max)"
-
-#: Controllers/MediaProfilesController.cs
-msgctxt "OrchardCore.Media.Controllers.MediaProfilesController"
-msgid "Delete"
-msgstr "Löschen"
 
 #: Controllers/MediaProfilesController.cs
 msgctxt "OrchardCore.Media.Controllers.MediaProfilesController"
@@ -210,58 +190,6 @@ msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
 msgid "A file with this name already exists in the current folder."
 msgstr "Eine Datei mit diesem Namen ist im aktuellen Ordner bereits vorhanden."
 
-#: Endpoints/Api/CopyMediaEndpoint.cs
-msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
-msgid "Cannot copy media because a file already exists with the same name"
-msgstr "Medien können nicht kopiert werden, da bereits eine Datei mit demselben Namen vorhanden ist"
-
-#: Endpoints/Api/CreateFolderEndpoint.cs
-msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
-msgid "Cannot create folder because a file already exists with the same name"
-msgstr "Der Ordner kann nicht erstellt werden, da bereits eine Datei mit demselben Namen vorhanden ist"
-
-#: Endpoints/Api/CreateFolderEndpoint.cs
-msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
-msgid "Cannot create folder because a folder already exists with the same name"
-msgstr "Der Ordner kann nicht erstellt werden, da bereits ein Ordner mit demselben Namen vorhanden ist"
-
-#: Endpoints/Api/CreateFolderEndpoint.cs
-msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
-msgid "Cannot create folder because the folder name contains invalid characters"
-msgstr "Der Ordner kann nicht erstellt werden, da der Ordnername ungültige Zeichen enthält"
-
-#: Endpoints/Api/CreateFolderEndpoint.cs
-msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
-msgid "Cannot create folder inside a system folder"
-msgstr "In einem Systemordner kann kein Ordner erstellt werden"
-
-#: Endpoints/Api/DeleteFolderEndpoint.cs
-msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
-msgid "Cannot delete a system folder"
-msgstr "Ein Systemordner kann nicht gelöscht werden"
-
-#: Endpoints/Api/DeleteFolderEndpoint.cs
-msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
-msgid "Cannot delete path because it is not a directory"
-msgstr "Der Pfad kann nicht gelöscht werden, da er kein Verzeichnis ist"
-
-#: Endpoints/Api/DeleteFolderEndpoint.cs
-msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
-msgid "Cannot delete root media folder"
-msgstr "Der Medien-Stammordner kann nicht gelöscht werden"
-
-#: Endpoints/Api/MoveMediaEndpoint.cs
-msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
-msgid "Cannot move media because a file already exists with the same name"
-msgstr "Medien können nicht verschoben werden, da bereits eine Datei mit demselben Namen vorhanden ist"
-
-#. Format arguments: {0}: string.Join(",", filesOnError)
-#: Endpoints/Api/MoveMediaListEndpoint.cs
-#, csharp-format
-msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
-msgid "Error when moving files. Maybe they already exist on the target folder? Files on error: {0}"
-msgstr "Beim Verschieben der Dateien ist ein Fehler aufgetreten. Sind sie möglicherweise bereits im Zielordner vorhanden? Dateien mit Fehlern: {0}"
-
 #. Format arguments: {0}: extension, newExtension
 #: Endpoints/Api/CopyMediaEndpoint.cs Endpoints/Api/MoveMediaEndpoint.cs Endpoints/Api/UploadMediaEndpoint.cs
 #, csharp-format
@@ -296,11 +224,6 @@ msgctxt "OrchardCore.Media.GraphQL.MediaAssetObjectType"
 msgid "The name of the asset."
 msgstr "Der Name des Assets."
 
-#: GraphQL/MediaAssetObjectType.cs
-msgctxt "OrchardCore.Media.GraphQL.MediaAssetObjectType"
-msgid "The url to the asset."
-msgstr "Die URL des Assets."
-
 #: GraphQL/MediaAssetQuery.cs
 msgctxt "OrchardCore.Media.GraphQL.MediaAssetQuery"
 msgid "Media asset path."
@@ -315,11 +238,6 @@ msgstr "Medienwerte sind Elemente, die Teil Ihrer Medienbibliothek sind."
 msgctxt "OrchardCore.Media.GraphQL.MediaAssetQuery"
 msgid "Whether to get the assets from just the top directory or from all sub-directories as well."
 msgstr "Ob die Assets nur aus dem obersten Verzeichnis oder aus allen Unterverzeichnissen abgerufen werden sollen."
-
-#: GraphQL/MediaFieldQueryObjectType.cs
-msgctxt "OrchardCore.Media.GraphQL.MediaFieldQueryObjectType"
-msgid "the absolute urls of the media items"
-msgstr "die absoluten URLs der Medienelemente"
 
 #: GraphQL/MediaFieldQueryObjectType.cs
 msgctxt "OrchardCore.Media.GraphQL.MediaFieldQueryObjectType"
@@ -393,16 +311,6 @@ msgstr "der Skalierungsmodus (pad, boxpad, max, min, stretch)"
 
 #: GraphQL/MediaFieldQueryObjectType.cs
 msgctxt "OrchardCore.Media.GraphQL.MediaFileItemType"
-msgid "the url name of the media file item"
-msgstr "der URL-Name des Medienelements"
-
-#: GraphQL/MediaFieldQueryObjectType.cs
-msgctxt "OrchardCore.Media.GraphQL.MediaFileItemType"
-msgid "the url of the media file item with image processing parameters"
-msgstr "die URL des Medienelements mit Bildverarbeitungsparametern"
-
-#: GraphQL/MediaFieldQueryObjectType.cs
-msgctxt "OrchardCore.Media.GraphQL.MediaFileItemType"
 msgid "the width of the image"
 msgstr "die Breite des Bildes"
 
@@ -415,11 +323,6 @@ msgstr "Cache"
 msgctxt "OrchardCore.Media.MediaCacheAdminMenu"
 msgid "Media"
 msgstr "Medien"
-
-#: MediaCacheAdminMenu.cs
-msgctxt "OrchardCore.Media.MediaCacheAdminMenu"
-msgid "Settings"
-msgstr "Einstellungen"
 
 #: MediaLocalizationSources.cs
 msgctxt "OrchardCore.Media.MediaLocalizationSources"
@@ -454,11 +357,6 @@ msgstr "Eine Datei mit diesem Namen ist im aktuellen Ordner bereits vorhanden."
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "A folder must be selected"
-msgstr "Es muss ein Ordner ausgewählt werden"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "Add media"
 msgstr "Medien hinzufügen"
 
@@ -486,26 +384,6 @@ msgstr "Möchten Sie diesen Ordner wirklich löschen?"
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "Are you sure you want to move the selected file(s) to this folder?"
 msgstr "Möchten Sie die ausgewählte(n) Datei(en) wirklich in diesen Ordner verschieben?"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Available Storage"
-msgstr "Verfügbarer Speicher"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Cancel"
-msgstr "Abbrechen"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Cannot delete the root folder"
-msgstr "Der Stammordner kann nicht gelöscht werden"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Clear Errors"
-msgstr "Fehler löschen"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
@@ -543,11 +421,6 @@ msgstr "Unterordner erstellen"
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "Create folder"
 msgstr "Ordner erstellen"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Delete"
-msgstr "Löschen"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
@@ -616,11 +489,6 @@ msgstr "Dateiname"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "File name is required"
-msgstr "Dateiname ist erforderlich"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "File(s) moved successfully."
 msgstr "Datei(en) erfolgreich verschoben."
 
@@ -636,18 +504,8 @@ msgstr "Erste"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Folder Action"
-msgstr "Ordneraktion"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "Invalid file extension"
 msgstr "Ungültige Dateierweiterung"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Large Thumbs"
-msgstr "Große Miniaturansichten"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
@@ -686,23 +544,8 @@ msgstr "Datei(en) verschieben"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Name"
-msgstr "Name"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "Next"
 msgstr "Weiter"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "No Files"
-msgstr "Keine Dateien"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Not Found"
-msgstr "Nicht gefunden"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
@@ -712,11 +555,6 @@ msgstr "Mit diesem Filter gibt es nichts anzuzeigen"
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "OK"
-msgstr "OK"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Ok"
 msgstr "OK"
 
 #: Services/MediaJSLocalizer.cs
@@ -731,11 +569,6 @@ msgstr "Zurück"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Remove"
-msgstr "Entfernen"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "Rename"
 msgstr "Umbenennen"
 
@@ -743,11 +576,6 @@ msgstr "Umbenennen"
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "Rename file"
 msgstr "Datei umbenennen"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Reset Anchor"
-msgstr "Anker zurücksetzen"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
@@ -763,21 +591,6 @@ msgstr "Fortgesetzt"
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "Search and filter..."
 msgstr "Suchen und filtern..."
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Select All"
-msgstr "Alle auswählen"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Select Media"
-msgstr "Medien auswählen"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Select None"
-msgstr "Keine auswählen"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
@@ -801,16 +614,6 @@ msgstr "Größe"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Small Thumbs"
-msgstr "Kleine Miniaturansichten"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Storage Info"
-msgstr "Speicherinformationen"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "Success"
 msgstr "Erfolgreich"
 
@@ -823,18 +626,6 @@ msgstr "Vorübergehend nicht verfügbar"
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "The file is already in this folder"
 msgstr "Die Datei befindet sich bereits in diesem Ordner"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "This file exceeds the maximum upload size"
-msgstr "Diese Datei überschreitet die maximale Uploadgröße"
-
-#. Format arguments: {0}
-#: Services/MediaJSLocalizer.cs
-#, csharp-format
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "This file exceeds the maximum upload size of {0}"
-msgstr "Diese Datei überschreitet die maximale Uploadgröße von {0}"
 
 #: Services/MediaJSLocalizer.cs
 msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
@@ -871,26 +662,6 @@ msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
 msgid "What do you want to do with this folder?"
 msgstr "Was möchten Sie mit diesem Ordner tun?"
 
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "You are not authorized to perform this action on these files"
-msgstr "Sie sind nicht berechtigt, diese Aktion für diese Dateien auszuführen"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "You are not authorized to perform this action on this file"
-msgstr "Sie sind nicht berechtigt, diese Aktion für diese Datei auszuführen"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "You are not authorized to perform this action on this folder"
-msgstr "Sie sind nicht berechtigt, diese Aktion für diesen Ordner auszuführen"
-
-#: Services/MediaJSLocalizer.cs
-msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
-msgid "Your files will be uploaded to the current folder when you drop them here"
-msgstr "Wenn Sie Ihre Dateien hier ablegen, werden sie in den aktuellen Ordner hochgeladen"
-
 #: Settings/MediaFieldSettingsDriver.cs
 msgctxt "OrchardCore.Media.Settings.MediaFieldSettingsDriver"
 msgid "Please select at least one extension."
@@ -903,96 +674,6 @@ msgstr "Medien-Assets"
 
 #: Views/Admin/Options.cshtml
 msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "A CDN base url that will be prefixed to the request path when serving images."
-msgstr "Eine CDN-Basis-URL, die beim Bereitstellen von Bildern dem Anforderungspfad vorangestellt wird."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Allowed file extensions"
-msgstr "Zulässige Dateierweiterungen"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Assets path"
-msgstr "Assets-Pfad"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Assets request path"
-msgstr "Assets-Anforderungspfad"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Assets users folder"
-msgstr "Assets-Benutzerordner"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Atomic move"
-msgstr "Atomare Verschiebung"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Cdn base url"
-msgstr "CDN-Basis-URL"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Hierarchical namespace"
-msgstr "Hierarchischer Namespace"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Indicates whether SignalR is enabled for real-time media updates."
-msgstr "Gibt an, ob SignalR für Medienaktualisierungen in Echtzeit aktiviert ist."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Indicates whether the TUS resumable upload protocol is enabled."
-msgstr "Gibt an, ob das fortsetzbare TUS-Uploadprotokoll aktiviert ist."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Indicates whether the storage provider supports a true hierarchical folder structure."
-msgstr "Gibt an, ob der Speicheranbieter eine echte hierarchische Ordnerstruktur unterstützt."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Indicates whether the storage provider supports atomic move operations."
-msgstr "Gibt an, ob der Speicheranbieter atomare Verschiebevorgänge unterstützt."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Indicates whether the thumbnails (grid) view is disabled in the media gallery."
-msgstr "Gibt an, ob die Miniaturansichten (Rasteransicht) in der Mediengalerie deaktiviert sind."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Max browser cache days"
-msgstr "Maximale Browsercache-Tage"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Max cache days"
-msgstr "Maximale Cache-Tage"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Max file size"
-msgstr "Maximale Dateigröße"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Max secure files browser cache days"
-msgstr "Maximale Browsercache-Tage für sichere Dateien"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Max upload chunk size"
-msgstr "Maximale Upload-Chunkgröße"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
 msgid "Media is configured with appsettings.json."
 msgstr "Medien sind in appsettings.json konfiguriert."
 
@@ -1001,130 +682,10 @@ msgctxt "OrchardCore.Media.Views.Admin.Options"
 msgid "Media options"
 msgstr "Medieneinstellungen"
 
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Restricted file extensions"
-msgstr "Eingeschränkte Dateierweiterungen"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "See documentation"
-msgstr "Dokumentation ansehen"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "SignalR"
-msgstr "SignalR"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Storage provider"
-msgstr "Speicheranbieter"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Supported sizes"
-msgstr "Unterstützte Größen"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "TUS uploads"
-msgstr "TUS-Uploads"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Temporary file lifetime"
-msgstr "Lebensdauer temporärer Dateien"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The accepted sizes for custom width and height."
-msgstr "Die zulässigen Größen für benutzerdefinierte Breite und Höhe."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The default number of days for the media cache control header for secure files."
-msgstr "Die Standardanzahl der Tage für den Media-Cache-Control-Header für sichere Dateien."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The default number of days for the media cache control header."
-msgstr "Die Standardanzahl der Tage für den Media-Cache-Control-Header."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The folder under AssetsPath used to store users own media assets."
-msgstr "Der Ordner unter AssetsPath, in dem die eigenen Medien-Assets der Benutzer gespeichert werden."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The lifetime of temporary files created during upload."
-msgstr "Die Lebensdauer temporärer Dateien, die beim Hochladen erstellt werden."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The list of allowed file extensions."
-msgstr "Die Liste der zulässigen Dateierweiterungen."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The maximum chunk size when uploading files in bytes. If 0 or null, no chunked upload is used."
-msgstr "Die maximale Chunkgröße für Datei-Uploads in Bytes. Bei 0 oder null wird kein Chunk-Upload verwendet."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The maximum number of days a cached resized media item will be valid for, before being rebuilt on request."
-msgstr "Die maximale Anzahl von Tagen, für die ein zwischengespeichertes, skaliertes Medienelement gültig ist, bevor es bei einer Anforderung neu erstellt wird."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The maximum size of an uploaded file in bytes."
-msgstr "Die maximale Größe einer hochgeladenen Datei in Bytes."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The name of the configured media storage provider."
-msgstr "Der Name des konfigurierten Medienspeicheranbieters."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The name of the folder used to store media assets inside the App_Data folder."
-msgstr "Der Name des Ordners im App_Data-Ordner, in dem Medien-Assets gespeichert werden."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "The request path used to route asset files."
-msgstr "Der Anforderungspfad zum Weiterleiten von Asset-Dateien."
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Thumbnails disabled"
-msgstr "Miniaturansichten deaktiviert"
-
-#: Views/Admin/Options.cshtml
-msgctxt "OrchardCore.Media.Views.Admin.Options"
-msgid "Users need the 'Upload media file extensions requiring additional permission' permission to upload files with these extensions."
-msgstr "Benutzer benötigen die Berechtigung 'Medien-Dateierweiterungen hochladen, für die zusätzliche Berechtigungen erforderlich sind', um Dateien mit diesen Erweiterungen hochzuladen."
-
-#: Views/Items/AllMediaProfilesDeploymentStep.Edit.cshtml
-msgctxt "OrchardCore.Media.Views.Items.AllMediaProfilesDeploymentStep.Edit"
-msgid "All Media Profiles"
-msgstr "Alle Medienprofile"
-
 #: Views/Items/AllMediaProfilesDeploymentStep.Summary.cshtml
 msgctxt "OrchardCore.Media.Views.Items.AllMediaProfilesDeploymentStep.Summary"
 msgid "Adds all media profiles to the plan."
 msgstr "Fügt dem Plan alle Medienprofile hinzu."
-
-#: Views/Items/AllMediaProfilesDeploymentStep.Summary.cshtml
-msgctxt "OrchardCore.Media.Views.Items.AllMediaProfilesDeploymentStep.Summary"
-msgid "All Media Profiles"
-msgstr "Alle Medienprofile"
-
-#: Views/Items/AllMediaProfilesDeploymentStep.Thumbnail.cshtml
-msgctxt "OrchardCore.Media.Views.Items.AllMediaProfilesDeploymentStep.Thumbnail"
-msgid "All Media Profiles"
-msgstr "Alle Medienprofile"
 
 #: Views/Items/AllMediaProfilesDeploymentStep.Thumbnail.cshtml
 msgctxt "OrchardCore.Media.Views.Items.AllMediaProfilesDeploymentStep.Thumbnail"
@@ -1183,23 +744,8 @@ msgstr "Sind Sie sicher das Sie den ganzen Asset-Cache löschen wollen?"
 
 #: Views/MediaCache/Index.cshtml
 msgctxt "OrchardCore.Media.Views.MediaCache.Index"
-msgid "Asset Cache"
-msgstr "Asset-Cache"
-
-#: Views/MediaCache/Index.cshtml
-msgctxt "OrchardCore.Media.Views.MediaCache.Index"
 msgid "Media is configured with appsettings.json."
 msgstr "Medien sind in der appsettings.json Datei konfiguriert."
-
-#: Views/MediaCache/Index.cshtml
-msgctxt "OrchardCore.Media.Views.MediaCache.Index"
-msgid "Purge All"
-msgstr "Alle löschen"
-
-#: Views/MediaCache/Index.cshtml
-msgctxt "OrchardCore.Media.Views.MediaCache.Index"
-msgid "Purge all the assets from the cache"
-msgstr "Asset-Cache vollständig löschen"
 
 #: Views/MediaCache/Index.cshtml
 msgctxt "OrchardCore.Media.Views.MediaCache.Index"
@@ -1215,21 +761,6 @@ msgstr "Angehängt"
 msgctxt "OrchardCore.Media.Views.MediaField-Gallery.Option"
 msgid "Gallery"
 msgstr "Galerie"
-
-#: Views/MediaField.DisplayOption.cshtml
-msgctxt "OrchardCore.Media.Views.MediaField.DisplayOption"
-msgid "Standard"
-msgstr "Standard"
-
-#: Views/MediaField.Option.cshtml
-msgctxt "OrchardCore.Media.Views.MediaField.Option"
-msgid "Standard"
-msgstr "Standard"
-
-#: Views/MediaFieldSettings.Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaFieldSettings.Edit"
-msgid "Allow all default media types"
-msgstr "Alle Standardmedientypen zulassen"
 
 #: Views/MediaFieldSettings.Edit.cshtml
 msgctxt "OrchardCore.Media.Views.MediaFieldSettings.Edit"
@@ -1256,27 +787,10 @@ msgctxt "OrchardCore.Media.Views.MediaFieldSettings.Edit"
 msgid "Required"
 msgstr "Erforderlich"
 
-#. Format arguments: {0}: group.Key
-#: Views/MediaFieldSettings.Edit.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Media.Views.MediaFieldSettings.Edit"
-msgid "Select all extensions with the '{0}' type."
-msgstr "Alle Erweiterungen des Typs '{0}' auswählen."
-
 #: Views/MediaFieldSettings.Edit.cshtml
 msgctxt "OrchardCore.Media.Views.MediaFieldSettings.Edit"
 msgid "The hint text to display on the editor."
 msgstr "Der Hinweistext, der im Editor angezeigt werden soll."
-
-#: Views/MediaFieldSettings.Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaFieldSettings.Edit"
-msgid "This will allow the user to attach any accessible file from the media library."
-msgstr "Dadurch kann der Benutzer jede zugängliche Datei aus der Medienbibliothek anhängen."
-
-#: Views/MediaFieldSettings.Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaFieldSettings.Edit"
-msgid "Whether a media is required."
-msgstr "Gibt an, ob ein Medientyp ausgewählt werden muss."
 
 #: Views/MediaFieldSettings.Edit.cshtml
 msgctxt "OrchardCore.Media.Views.MediaFieldSettings.Edit"
@@ -1293,277 +807,10 @@ msgctxt "OrchardCore.Media.Views.MediaFieldSettings.Edit"
 msgid "Whether selecting an anchor point for resizing is allowed."
 msgstr "Gibt an, ob das Auswählen eines Ankerpunkts für die Größenänderung zulässig ist."
 
-#. Format arguments: {0}: group.Key
-#: Views/MediaFieldSettings.Edit.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Media.Views.MediaFieldSettings.Edit"
-msgid "{0} types"
-msgstr "{0} Typen"
-
-#: Views/MediaProfileEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfileEntry.Buttons.SummaryAdmin"
-msgid "Delete"
-msgstr "Löschen"
-
-#: Views/MediaProfileEntry.Buttons.SummaryAdmin.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfileEntry.Buttons.SummaryAdmin"
-msgid "Edit"
-msgstr "Bearbeiten"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Auto Orient"
-msgstr "Automatisch ausrichten"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Automatically orient the image based on EXIF metadata. Enabled by default."
-msgstr "Das Bild anhand der EXIF-Metadaten automatisch ausrichten. Standardmäßig aktiviert."
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Background Color"
-msgstr "Hintergrundfarbe"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Cancel"
-msgstr "Abbrechen"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Create Media Profile"
-msgstr "Medienprofil erstellen"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Format"
-msgstr "Format"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Height"
-msgstr "Höhe"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Hint"
-msgstr "Hinweis"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Media Profiles"
-msgstr "Medienprofile"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Name"
-msgstr "Name"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Quality"
-msgstr "Qualität"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Resize Mode"
-msgstr "Größenänderungsmodus"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Save"
-msgstr "Speichern"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Save actions"
-msgstr "Speicheraktionen"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Save and continue"
-msgstr "Speichern und fortfahren"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Select the background color for the processed image. An empty value means a bgcolor command will not be applied. Examples of valid values: 'white', 'ffff00', 'ffff0080', '128,64,32' and '128,64,32,80'."
-msgstr "Wählen Sie die Hintergrundfarbe für das verarbeitete Bild aus. Bei einem leeren Wert wird kein bgcolor-Befehl angewendet. Gültige Werte sind beispielsweise 'white', 'ffff00', 'ffff0080', '128,64,32' und '128,64,32,80'."
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Select the format for the processed image. A default value means a format command will not be applied."
-msgstr "Wählen Sie das Format für das verarbeitete Bild aus. Bei einem Standardwert wird kein Formatbefehl angewendet."
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Select the height for the processed image. A default value means a height command will not be applied."
-msgstr "Wählen Sie die Höhe für das verarbeitete Bild aus. Bei einem Standardwert wird kein Höhenbefehl angewendet."
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Select the resize mode for the processed image."
-msgstr "Wählen Sie den Größenänderungsmodus für das verarbeitete Bild aus."
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Select the width for the processed image. A default value means a width command will not be applied."
-msgstr "Wählen Sie die Breite für das verarbeitete Bild aus. Bei einem Standardwert wird kein Breitenbefehl angewendet."
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "The hint for the media profile."
-msgstr "Der Hinweis für das Medienprofil."
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "The name of the media profile."
-msgstr "Der Name des Medienprofils."
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "The quality percentage for the processed image. Only supported with the JPG and WebP format. A value of 100% means a quality command will not be applied."
-msgstr "Der Qualitätsprozentsatz für das verarbeitete Bild. Wird nur für die Formate JPG und WebP unterstützt. Bei einem Wert von 100 % wird kein Qualitätsbefehl angewendet."
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Toggle Dropdown"
-msgstr "Dropdown umschalten"
-
-#: Views/MediaProfiles/Create.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
-msgid "Width"
-msgstr "Breite"
-
 #: Views/MediaProfiles/Create.cshtml
 msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
 msgid "and continue"
 msgstr "und fortfahren"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Auto Orient"
-msgstr "Automatisch ausrichten"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Automatically orient the image based on EXIF metadata. Enabled by default."
-msgstr "Das Bild anhand der EXIF-Metadaten automatisch ausrichten. Standardmäßig aktiviert."
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Background Color"
-msgstr "Hintergrundfarbe"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Cancel"
-msgstr "Abbrechen"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Edit Media Profile"
-msgstr "Medienprofil bearbeiten"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Format"
-msgstr "Format"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Height"
-msgstr "Höhe"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Hint"
-msgstr "Hinweis"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Media Profiles"
-msgstr "Medienprofile"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Name"
-msgstr "Name"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Quality"
-msgstr "Qualität"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Resize Mode"
-msgstr "Größenänderungsmodus"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Save"
-msgstr "Speichern"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Save actions"
-msgstr "Speicheraktionen"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Save and continue"
-msgstr "Speichern und fortfahren"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Select the background color for the processed image. An empty value means a bgcolor command will not be applied. Examples of valid values: 'white', 'ffff00', 'ffff0080', '128,64,32' and '128,64,32,16'."
-msgstr "Wählen Sie die Hintergrundfarbe für das verarbeitete Bild aus. Bei einem leeren Wert wird kein bgcolor-Befehl angewendet. Gültige Werte sind beispielsweise 'white', 'ffff00', 'ffff0080', '128,64,32' und '128,64,32,16'."
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Select the format for the processed image. A default value means a format command will not be applied."
-msgstr "Wählen Sie das Format für das verarbeitete Bild aus. Bei einem Standardwert wird kein Formatbefehl angewendet."
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Select the height for the processed image. A default value means a height command will not be applied."
-msgstr "Wählen Sie die Höhe für das verarbeitete Bild aus. Bei einem Standardwert wird kein Höhenbefehl angewendet."
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Select the resize mode for the processed image."
-msgstr "Wählen Sie den Größenänderungsmodus für das verarbeitete Bild aus."
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Select the width for the processed image. A default value means a width command will not be applied."
-msgstr "Wählen Sie die Breite für das verarbeitete Bild aus. Bei einem Standardwert wird kein Breitenbefehl angewendet."
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "The hint for the media profile."
-msgstr "Der Hinweis für das Medienprofil."
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "The name of the media profile."
-msgstr "Der Name des Medienprofils."
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "The quality percentage for the processed image. Only supported with the JPG or WebP format. A value of 100% means a quality command will not be applied."
-msgstr "Der Qualitätsprozentsatz für das verarbeitete Bild. Wird nur für das Format JPG oder WebP unterstützt. Bei einem Wert von 100 % wird kein Qualitätsbefehl angewendet."
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Toggle Dropdown"
-msgstr "Dropdown umschalten"
-
-#: Views/MediaProfiles/Edit.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
-msgid "Width"
-msgstr "Breite"
 
 #: Views/MediaProfiles/Edit.cshtml
 msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
@@ -1577,48 +824,13 @@ msgstr "<strong>Hier ist nichts!</strong> Momentan sind keine Medienprofile vorh
 
 #: Views/MediaProfiles/Index.cshtml
 msgctxt "OrchardCore.Media.Views.MediaProfiles.Index"
-msgid "Actions"
-msgstr "Aktionen"
-
-#: Views/MediaProfiles/Index.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Index"
-msgid "Add Media Profile"
-msgstr "Medienprofil hinzufügen"
-
-#: Views/MediaProfiles/Index.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Index"
-msgid "Media Profiles"
-msgstr "Medienprofile"
-
-#: Views/MediaProfiles/Index.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Index"
-msgid "Name"
-msgstr "Name"
-
-#: Views/MediaProfiles/Index.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Index"
-msgid "Search"
-msgstr "Suchen"
-
-#: Views/MediaProfiles/Index.cshtml
-msgctxt "OrchardCore.Media.Views.MediaProfiles.Index"
 msgid "selected"
 msgstr "ausgewählt"
 
 #: Views/Shared/MediaFieldEditAnchorModal.cshtml
 msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditAnchorModal"
-msgid "Cancel"
-msgstr "Abbrechen"
-
-#: Views/Shared/MediaFieldEditAnchorModal.cshtml
-msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditAnchorModal"
 msgid "OK"
 msgstr "OK"
-
-#: Views/Shared/MediaFieldEditAnchorModal.cshtml
-msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditAnchorModal"
-msgid "Reset Anchor"
-msgstr "Anker zurücksetzen"
 
 #: Views/Shared/MediaFieldEditAnchorModal.cshtml
 msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditAnchorModal"
@@ -1632,16 +844,6 @@ msgstr "Datei wurde gelöscht"
 
 #: Views/Shared/MediaFieldEditLocalization.cshtml
 msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditLocalization"
-msgid "No Files"
-msgstr "Keine Dateien"
-
-#: Views/Shared/MediaFieldEditLocalization.cshtml
-msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditLocalization"
-msgid "Not Found"
-msgstr "Nicht gefunden"
-
-#: Views/Shared/MediaFieldEditLocalization.cshtml
-msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditLocalization"
 msgid "Only one item is allowed on this field."
 msgstr "Nur ein Element ist auf diesem Feld erlaubt."
 
@@ -1649,11 +851,6 @@ msgstr "Nur ein Element ist auf diesem Feld erlaubt."
 msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditLocalization"
 msgid "Temporarily unavailable"
 msgstr "Vorübergehend nicht verfügbar"
-
-#: Views/Shared/MediaFieldEditMediaTextModal.cshtml
-msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditMediaTextModal"
-msgid "Cancel"
-msgstr "Abbrechen"
 
 #: Views/Shared/MediaFieldEditMediaTextModal.cshtml
 msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditMediaTextModal"
@@ -1671,3 +868,704 @@ msgstr "OK"
 msgctxt "OrchardCore.Media.Views.MediaProfileEntry.Checkbox.SummaryAdmin"
 msgid "Select {0}"
 msgstr "{0} auswählen"
+
+#: Controllers/MediaProfilesController.cs
+msgctxt "OrchardCore.Media.Controllers.MediaProfilesController"
+msgid "Custom size"
+msgstr "Benutzerdefinierte Größe"
+
+#: Controllers/MediaProfilesController.cs
+msgctxt "OrchardCore.Media.Controllers.MediaProfilesController"
+msgid "Default (max)"
+msgstr "Standard (max.)"
+
+#: Endpoints/Api/CopyMediaEndpoint.cs
+msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
+msgid "Cannot copy media because a file already exists with the same name."
+msgstr "Das Medium kann nicht kopiert werden, da bereits eine Datei mit demselben Namen vorhanden ist."
+
+#: Endpoints/Api/CreateFolderEndpoint.cs
+msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
+msgid "Cannot create folder because a file already exists with the same name."
+msgstr "Der Ordner kann nicht erstellt werden, da bereits eine Datei mit demselben Namen vorhanden ist."
+
+#: Endpoints/Api/CreateFolderEndpoint.cs
+msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
+msgid "Cannot create folder because a folder already exists with the same name."
+msgstr "Der Ordner kann nicht erstellt werden, da bereits ein Ordner mit demselben Namen vorhanden ist."
+
+#: Endpoints/Api/CreateFolderEndpoint.cs
+msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
+msgid "Cannot create folder because the folder name contains invalid characters."
+msgstr "Der Ordner kann nicht erstellt werden, da der Ordnername ungültige Zeichen enthält."
+
+#: Endpoints/Api/CreateFolderEndpoint.cs
+msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
+msgid "Cannot create folder inside a system folder."
+msgstr "In einem Systemordner kann kein Ordner erstellt werden."
+
+#: Endpoints/Api/DeleteFolderEndpoint.cs
+msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
+msgid "Cannot delete a system folder."
+msgstr "Ein Systemordner kann nicht gelöscht werden."
+
+#: Endpoints/Api/DeleteFolderEndpoint.cs
+msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
+msgid "Cannot delete path because it is not a directory."
+msgstr "Der Pfad kann nicht gelöscht werden, da es sich nicht um ein Verzeichnis handelt."
+
+#: Endpoints/Api/DeleteFolderEndpoint.cs
+msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
+msgid "Cannot delete root media folder."
+msgstr "Der Stammordner der Medien kann nicht gelöscht werden."
+
+#: Endpoints/Api/MoveMediaEndpoint.cs
+msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
+msgid "Cannot move media because a file already exists with the same name."
+msgstr "Das Medium kann nicht verschoben werden, da bereits eine Datei mit demselben Namen vorhanden ist."
+
+#. Format arguments: {0}: string.Join(",", filesOnError)
+#: Endpoints/Api/MoveMediaListEndpoint.cs
+#, csharp-format
+msgctxt "OrchardCore.Media.Endpoints.Api.MediaApiEndpoints"
+msgid "Error when moving files. Maybe they already exist in the target folder? Files on error: {0}"
+msgstr "Fehler beim Verschieben der Dateien. Möglicherweise sind sie bereits im Zielordner vorhanden. Betroffene Dateien: {0}"
+
+#: GraphQL/MediaAssetObjectType.cs
+msgctxt "OrchardCore.Media.GraphQL.MediaAssetObjectType"
+msgid "The URL to the asset."
+msgstr "Die URL des Assets."
+
+#: GraphQL/MediaFieldQueryObjectType.cs
+msgctxt "OrchardCore.Media.GraphQL.MediaFieldQueryObjectType"
+msgid "the absolute URLs of the media items"
+msgstr "die absoluten URLs der Medienelemente"
+
+#: GraphQL/MediaFieldQueryObjectType.cs
+msgctxt "OrchardCore.Media.GraphQL.MediaFileItemType"
+msgid "the URL name of the media file item"
+msgstr "die URL des Medienelements"
+
+#: GraphQL/MediaFieldQueryObjectType.cs
+msgctxt "OrchardCore.Media.GraphQL.MediaFileItemType"
+msgid "the URL of the media file item with image processing parameters"
+msgstr "die URL des Medienelements mit Bildverarbeitungsparametern"
+
+#. Card name.
+#: MediaLocalizationSources.cs
+msgctxt "OrchardCore.Media.MediaLocalizationSources"
+msgid "Assets"
+msgstr "Assets"
+
+#. Card name.
+#: MediaLocalizationSources.cs
+msgctxt "OrchardCore.Media.MediaLocalizationSources"
+msgid "Authentication"
+msgstr "Authentifizierung"
+
+#. Card name.
+#: MediaLocalizationSources.cs
+msgctxt "OrchardCore.Media.MediaLocalizationSources"
+msgid "Caching"
+msgstr "Zwischenspeicherung"
+
+#. Card name.
+#: MediaLocalizationSources.cs
+msgctxt "OrchardCore.Media.MediaLocalizationSources"
+msgid "Image processing"
+msgstr "Bildverarbeitung"
+
+#. Card name.
+#: MediaLocalizationSources.cs
+msgctxt "OrchardCore.Media.MediaLocalizationSources"
+msgid "Media profiles"
+msgstr "Medienprofile"
+
+#. Card name.
+#: MediaLocalizationSources.cs
+msgctxt "OrchardCore.Media.MediaLocalizationSources"
+msgid "Media types"
+msgstr "Medientypen"
+
+#. Card name.
+#: MediaLocalizationSources.cs
+msgctxt "OrchardCore.Media.MediaLocalizationSources"
+msgid "Storage"
+msgstr "Speicher"
+
+#. Card name.
+#: MediaLocalizationSources.cs
+msgctxt "OrchardCore.Media.MediaLocalizationSources"
+msgid "Uploads"
+msgstr "Uploads"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "A folder must be selected."
+msgstr "Ein Ordner muss ausgewählt werden."
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Available storage"
+msgstr "Verfügbarer Speicherplatz"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Cannot delete the root folder."
+msgstr "Der Stammordner kann nicht gelöscht werden."
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Clear errors"
+msgstr "Fehler löschen"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "File name is required."
+msgstr "Der Dateiname ist erforderlich."
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Folder action"
+msgstr "Ordneraktion"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Large thumbs"
+msgstr "Große Miniaturansichten"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "No files"
+msgstr "Keine Dateien"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Not found"
+msgstr "Nicht gefunden"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Reset anchor"
+msgstr "Anker zurücksetzen"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Select all"
+msgstr "Alle auswählen"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Select media"
+msgstr "Medien auswählen"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Select none"
+msgstr "Keine auswählen"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Small thumbs"
+msgstr "Kleine Miniaturansichten"
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Storage info"
+msgstr "Speicherinformationen"
+
+#. Format arguments: {0}
+#: Services/MediaJSLocalizer.cs
+#, csharp-format
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "This file exceeds the maximum upload size of {0}."
+msgstr "Diese Datei überschreitet die maximale Uploadgröße von {0}."
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "This file exceeds the maximum upload size."
+msgstr "Diese Datei überschreitet die maximale Uploadgröße."
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "You are not authorized to perform this action on these files."
+msgstr "Sie sind nicht berechtigt, diese Aktion für diese Dateien auszuführen."
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "You are not authorized to perform this action on this file."
+msgstr "Sie sind nicht berechtigt, diese Aktion für diese Datei auszuführen."
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "You are not authorized to perform this action on this folder."
+msgstr "Sie sind nicht berechtigt, diese Aktion für diesen Ordner auszuführen."
+
+#: Services/MediaJSLocalizer.cs
+msgctxt "OrchardCore.Media.Services.MediaJSLocalizer"
+msgid "Your files will be uploaded to the current folder when you drop them here."
+msgstr "Wenn Sie Ihre Dateien hier ablegen, werden sie in den aktuellen Ordner hochgeladen."
+
+#: Views/Items/AllMediaProfilesDeploymentStep.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.Items.AllMediaProfilesDeploymentStep.Edit"
+msgid "Adds all the media profiles to the plan."
+msgstr "Fügt dem Bereitstellungsplan alle Medienprofile hinzu."
+
+#: Views/Items/AllMediaProfilesDeploymentStep.Summary.cshtml
+msgctxt "OrchardCore.Media.Views.Items.AllMediaProfilesDeploymentStep.Summary"
+msgid "All media profiles"
+msgstr "Alle Medienprofile"
+
+#: Views/Items/AllMediaProfilesDeploymentStep.Thumbnail.cshtml
+msgctxt "OrchardCore.Media.Views.Items.AllMediaProfilesDeploymentStep.Thumbnail"
+msgid "All media profiles"
+msgstr "Alle Medienprofile"
+
+#: Views/MediaCache/Index.cshtml
+msgctxt "OrchardCore.Media.Views.MediaCache.Index"
+msgid "Asset cache"
+msgstr "Asset-Cache"
+
+#: Views/MediaCache/Index.cshtml
+msgctxt "OrchardCore.Media.Views.MediaCache.Index"
+msgid "Purge all"
+msgstr "Alle löschen"
+
+#: Views/MediaCache/Index.cshtml
+msgctxt "OrchardCore.Media.Views.MediaCache.Index"
+msgid "Purge all the assets from the cache."
+msgstr "Alle Assets aus dem Cache entfernen."
+
+#: Views/MediaFieldSettings.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaFieldSettings.Edit"
+msgid "Whether a media item is required."
+msgstr "Gibt an, ob ein Medienelement erforderlich ist."
+
+#: Views/MediaFieldSettingsMediaTypes.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaFieldSettingsMediaTypes.Edit"
+msgid "Allow all default media types"
+msgstr "Alle standardmäßigen Medientypen zulassen"
+
+#. Format arguments: {0}: group.Key
+#: Views/MediaFieldSettingsMediaTypes.Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Media.Views.MediaFieldSettingsMediaTypes.Edit"
+msgid "Select all extensions with the '{0}' type."
+msgstr "Alle Erweiterungen des Typs '{0}' auswählen."
+
+#: Views/MediaFieldSettingsMediaTypes.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaFieldSettingsMediaTypes.Edit"
+msgid "This will allow the user to attach any accessible file from the media library."
+msgstr "Dadurch kann der Benutzer jede zugängliche Datei aus der Medienbibliothek anhängen."
+
+#. Format arguments: {0}: group.Key
+#: Views/MediaFieldSettingsMediaTypes.Edit.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Media.Views.MediaFieldSettingsMediaTypes.Edit"
+msgid "{0} types"
+msgstr "{0}-Typen"
+
+#: Views/MediaOptionsAssets.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsAssets.DetailAdmin"
+msgid "Assets path"
+msgstr "Assets-Pfad"
+
+#: Views/MediaOptionsAssets.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsAssets.DetailAdmin"
+msgid "Assets request path"
+msgstr "Assets-Anforderungspfad"
+
+#: Views/MediaOptionsAssets.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsAssets.DetailAdmin"
+msgid "Assets users folder"
+msgstr "Benutzerordner für Assets"
+
+#: Views/MediaOptionsAssets.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsAssets.DetailAdmin"
+msgid "Indicates whether the thumbnails (grid) view is disabled in the media gallery."
+msgstr "Gibt an, ob die Miniaturansichten- (Raster-)Ansicht in der Mediengalerie deaktiviert ist."
+
+#: Views/MediaOptionsAssets.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsAssets.DetailAdmin"
+msgid "The folder under AssetsPath used to store users' own media assets."
+msgstr "Der Ordner unter AssetsPath, in dem die eigenen Medien-Assets der Benutzer gespeichert werden."
+
+#: Views/MediaOptionsAssets.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsAssets.DetailAdmin"
+msgid "The name of the folder used to store media assets inside the App_Data folder."
+msgstr "Der Name des Ordners im App_Data-Ordner, in dem Medien-Assets gespeichert werden."
+
+#: Views/MediaOptionsAssets.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsAssets.DetailAdmin"
+msgid "The request path used to route asset files."
+msgstr "Der Anforderungspfad, über den Asset-Dateien weitergeleitet werden."
+
+#: Views/MediaOptionsAssets.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsAssets.DetailAdmin"
+msgid "Thumbnails disabled"
+msgstr "Miniaturansichten deaktiviert"
+
+#: Views/MediaOptionsCache.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsCache.DetailAdmin"
+msgid "A CDN base URL that will be prefixed to the request path when serving images."
+msgstr "Eine CDN-Basis-URL, die beim Bereitstellen von Bildern dem Anforderungspfad vorangestellt wird."
+
+#: Views/MediaOptionsCache.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsCache.DetailAdmin"
+msgid "CDN base URL"
+msgstr "CDN-Basis-URL"
+
+#: Views/MediaOptionsCache.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsCache.DetailAdmin"
+msgid "Max browser cache days"
+msgstr "Maximale Browser-Cache-Dauer in Tagen"
+
+#: Views/MediaOptionsCache.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsCache.DetailAdmin"
+msgid "Max cache days"
+msgstr "Maximale Cache-Dauer in Tagen"
+
+#: Views/MediaOptionsCache.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsCache.DetailAdmin"
+msgid "Max secure files browser cache days"
+msgstr "Maximale Browser-Cache-Dauer für geschützte Dateien in Tagen"
+
+#: Views/MediaOptionsCache.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsCache.DetailAdmin"
+msgid "The default number of days for the media cache control header for secure files."
+msgstr "Die Standardanzahl der Tage für den Media-Cache-Control-Header bei geschützten Dateien."
+
+#: Views/MediaOptionsCache.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsCache.DetailAdmin"
+msgid "The default number of days for the media cache control header."
+msgstr "Die Standardanzahl der Tage für den Media-Cache-Control-Header."
+
+#: Views/MediaOptionsCache.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsCache.DetailAdmin"
+msgid "The maximum number of days a cached resized media item will be valid for, before being rebuilt on request."
+msgstr "Die maximale Anzahl der Tage, während der ein zwischengespeichertes, skaliertes Medienelement gültig bleibt, bevor es bei einer Anfrage neu erstellt wird."
+
+#: Views/MediaOptionsStorage.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsStorage.DetailAdmin"
+msgid "Atomic move"
+msgstr "Atomisches Verschieben"
+
+#: Views/MediaOptionsStorage.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsStorage.DetailAdmin"
+msgid "Hierarchical namespace"
+msgstr "Hierarchischer Namespace"
+
+#: Views/MediaOptionsStorage.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsStorage.DetailAdmin"
+msgid "Indicates whether SignalR is enabled for real-time media updates."
+msgstr "Gibt an, ob SignalR für Medienaktualisierungen in Echtzeit aktiviert ist."
+
+#: Views/MediaOptionsStorage.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsStorage.DetailAdmin"
+msgid "Indicates whether the storage provider supports a true hierarchical folder structure."
+msgstr "Gibt an, ob der Speicheranbieter eine echte hierarchische Ordnerstruktur unterstützt."
+
+#: Views/MediaOptionsStorage.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsStorage.DetailAdmin"
+msgid "Indicates whether the storage provider supports atomic move operations."
+msgstr "Gibt an, ob der Speicheranbieter atomare Verschiebevorgänge unterstützt."
+
+#: Views/MediaOptionsStorage.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsStorage.DetailAdmin"
+msgid "SignalR"
+msgstr "SignalR"
+
+#: Views/MediaOptionsStorage.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsStorage.DetailAdmin"
+msgid "Storage provider"
+msgstr "Speicheranbieter"
+
+#: Views/MediaOptionsStorage.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsStorage.DetailAdmin"
+msgid "The name of the configured media storage provider."
+msgstr "Der Name des konfigurierten Medienspeicheranbieters."
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "Allowed file extensions"
+msgstr "Zulässige Dateierweiterungen"
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "Indicates whether the TUS resumable upload protocol is enabled."
+msgstr "Gibt an, ob das fortsetzbare TUS-Uploadprotokoll aktiviert ist."
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "Max file size"
+msgstr "Maximale Dateigröße"
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "Max upload chunk size"
+msgstr "Maximale Größe eines Upload-Abschnitts"
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "Restricted file extensions"
+msgstr "Eingeschränkte Dateierweiterungen"
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "Supported sizes"
+msgstr "Unterstützte Größen"
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "TUS uploads"
+msgstr "TUS-Uploads"
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "Temporary file lifetime"
+msgstr "Lebensdauer temporärer Dateien"
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "The accepted sizes for custom width and height."
+msgstr "Die zulässigen Größen für benutzerdefinierte Breite und Höhe."
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "The lifetime of temporary files created during upload."
+msgstr "Die Lebensdauer temporärer Dateien, die während des Uploads erstellt werden."
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "The list of allowed file extensions."
+msgstr "Die Liste der zulässigen Dateierweiterungen."
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "The maximum chunk size when uploading files in bytes. If 0 or null, no chunked upload is used."
+msgstr "Die maximale Größe eines Upload-Abschnitts in Byte. Bei 0 oder null wird kein Upload in Abschnitten verwendet."
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "The maximum size of an uploaded file in bytes."
+msgstr "Die maximale Größe einer hochgeladenen Datei in Byte."
+
+#: Views/MediaOptionsUpload.DetailAdmin.cshtml
+msgctxt "OrchardCore.Media.Views.MediaOptionsUpload.DetailAdmin"
+msgid "Users need the 'Upload media file extensions requiring additional permission' permission to upload files with these extensions."
+msgstr "Benutzer benötigen die Berechtigung „Medien-Dateierweiterungen hochladen, für die eine zusätzliche Berechtigung erforderlich ist“, um Dateien mit diesen Erweiterungen hochzuladen."
+
+#: Views/MediaProfileCreateGeneral.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateGeneral.Edit"
+msgid "Hint"
+msgstr "Hinweis"
+
+#: Views/MediaProfileCreateGeneral.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateGeneral.Edit"
+msgid "The hint for the media profile."
+msgstr "Der Hinweis für das Medienprofil."
+
+#: Views/MediaProfileCreateGeneral.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateGeneral.Edit"
+msgid "The name of the media profile."
+msgstr "Der Name des Medienprofils."
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Auto orient"
+msgstr "Automatisch ausrichten"
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Automatically orient the image based on EXIF metadata. Enabled by default."
+msgstr "Das Bild anhand der EXIF-Metadaten automatisch ausrichten. Standardmäßig aktiviert."
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Background color"
+msgstr "Hintergrundfarbe"
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Format"
+msgstr "Format"
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Height"
+msgstr "Höhe"
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Quality"
+msgstr "Qualität"
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Resize mode"
+msgstr "Größenänderungsmodus"
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Select the background color for the processed image. An empty value means a bgcolor command will not be applied. Examples of valid values: 'white', 'ffff00', 'ffff0080', '128,64,32' and '128,64,32,80'."
+msgstr "Wählen Sie die Hintergrundfarbe für das verarbeitete Bild aus. Bei einem leeren Wert wird kein bgcolor-Befehl angewendet. Gültige Beispiele: 'white', 'ffff00', 'ffff0080', '128,64,32' und '128,64,32,80'."
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Select the format for the processed image. A default value means a format command will not be applied."
+msgstr "Wählen Sie das Format für das verarbeitete Bild aus. Bei einem Standardwert wird kein Formatbefehl angewendet."
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Select the height for the processed image. A default value means a height command will not be applied."
+msgstr "Wählen Sie die Höhe für das verarbeitete Bild aus. Bei einem Standardwert wird kein Höhenbefehl angewendet."
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Select the resize mode for the processed image."
+msgstr "Wählen Sie den Modus zur Größenänderung des verarbeiteten Bildes aus."
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Select the width for the processed image. A default value means a width command will not be applied."
+msgstr "Wählen Sie die Breite für das verarbeitete Bild aus. Bei einem Standardwert wird kein Breitenbefehl angewendet."
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "The quality percentage for the processed image. Only supported with the JPG and WebP format. A value of 100% means a quality command will not be applied."
+msgstr "Der Qualitätsprozentsatz für das verarbeitete Bild. Wird nur mit dem JPG- und WebP-Format unterstützt. Bei einem Wert von 100 % wird kein Qualitätsbefehl angewendet."
+
+#: Views/MediaProfileCreateImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileCreateImageProcessing.Edit"
+msgid "Width"
+msgstr "Breite"
+
+#: Views/MediaProfileGeneral.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileGeneral.Edit"
+msgid "Hint"
+msgstr "Hinweis"
+
+#: Views/MediaProfileGeneral.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileGeneral.Edit"
+msgid "The hint for the media profile."
+msgstr "Der Hinweis für das Medienprofil."
+
+#: Views/MediaProfileGeneral.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileGeneral.Edit"
+msgid "The name of the media profile."
+msgstr "Der Name des Medienprofils."
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Auto orient"
+msgstr "Automatisch ausrichten"
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Automatically orient the image based on EXIF metadata. Enabled by default."
+msgstr "Das Bild anhand der EXIF-Metadaten automatisch ausrichten. Standardmäßig aktiviert."
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Background color"
+msgstr "Hintergrundfarbe"
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Format"
+msgstr "Format"
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Height"
+msgstr "Höhe"
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Quality"
+msgstr "Qualität"
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Resize mode"
+msgstr "Größenänderungsmodus"
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Select the background color for the processed image. An empty value means a bgcolor command will not be applied. Examples of valid values: 'white', 'ffff00', 'ffff0080', '128,64,32' and '128,64,32,16'."
+msgstr "Wählen Sie die Hintergrundfarbe für das verarbeitete Bild aus. Bei einem leeren Wert wird kein bgcolor-Befehl angewendet. Gültige Beispiele: 'white', 'ffff00', 'ffff0080', '128,64,32' und '128,64,32,16'."
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Select the format for the processed image. A default value means a format command will not be applied."
+msgstr "Wählen Sie das Format für das verarbeitete Bild aus. Bei einem Standardwert wird kein Formatbefehl angewendet."
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Select the height for the processed image. A default value means a height command will not be applied."
+msgstr "Wählen Sie die Höhe für das verarbeitete Bild aus. Bei einem Standardwert wird kein Höhenbefehl angewendet."
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Select the resize mode for the processed image."
+msgstr "Wählen Sie den Modus zur Größenänderung des verarbeiteten Bildes aus."
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Select the width for the processed image. A default value means a width command will not be applied."
+msgstr "Wählen Sie die Breite für das verarbeitete Bild aus. Bei einem Standardwert wird kein Breitenbefehl angewendet."
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "The quality percentage for the processed image. Only supported with the JPG or WebP format. A value of 100% means a quality command will not be applied."
+msgstr "Der Qualitätsprozentsatz für das verarbeitete Bild. Wird nur mit dem JPG- oder WebP-Format unterstützt. Bei einem Wert von 100 % wird kein Qualitätsbefehl angewendet."
+
+#: Views/MediaProfileImageProcessing.Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfileImageProcessing.Edit"
+msgid "Width"
+msgstr "Breite"
+
+#: Views/MediaProfiles/Create.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
+msgid "Create media profile"
+msgstr "Medienprofil erstellen"
+
+#: Views/MediaProfiles/Create.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfiles.Create"
+msgid "Media profiles"
+msgstr "Medienprofile"
+
+#: Views/MediaProfiles/Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
+msgid "Edit media profile"
+msgstr "Medienprofil bearbeiten"
+
+#: Views/MediaProfiles/Edit.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfiles.Edit"
+msgid "Media profiles"
+msgstr "Medienprofile"
+
+#: Views/MediaProfiles/Index.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfiles.Index"
+msgid "Add media profile"
+msgstr "Medienprofil hinzufügen"
+
+#: Views/MediaProfiles/Index.cshtml
+msgctxt "OrchardCore.Media.Views.MediaProfiles.Index"
+msgid "Media profiles"
+msgstr "Medienprofile"
+
+#: Views/Shared/MediaFieldEditAnchorModal.cshtml
+msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditAnchorModal"
+msgid "Reset anchor"
+msgstr "Anker zurücksetzen"
+
+#: Views/Shared/MediaFieldEditLocalization.cshtml
+msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditLocalization"
+msgid "No files"
+msgstr "Keine Dateien"
+
+#: Views/Shared/MediaFieldEditLocalization.cshtml
+msgctxt "OrchardCore.Media.Views.Shared.MediaFieldEditLocalization"
+msgid "Not found"
+msgstr "Nicht gefunden"
