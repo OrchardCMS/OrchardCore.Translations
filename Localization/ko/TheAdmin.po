@@ -19,7 +19,7 @@ msgstr ""
 #: Views/Breadcrumb.cshtml
 msgctxt "TheAdmin.Views.Breadcrumb"
 msgid "Breadcrumb"
-msgstr ""
+msgstr "이동 경로"
 
 #: Views/Layout.cshtml
 msgctxt "TheAdmin.Views.Layout"
@@ -34,12 +34,12 @@ msgstr "메뉴 접기/ 펼치기"
 #: Views/Layout.cshtml
 msgctxt "TheAdmin.Views.Layout"
 msgid "Show / hide menu"
-msgstr ""
+msgstr "메뉴 표시/숨기기"
 
 #: Views/Navigation-admin.cshtml
 msgctxt "TheAdmin.Views.Navigation-admin"
 msgid "Admin menu"
-msgstr ""
+msgstr "관리자 메뉴"
 
 #: Views/Navigation-admin.cshtml
 msgctxt "TheAdmin.Views.Navigation-admin"
@@ -49,54 +49,688 @@ msgstr "필터"
 #: Views/Navigation-admin.cshtml
 msgctxt "TheAdmin.Views.Navigation-admin"
 msgid "Filter the admin menu"
-msgstr ""
+msgstr "관리자 메뉴 필터링"
 
 #: Views/Pager.cshtml
 msgctxt "TheAdmin.Views.Pager"
 msgid "Listing pages"
-msgstr ""
+msgstr "목록 페이지"
 
 #: Views/Pager_First.cshtml
 msgctxt "TheAdmin.Views.Pager_First"
 msgid "Go to first page."
-msgstr ""
+msgstr "첫 페이지로 이동합니다."
 
 #: Views/Pager_Last.cshtml
 msgctxt "TheAdmin.Views.Pager_Last"
 msgid "Go to last page."
-msgstr ""
+msgstr "마지막 페이지로 이동합니다."
 
 #: Views/Pager_Next.cshtml
 msgctxt "TheAdmin.Views.Pager_Next"
 msgid "Go to next page."
-msgstr ""
+msgstr "다음 페이지로 이동합니다."
 
 #: Views/Pager_PageSizeSelector.cshtml
 msgctxt "TheAdmin.Views.Pager_PageSizeSelector"
 msgid "Items per page"
-msgstr ""
+msgstr "페이지당 항목 수"
 
 #: Views/Pager_Previous.cshtml
 msgctxt "TheAdmin.Views.Pager_Previous"
 msgid "Go to previous page."
-msgstr ""
+msgstr "이전 페이지로 이동합니다."
 
 #: Views/ToggleTheme.cshtml
 msgctxt "TheAdmin.Views.ToggleTheme"
 msgid "Auto"
-msgstr ""
+msgstr "자동"
 
 #: Views/ToggleTheme.cshtml
 msgctxt "TheAdmin.Views.ToggleTheme"
 msgid "Dark"
-msgstr ""
+msgstr "다크"
 
 #: Views/ToggleTheme.cshtml
 msgctxt "TheAdmin.Views.ToggleTheme"
 msgid "Light"
-msgstr ""
+msgstr "라이트"
 
 #: Views/ToggleTheme.cshtml
 msgctxt "TheAdmin.Views.ToggleTheme"
 msgid "Toggle theme"
-msgstr ""
+msgstr "테마 전환"
+
+#: Controllers/SchemesController.cs
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "Enter the name of a font, or several separated by commas, or leave it empty to use the font of the text. A name holds only letters, digits, spaces, dashes, underscores and dots."
+msgstr "텍스트의 글꼴을 사용하려면 비워 두거나, 글꼴 이름을 하나 입력하거나 쉼표로 구분하여 여러 글꼴 이름을 입력하세요. 이름에는 문자, 숫자, 공백, 대시, 밑줄 및 점만 사용할 수 있습니다."
+
+#: Controllers/SchemesController.cs
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "Enter the name of a font, or several separated by commas. A name holds only letters, digits, spaces, dashes, underscores and dots."
+msgstr "글꼴 이름을 하나 입력하거나 쉼표로 구분하여 여러 이름을 입력하세요. 이름에는 문자, 숫자, 공백, 대시, 밑줄 및 점만 사용할 수 있습니다."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> is now the default scheme."
+msgstr "<strong>{0}</strong> 구성표가 이제 기본 구성표로 설정되었습니다."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> is the default scheme and can't be deleted. Set another scheme as the default first."
+msgstr "<strong>{0}</strong> 구성표는 기본 구성표이므로 삭제할 수 없습니다. 먼저 다른 구성표를 기본으로 설정하세요."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was added."
+msgstr "<strong>{0}</strong> 구성표가 추가되었습니다."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was deleted."
+msgstr "<strong>{0}</strong> 구성표가 삭제되었습니다."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was saved."
+msgstr "<strong>{0}</strong> 구성표가 저장되었습니다."
+
+#. Format arguments: {0}: scheme.Id; {1}: AdminSchemeLayout.MinContentWidth; {2}: AdminSchemeLayout.MaxContentWidth
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has a ContentWidth out of range: {1} to {2} pixels, or none for the whole width."
+msgstr "'{0}' 구성표의 ContentWidth가 범위를 벗어났습니다. 허용 범위는 {1}~{2}픽셀이며, 전체 너비를 사용하려면 비워 두세요."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has a FontFamily or HeadingFontFamily that is not a font name or a list of them separated by commas (letters, digits, spaces, dashes, underscores and dots), or a FontScale (0.875 to 1.125), RadiusScale (0 to 1.5) or Density (0.75 to 1.25) out of range."
+msgstr "'{0}' 구성표의 FontFamily 또는 HeadingFontFamily가 글꼴 이름이나 쉼표로 구분된 글꼴 이름 목록(문자, 숫자, 공백, 대시, 밑줄 및 점)이 아니거나, FontScale(0.875~1.125), RadiusScale(0~1.5) 또는 Density(0.75~1.25)가 범위를 벗어났습니다."
+
+#. Format arguments: {0}: scheme.Id; {1}: string.Join(", ", invalid)
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has values of the wrong type: {1}. ItemId, Name, the colors and the fonts are strings, LightMenu and HorizontalFormLayout are booleans, Position and ContentWidth are whole numbers, and the other settings are numbers."
+msgstr "'{0}' 구성표에 형식이 잘못된 값이 있습니다: {1}. ItemId, Name, 색상 및 글꼴은 문자열이고, LightMenu와 HorizontalFormLayout은 부울이며, Position과 ContentWidth는 정수이고, 나머지 설정은 숫자입니다."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' needs a name, four '#rrggbb' colors (Primary, Deep, Ink, Accent), and '#rrggbb' optional colors."
+msgstr "'{0}' 구성표에는 이름, 네 가지 '#rrggbb' 색상(Primary, Deep, Ink, Accent) 및 선택적인 '#rrggbb' 색상이 필요합니다."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme ID '{0}' is not valid: it must start with a lowercase letter and hold only lowercase letters, digits and dashes."
+msgstr "구성표 ID '{0}'이(가) 올바르지 않습니다. 소문자로 시작해야 하며 소문자, 숫자 및 대시만 사용할 수 있습니다."
+
+#. Format arguments: {0}: defaultId
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "There is no scheme '{0}' to make the default scheme."
+msgstr "기본 구성표로 설정할 '{0}' 구성표가 없습니다."
+
+#: TheAdminLocalizationSources.cs
+msgctxt "OrchardCore.Themes.TheAdmin.TheAdminLocalizationSources"
+msgid "Admin schemes"
+msgstr "관리자 구성표"
+
+#: TheAdminLocalizationSources.cs
+msgctxt "OrchardCore.Themes.TheAdmin.TheAdminLocalizationSources"
+msgid "Theming"
+msgstr "테마"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "3 items"
+msgstr "항목 3개"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "A field"
+msgstr "필드"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "A record"
+msgstr "레코드"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Another record"
+msgstr "다른 레코드"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Content"
+msgstr "콘텐츠"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Content items"
+msgstr "콘텐츠 항목"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Draft"
+msgstr "초안"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Page title"
+msgstr "페이지 제목"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Preview in dark mode"
+msgstr "다크 모드로 미리보기"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Preview in light mode"
+msgstr "라이트 모드로 미리보기"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Published"
+msgstr "게시됨"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Site"
+msgstr "사이트"
+
+#. Format arguments: {0}: Model.Value.Scheme.Name
+#: Views/Items/AdminScheme.ActionsMenu.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Items.AdminScheme.ActionsMenu.SummaryAdmin"
+msgid "Delete the scheme {0}? Users who picked it go back to the site's default scheme."
+msgstr "{0} 구성표를 삭제하시겠습니까? 이 구성표를 선택한 사용자는 사이트의 기본 구성표로 돌아갑니다."
+
+#: Views/Items/AdminScheme.ActionsMenu.SummaryAdmin.cshtml
+msgctxt "TheAdmin.Views.Items.AdminScheme.ActionsMenu.SummaryAdmin"
+msgid "Set as default"
+msgstr "기본으로 설정"
+
+#: Views/Items/AdminScheme.Fields.SummaryAdmin.cshtml
+msgctxt "TheAdmin.Views.Items.AdminScheme.Fields.SummaryAdmin"
+msgid "Default"
+msgstr "기본값"
+
+#. Format arguments: {0}: Model.Value.Scheme.Name
+#: Views/Items/AdminScheme.Swatch.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Items.AdminScheme.Swatch.SummaryAdmin"
+msgid "Colors of {0}"
+msgstr "{0}의 색상"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Edit.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Edit"
+msgid "Adds the admin schemes, and the default scheme, to the plan."
+msgstr "계획에 관리자 구성표와 기본 구성표를 추가합니다."
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Edit.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Edit"
+msgid "Admin schemes"
+msgstr "관리자 구성표"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Summary.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Summary"
+msgid "Adds the admin schemes, and the default scheme, to the plan."
+msgstr "계획에 관리자 구성표와 기본 구성표를 추가합니다."
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Summary.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Summary"
+msgid "Admin schemes"
+msgstr "관리자 구성표"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Thumbnail"
+msgid "Admin schemes"
+msgstr "관리자 구성표"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Thumbnail"
+msgid "Exports the admin schemes (their colors, fonts, sizes, corners and spacing), and the default scheme."
+msgstr "관리자 구성표(색상, 글꼴, 크기, 모서리 및 간격)와 기본 구성표를 내보냅니다."
+
+#: Views/Layout.cshtml
+msgctxt "TheAdmin.Views.Layout"
+msgid "More actions"
+msgstr "추가 작업"
+
+#: Views/Layout.cshtml
+msgctxt "TheAdmin.Views.Layout"
+msgid "Skip to content"
+msgstr "콘텐츠로 건너뛰기"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "A light gray menu with dark text in light mode. The menu is always dark in dark mode."
+msgstr "라이트 모드에서는 밝은 회색 메뉴와 어두운 텍스트가 표시됩니다. 다크 모드에서는 메뉴가 항상 어둡게 표시됩니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Accent"
+msgstr "강조색"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Add scheme"
+msgstr "구성표 추가"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Admin schemes"
+msgstr "관리자 구성표"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Advanced"
+msgstr "고급"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Automatic"
+msgstr "자동"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Buttons, links and the current page of the menu."
+msgstr "단추, 링크 및 메뉴의 현재 페이지."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Comfortable"
+msgstr "편안함"
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Comfortable ({0}px)"
+msgstr "편안함 ({0}px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Compact"
+msgstr "간격 좁게"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Content width"
+msgstr "콘텐츠 너비"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Corners"
+msgstr "모서리"
+
+#. Format arguments: {0}: value.ToString("0.####", CultureInfo.CurrentCulture)
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Custom ({0})"
+msgstr "사용자 지정({0})"
+
+#. Format arguments: {0}: customWidth
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Custom ({0}px)"
+msgstr "사용자 지정({0}px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Dark page tint"
+msgstr "다크 모드 페이지 색조"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Deep"
+msgstr "Deep"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Default"
+msgstr "기본값"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Density"
+msgstr "밀도"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Edit scheme"
+msgstr "구성표 편집"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Font"
+msgstr "글꼴"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Font size"
+msgstr "글꼴 크기"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Full width"
+msgstr "전체 너비"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Heading font"
+msgstr "제목 글꼴"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Headings and the top of the menu. The tint of the page, borders and dark mode surfaces is taken from it."
+msgstr "제목과 메뉴 상단입니다. 여기에서 페이지 색조, 테두리 및 다크 모드 표면의 색상을 결정합니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Horizontal form layout"
+msgstr "수평 폼 레이아웃"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How colorful those surfaces are, from 0 (gray) to 1. Worked out from the deep color when empty."
+msgstr "표면의 채도를 나타내며 0(회색)부터 1까지입니다. 비워 두면 deep 색상에서 계산합니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How much space controls and the rows of lists take. Compact fits more on a page."
+msgstr "컨트롤과 목록 행이 차지하는 공간의 크기입니다. 간격을 좁게 하면 한 페이지에 더 많은 항목을 표시할 수 있습니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How round the corners of cards, buttons and fields are."
+msgstr "카드, 단추 및 필드의 모서리가 얼마나 둥근지 설정합니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How wide the content of the admin pages can be. On a wider screen it is centered, and the buttons of the bottom action bar end where it ends. A user can still switch to the full width from the top bar."
+msgstr "관리 페이지에서 콘텐츠가 차지할 수 있는 너비입니다. 넓은 화면에서는 가운데에 배치되며, 하단 작업 표시줄의 단추도 콘텐츠 너비에 맞춰 표시됩니다. 사용자는 상단 표시줄에서 전체 너비로 전환할 수 있습니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Ink"
+msgstr "Ink"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Leave a setting empty to work it out from the four colors."
+msgstr "설정을 비워 두면 네 가지 색상에서 계산합니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Light menu"
+msgstr "라이트 메뉴"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Links and highlights on dark surfaces, in the menu and in dark mode."
+msgstr "어두운 표면, 메뉴 및 다크 모드에서 링크와 강조 표시에 사용됩니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "List toolbar"
+msgstr "목록 도구 모음"
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Narrow ({0}px)"
+msgstr "좁게({0}px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Page"
+msgstr "페이지"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Page tint"
+msgstr "페이지 색조"
+
+#. Format arguments: {0}: color.Label.Value
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Pick the {0} color"
+msgstr "{0} 색상 선택"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Position"
+msgstr "위치"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Preview"
+msgstr "미리보기"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Primary"
+msgstr "Primary"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Round"
+msgstr "둥근 모양"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Same as the text"
+msgstr "텍스트와 동일"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Scheme"
+msgstr "구성표"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Shows the label of each field of the admin forms beside its editor instead of above it, on screens at least as wide as a tablet."
+msgstr "태블릿 이상 너비의 화면에서 관리자 폼의 각 필드 레이블을 편집기 위가 아니라 옆에 표시합니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Square"
+msgstr "각진 모양"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Subtle"
+msgstr "은은함"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Surface hue"
+msgstr "표면 색조"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Surface saturation"
+msgstr "표면 채도"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "System font"
+msgstr "시스템 글꼴"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Text on primary"
+msgstr "Primary 위 텍스트"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The bar above the records of a list. The primary when empty."
+msgstr "목록 레코드 위의 막대입니다. 비어 있으면 primary를 사용합니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The base size of the text. Headings, labels and controls follow it."
+msgstr "텍스트의 기본 크기입니다. 제목, 레이블 및 컨트롤의 크기도 이에 따라 결정됩니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The bottom of the menu, the darkest surface."
+msgstr "가장 어두운 표면인 메뉴 하단입니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The color of both ends of the page's gradient in dark mode. The accent and the primary when empty."
+msgstr "다크 모드에서 페이지 그라데이션 양쪽 끝의 색상입니다. 비어 있으면 accent와 primary를 사용합니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The color of both ends of the page's gradient in light mode. The primary and the accent when empty."
+msgstr "라이트 모드에서 페이지 그라데이션 양쪽 끝의 색상입니다. 비어 있으면 primary와 accent를 사용합니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The font of page titles and headings. The font of the text when empty."
+msgstr "페이지 제목과 제목에 사용할 글꼴입니다. 비어 있으면 본문 글꼴을 사용합니다."
+
+#. Format arguments: {0}: defaultFont
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The font of the text. {0}, the font of the theme, when empty. Type the name of another font, e.g. a font installed on your users' devices, or several separated by commas."
+msgstr "본문 글꼴입니다. 비어 있으면 테마 글꼴인 {0}(으)로 설정됩니다. 다른 글꼴의 이름(예: 사용자 기기에 설치된 글꼴) 또는 쉼표로 구분된 여러 글꼴 이름을 입력하세요."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The hue of the page, borders and dark mode surfaces, from 0 to 360. The deep color's when empty."
+msgstr "0~360 범위의 페이지, 테두리 및 다크 모드 표면의 색조입니다. 비어 있으면 deep 색상의 색조를 사용합니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The name users see in the scheme picker."
+msgstr "사용자에게 구성표 선택기에 표시되는 이름입니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The page in light mode. A pale tone of the hue when empty."
+msgstr "라이트 모드의 페이지 색상입니다. 비어 있으면 색조의 옅은 톤을 사용합니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The text of buttons and of the current page. White, or a dark color on a light primary, when empty."
+msgstr "단추와 현재 페이지의 텍스트 색상입니다. 비어 있으면 흰색 또는 밝은 primary에는 어두운 색을 사용합니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Themes"
+msgstr "테마"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Typography and shape"
+msgstr "타이포그래피 및 모양"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Where a color would be too faint for its text, the theme deepens it; the preview shows the result."
+msgstr "텍스트에 비해 색상이 너무 연한 경우 테마가 색상을 더 진하게 표시하며, 미리보기에서 결과를 확인할 수 있습니다."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Where the scheme sits in the pickers, lowest first."
+msgstr "선택기에 구성표가 표시되는 위치이며, 낮은 값이 먼저 표시됩니다."
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Wide ({0}px)"
+msgstr "넓게({0}px)"
+
+#. Format arguments: {0}: (16 * scale).ToString("0.##", CultureInfo.CurrentCulture)
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "{0} px"
+msgstr "{0}px"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "<strong>Nothing here!</strong> There are no schemes for the moment."
+msgstr "<strong>표시할 항목이 없습니다!</strong> 현재 구성표가 없습니다."
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Add scheme"
+msgstr "구성표 추가"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Admin schemes"
+msgstr "관리자 구성표"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Colors"
+msgstr "색상"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "The schemes users can pick for the admin. Each is made of four colors, from which the admin derives its other colors, light and dark, and of its fonts, sizes, corners and spacing. The theme adds its own schemes once; edit or delete them like any other. The default scheme is used by everyone who has not picked their own."
+msgstr "사용자가 관리자 화면에 사용할 구성표를 선택할 수 있습니다. 각 구성표는 네 가지 색상으로 구성되며, 관리자 화면은 이를 바탕으로 라이트 모드와 다크 모드의 기타 색상을 생성합니다. 또한 글꼴, 크기, 모서리 및 간격도 포함합니다. 테마는 자체 구성표를 한 번 추가하며, 다른 구성표와 같이 편집하거나 삭제할 수 있습니다. 사용자가 직접 구성표를 선택하지 않은 경우 기본 구성표가 사용됩니다."
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Themes"
+msgstr "테마"
+
+#: Views/ThemeEntrySchemesButton.cshtml
+msgctxt "TheAdmin.Views.ThemeEntrySchemesButton"
+msgid "Schemes"
+msgstr "구성표"
+
+#: Views/ToggleContentWidth.cshtml
+msgctxt "TheAdmin.Views.ToggleContentWidth"
+msgid "Full width"
+msgstr "전체 너비"
+
+#: Views/ToggleTheme.cshtml
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "Mode"
+msgstr "모드"
+
+#: Views/ToggleTheme.cshtml
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "Scheme"
+msgstr "구성표"
+
+#. Format arguments: {0}: scheme.Name
+#: Views/ToggleTheme.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "{0} (default)"
+msgstr "{0}(기본값)"

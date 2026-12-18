@@ -96,22 +96,12 @@ msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
 msgid "Are you sure you want to {0} these items?"
 msgstr "이 항목들을 정말 {0}하시겠습니까?"
 
-#: Views/AdminListToolbar.cshtml
-msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
-msgid "Bulk Action"
-msgstr "일괄 작업"
-
 #. Format arguments: {0}: startIndex; {1}: endIndex
 #: Views/AdminListToolbar.cshtml
 #, csharp-format
 msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
 msgid "Items {0} to {1}"
 msgstr "항목 {0}~{1}"
-
-#: Views/AdminListToolbar.cshtml
-msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
-msgid "Select All"
-msgstr "모두 선택"
 
 #. Format arguments: {0}: count
 #: Views/AdminListToolbar.cshtml
@@ -211,26 +201,6 @@ msgctxt "OrchardCore.Admin.Views.QuickNavigationNavbarItem"
 msgid "to open"
 msgstr "열기"
 
-#: Views/VisitSiteNavbarItem.cshtml
-msgctxt "OrchardCore.Admin.Views.VisitSiteNavbarItem"
-msgid "Visit Site"
-msgstr "사이트 보기"
-
-#: Drivers/AdminSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Admin.Drivers.AdminSiteSettingsDisplayDriver"
-msgid "Appearance"
-msgstr "외관"
-
-#: Drivers/AdminSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Admin.Drivers.AdminSiteSettingsDisplayDriver"
-msgid "Lists"
-msgstr "목록"
-
-#: Drivers/AdminSiteSettingsDisplayDriver.cs
-msgctxt "OrchardCore.Admin.Drivers.AdminSiteSettingsDisplayDriver"
-msgid "Navigation"
-msgstr "탐색"
-
 #: Views/AdminSettings-Lists.Edit.cshtml
 msgctxt "OrchardCore.Admin.Views.AdminSettings-Lists.Edit"
 msgid "Grid"
@@ -265,16 +235,6 @@ msgstr "구성 기본값 사용"
 msgctxt "OrchardCore.Admin.Views.AdminSettings-Lists.Edit"
 msgid "Whether each list shows a selector with the available layouts. A user's choice is kept in a cookie, per list, and applies to that user only. The layout above stays the one every list starts from."
 msgstr "각 목록에 사용 가능한 레이아웃을 선택할 수 있는 선택기를 표시할지 여부입니다. 사용자의 선택은 각 목록별로 쿠키에 저장되며 해당 사용자에게만 적용됩니다. 위의 레이아웃은 모든 목록의 초기 레이아웃으로 유지됩니다."
-
-#: Views/AdminSettings-Navigation.Edit.cshtml
-msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
-msgid "Display New menu"
-msgstr "새 메뉴 표시"
-
-#: Views/AdminSettings-Navigation.Edit.cshtml
-msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
-msgid "Enable Admin Menu filter"
-msgstr "관리 메뉴 필터 사용"
 
 #: Views/AdminSettings-Navigation.Edit.cshtml
 msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
@@ -318,11 +278,6 @@ msgstr "선택한 동작과 관계없이 현재 페이지가 속한 섹션은 �
 
 #: Views/AdminSettings-Navigation.Edit.cshtml
 msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
-msgid "Whether a New menu is displayed in the admin menu."
-msgstr "관리 메뉴에 새 메뉴를 표시할지 여부입니다."
-
-#: Views/AdminSettings-Navigation.Edit.cshtml
-msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
 msgid "Whether a filter input is displayed above the admin menu."
 msgstr "관리 메뉴 위에 필터 입력란을 표시할지 여부입니다."
 
@@ -341,7 +296,75 @@ msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
 msgid "Actions layout"
 msgstr "작업 레이아웃"
 
+#. Card name.
+#: AdminLocalizationSources.cs
+msgctxt "OrchardCore.Admin.AdminLocalizationSources"
+msgid "Appearance"
+msgstr "모양"
+
+#. Card name.
+#: AdminLocalizationSources.cs
+msgctxt "OrchardCore.Admin.AdminLocalizationSources"
+msgid "Lists"
+msgstr "목록"
+
+#. Card name.
+#: AdminLocalizationSources.cs
+msgctxt "OrchardCore.Admin.AdminLocalizationSources"
+msgid "Navigation"
+msgstr "내비게이션"
+
+#: Views/AdminListToolbar.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
+msgid "Bulk action"
+msgstr "일괄 작업"
+
+#: Views/AdminListToolbar.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminListToolbar"
+msgid "Select all"
+msgstr "모두 선택"
+
+#: Views/AdminSettings-Navigation.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
+msgid "Display 'New' menu"
+msgstr "'새로 만들기' 메뉴 표시"
+
+#: Views/AdminSettings-Navigation.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
+msgid "Enable admin menu filter"
+msgstr "관리자 메뉴 필터 사용"
+
+#: Views/AdminSettings-Navigation.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings-Navigation.Edit"
+msgid "Whether a 'New' menu is displayed in the admin menu."
+msgstr "관리자 메뉴에 '새로 만들기' 메뉴를 표시할지 여부입니다."
+
 #: Views/AdminSettings.Edit.cshtml
 msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
-msgid "How the actions of each list row and the secondary actions of the bottom action bar of edit pages are displayed: as buttons, or in a single compact menu. On small screens the secondary actions of the bottom action bar are always in a menu. Use the configuration default to inherit from appsettings.json."
-msgstr "각 목록 행의 작업과 편집 페이지 하단 작업 표시줄의 보조 작업을 단추 또는 하나의 간결한 메뉴로 표시하는 방법입니다. 작은 화면에서는 하단 작업 표시줄의 보조 작업이 항상 메뉴에 표시됩니다. appsettings.json의 구성 기본값을 상속하려면 구성 기본값을 사용하세요."
+msgid "How long a success notification stays displayed before it closes by itself. Use 0 to keep it displayed until the user closes it, so that everyone has the time to read it. Leave empty to inherit from appsettings.json."
+msgstr "성공 알림이 자동으로 닫히기 전까지 표시되는 시간입니다. 사용자가 직접 닫을 때까지 표시하려면 0을 입력하세요. 모든 사용자가 알림을 읽을 수 있습니다. appsettings.json의 설정을 상속하려면 비워 두세요."
+
+#: Views/AdminSettings.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
+msgid "List rows can show buttons, a compact menu, or a split button with a default action. On edit pages, secondary actions go into a menu when Menu or Split button is selected, or on small screens. Use the configuration default to inherit from appsettings.json."
+msgstr "목록 행에는 버튼, 간결한 메뉴 또는 기본 작업이 있는 분할 버튼을 표시할 수 있습니다. 편집 페이지에서는 메뉴 또는 분할 버튼을 선택했거나 화면이 작은 경우 보조 작업이 메뉴에 표시됩니다. appsettings.json의 설정을 상속하려면 구성 기본값을 사용하세요."
+
+#: Views/AdminSettings.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
+msgid "Split button"
+msgstr "분할 버튼"
+
+#: Views/AdminSettings.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
+msgid "Success notifications delay"
+msgstr "성공 알림 지연 시간"
+
+#: Views/AdminSettings.Edit.cshtml
+msgctxt "OrchardCore.Admin.Views.AdminSettings.Edit"
+msgid "s"
+msgstr "초"
+
+#: Views/VisitSiteNavbarItem.cshtml
+msgctxt "OrchardCore.Admin.Views.VisitSiteNavbarItem"
+msgid "Visit site"
+msgstr "사이트 방문"

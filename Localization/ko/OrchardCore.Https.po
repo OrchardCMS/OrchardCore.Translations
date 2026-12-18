@@ -26,16 +26,6 @@ msgctxt "OrchardCore.Https.AdminMenu"
 msgid "Security"
 msgstr "보안"
 
-#: Startup.cs
-msgctxt "OrchardCore.Https.DeploymentStartup"
-msgid "Exports the Https settings."
-msgstr "HTTPS 설정을 내보냅니다."
-
-#: Startup.cs
-msgctxt "OrchardCore.Https.DeploymentStartup"
-msgid "Https settings"
-msgstr "HTTPS 설정"
-
 #: Drivers/HttpsSettingsDisplayDriver.cs
 msgctxt "OrchardCore.Https.Drivers.HttpsSettingsDisplayDriver"
 msgid "For safety, changing HTTPS-only settings over HTTP has been prevented."
@@ -68,30 +58,40 @@ msgstr "HTTPS 필요"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Require HTTPS Permanent"
-msgstr "HTTPS 영구 리디렉션"
-
-#: Views/HttpsSettings.Edit.cshtml
-msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
 msgid "Require HTTPS for all requests"
 msgstr "모든 요청에 HTTPS 사용"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "SSL Port"
+msgid "Use HSTS with caution, as browsers may stop connecting over HTTP after receiving the header if HTTPS later becomes unavailable."
+msgstr "HTTPS를 사용하지 못하게 되더라도 브라우저가 헤더를 받은 후 HTTP 연결을 중단할 수 있으므로 HSTS를 사용할 때는 주의하세요."
+
+#: Startup.cs
+msgctxt "OrchardCore.Https.DeploymentStartup"
+msgid "Exports the HTTPS settings."
+msgstr "HTTPS 설정을 내보냅니다."
+
+#: Startup.cs
+msgctxt "OrchardCore.Https.DeploymentStartup"
+msgid "HTTPS settings"
+msgstr "HTTPS 설정"
+
+#: Views/HttpsSettings.Edit.cshtml
+msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
+msgid "Require HTTPS permanently"
+msgstr "HTTPS 영구 리디렉션 사용"
+
+#: Views/HttpsSettings.Edit.cshtml
+msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
+msgid "SSL port"
 msgstr "SSL 포트"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Specifies whether a permanent redirect, 308 Moved Permanently, should be used instead of a temporary redirect, 307 Found, when redirecting to HTTPS"
-msgstr "HTTPS로 리디렉션할 때 임시 리디렉션인 307 Found 대신 영구 리디렉션인 308 Moved Permanently를 사용할지 여부를 지정합니다"
+msgid "Specifies whether a permanent redirect, 308 Moved Permanently, should be used instead of a temporary redirect, 307 Found, when redirecting to HTTPS."
+msgstr "HTTPS로 리디렉션할 때 임시 리디렉션(307 Found) 대신 영구 리디렉션(308 Moved Permanently)을 사용할지 지정합니다."
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "The SSL Port Number, leave empty to let the middleware try to determinate it."
-msgstr "SSL 포트 번호입니다. 미들웨어가 자동으로 결정하도록 하려면 비워 두세요."
-
-#: Views/HttpsSettings.Edit.cshtml
-msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Use HSTS with caution, as browsers may stop connecting over HTTP after receiving the header if HTTPS later becomes unavailable."
-msgstr "HTTPS를 사용하지 못하게 되더라도 브라우저가 헤더를 받은 후 HTTP 연결을 중단할 수 있으므로 HSTS를 사용할 때는 주의하세요."
+msgid "The SSL Port Number. Leave empty to let the middleware try to determine it."
+msgstr "SSL 포트 번호입니다. 미들웨어가 포트 번호를 확인하도록 하려면 비워 두세요."
