@@ -1,19 +1,20 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: orchard-core\n"
+"PO-Revision-Date: 2026-11-03 02:12\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-OrchardCore-Catalog-Schema: 1\n"
 "Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
-"X-Crowdin-Project: orchard-core\n"
-"X-Crowdin-Project-ID: 307044\n"
-"X-Crowdin-Language: ru\n"
 "X-Crowdin-File: /main/Localization/TheAdmin.pot\n"
 "X-Crowdin-File-ID: 848\n"
-"Language-Team: Russian\n"
-"Language: ru_RU\n"
-"PO-Revision-Date: 2026-11-03 02:12\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-Project: orchard-core\n"
+"X-Crowdin-Project-ID: 307044\n"
+"X-OrchardCore-Catalog-Schema: 1\n"
 
 #: Views/Breadcrumb.cshtml
 msgctxt "TheAdmin.Views.Breadcrumb"
@@ -27,23 +28,8 @@ msgstr "Вы уверены, что хотите удалить этот эле�
 
 #: Views/Layout.cshtml
 msgctxt "TheAdmin.Views.Layout"
-msgid "Cancel"
-msgstr "Отмена"
-
-#: Views/Layout.cshtml
-msgctxt "TheAdmin.Views.Layout"
 msgid "Collapse / expand menu"
 msgstr "Свернуть / развернуть меню"
-
-#: Views/Layout.cshtml
-msgctxt "TheAdmin.Views.Layout"
-msgid "Delete"
-msgstr "Удалить"
-
-#: Views/Layout.cshtml
-msgctxt "TheAdmin.Views.Layout"
-msgid "Ok"
-msgstr "Ок"
 
 #: Views/Layout.cshtml
 msgctxt "TheAdmin.Views.Layout"
@@ -115,3 +101,636 @@ msgctxt "TheAdmin.Views.ToggleTheme"
 msgid "Toggle theme"
 msgstr "Переключить тему"
 
+#: Controllers/SchemesController.cs
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "Enter the name of a font, or several separated by commas, or leave it empty to use the font of the text. A name holds only letters, digits, spaces, dashes, underscores and dots."
+msgstr "Введите имя шрифта или несколько имен через запятые либо оставьте поле пустым, чтобы использовать шрифт текста. Имя может содержать только буквы, цифры, пробелы, дефисы, символы подчеркивания и точки."
+
+#: Controllers/SchemesController.cs
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "Enter the name of a font, or several separated by commas. A name holds only letters, digits, spaces, dashes, underscores and dots."
+msgstr "Введите имя шрифта или несколько имен через запятые. Имя может содержать только буквы, цифры, пробелы, дефисы, символы подчеркивания и точки."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> is now the default scheme."
+msgstr "Схема <strong>{0}</strong> теперь назначена схемой по умолчанию."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> is the default scheme and can't be deleted. Set another scheme as the default first."
+msgstr "Схема <strong>{0}</strong> является схемой по умолчанию и не может быть удалена. Сначала назначьте другую схему по умолчанию."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was added."
+msgstr "Схема <strong>{0}</strong> добавлена."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was deleted."
+msgstr "Схема <strong>{0}</strong> удалена."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was saved."
+msgstr "Схема <strong>{0}</strong> сохранена."
+
+#. Format arguments: {0}: scheme.Id; {1}: AdminSchemeLayout.MinContentWidth; {2}: AdminSchemeLayout.MaxContentWidth
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has a ContentWidth out of range: {1} to {2} pixels, or none for the whole width."
+msgstr "Схема '{0}' имеет недопустимое значение ContentWidth: допустимый диапазон — от {1} до {2} пикселей, либо оставьте поле пустым для полной ширины."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has a FontFamily or HeadingFontFamily that is not a font name or a list of them separated by commas (letters, digits, spaces, dashes, underscores and dots), or a FontScale (0.875 to 1.125), RadiusScale (0 to 1.5) or Density (0.75 to 1.25) out of range."
+msgstr "Схема '{0}' содержит FontFamily или HeadingFontFamily, которые не являются именем шрифта или списком имен, разделенных запятыми (буквы, цифры, пробелы, дефисы, символы подчеркивания и точки), либо значения FontScale (от 0.875 до 1.125), RadiusScale (от 0 до 1.5) или Density (от 0.75 до 1.25) выходят за допустимый диапазон."
+
+#. Format arguments: {0}: scheme.Id; {1}: string.Join(", ", invalid)
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has values of the wrong type: {1}. ItemId, Name, the colors and the fonts are strings, LightMenu and HorizontalFormLayout are booleans, Position and ContentWidth are whole numbers, and the other settings are numbers."
+msgstr "Схема '{0}' содержит значения неправильного типа: {1}. ItemId, Name, цвета и шрифты являются строками, LightMenu и HorizontalFormLayout — логическими значениями, Position и ContentWidth — целыми числами, а остальные параметры — числами."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' needs a name, four '#rrggbb' colors (Primary, Deep, Ink, Accent), and '#rrggbb' optional colors."
+msgstr "Схеме '{0}' нужны имя, четыре цвета в формате '#rrggbb' (Primary, Deep, Ink, Accent) и необязательные цвета в формате '#rrggbb'."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme ID '{0}' is not valid: it must start with a lowercase letter and hold only lowercase letters, digits and dashes."
+msgstr "Идентификатор схемы '{0}' недопустим: он должен начинаться со строчной буквы и содержать только строчные буквы, цифры и дефисы."
+
+#. Format arguments: {0}: defaultId
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "There is no scheme '{0}' to make the default scheme."
+msgstr "Схема '{0}', которую нужно назначить по умолчанию, не найдена."
+
+#: TheAdminLocalizationSources.cs
+msgctxt "OrchardCore.Themes.TheAdmin.TheAdminLocalizationSources"
+msgid "Admin schemes"
+msgstr "Схемы администрирования"
+
+#: TheAdminLocalizationSources.cs
+msgctxt "OrchardCore.Themes.TheAdmin.TheAdminLocalizationSources"
+msgid "Theming"
+msgstr "Оформление"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "3 items"
+msgstr "3 элемента"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "A field"
+msgstr "Поле"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "A record"
+msgstr "Запись"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Another record"
+msgstr "Другая запись"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Content"
+msgstr "Содержимое"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Content items"
+msgstr "Элементы содержимого"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Draft"
+msgstr "Черновик"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Page title"
+msgstr "Заголовок страницы"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Preview in dark mode"
+msgstr "Предварительный просмотр в темном режиме"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Preview in light mode"
+msgstr "Предварительный просмотр в светлом режиме"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Published"
+msgstr "Опубликовано"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Site"
+msgstr "Сайт"
+
+#. Format arguments: {0}: Model.Value.Scheme.Name
+#: Views/Items/AdminScheme.ActionsMenu.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Items.AdminScheme.ActionsMenu.SummaryAdmin"
+msgid "Delete the scheme {0}? Users who picked it go back to the site's default scheme."
+msgstr "Удалить схему {0}? Пользователи, выбравшие ее, вернутся к схеме сайта по умолчанию."
+
+#: Views/Items/AdminScheme.ActionsMenu.SummaryAdmin.cshtml
+msgctxt "TheAdmin.Views.Items.AdminScheme.ActionsMenu.SummaryAdmin"
+msgid "Set as default"
+msgstr "Назначить по умолчанию"
+
+#: Views/Items/AdminScheme.Fields.SummaryAdmin.cshtml
+msgctxt "TheAdmin.Views.Items.AdminScheme.Fields.SummaryAdmin"
+msgid "Default"
+msgstr "По умолчанию"
+
+#. Format arguments: {0}: Model.Value.Scheme.Name
+#: Views/Items/AdminScheme.Swatch.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Items.AdminScheme.Swatch.SummaryAdmin"
+msgid "Colors of {0}"
+msgstr "Цвета схемы {0}"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Edit.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Edit"
+msgid "Adds the admin schemes, and the default scheme, to the plan."
+msgstr "Добавляет схемы администрирования и схему по умолчанию в план."
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Edit.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Edit"
+msgid "Admin schemes"
+msgstr "Схемы администрирования"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Summary.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Summary"
+msgid "Adds the admin schemes, and the default scheme, to the plan."
+msgstr "Добавляет схемы администрирования и схему по умолчанию в план."
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Summary.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Summary"
+msgid "Admin schemes"
+msgstr "Схемы администрирования"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Thumbnail"
+msgid "Admin schemes"
+msgstr "Схемы администрирования"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Thumbnail"
+msgid "Exports the admin schemes (their colors, fonts, sizes, corners and spacing), and the default scheme."
+msgstr "Экспортирует схемы администрирования (их цвета, шрифты, размеры, скругления и интервалы) и схему по умолчанию."
+
+#: Views/Layout.cshtml
+msgctxt "TheAdmin.Views.Layout"
+msgid "More actions"
+msgstr "Другие действия"
+
+#: Views/Layout.cshtml
+msgctxt "TheAdmin.Views.Layout"
+msgid "Skip to content"
+msgstr "Перейти к содержимому"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "A light gray menu with dark text in light mode. The menu is always dark in dark mode."
+msgstr "В светлом режиме — светло-серое меню с темным текстом. В темном режиме меню всегда темное."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Accent"
+msgstr "Акцент"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Add scheme"
+msgstr "Добавить схему"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Admin schemes"
+msgstr "Схемы администрирования"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Advanced"
+msgstr "Дополнительно"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Automatic"
+msgstr "Автоматически"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Buttons, links and the current page of the menu."
+msgstr "Кнопки, ссылки и текущая страница меню."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Comfortable"
+msgstr "Комфортный"
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Comfortable ({0}px)"
+msgstr "Комфортный ({0}px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Compact"
+msgstr "Компактный"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Content width"
+msgstr "Ширина содержимого"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Corners"
+msgstr "Скругления"
+
+#. Format arguments: {0}: value.ToString("0.####", CultureInfo.CurrentCulture)
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Custom ({0})"
+msgstr "Пользовательский ({0})"
+
+#. Format arguments: {0}: customWidth
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Custom ({0}px)"
+msgstr "Пользовательский ({0}px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Dark page tint"
+msgstr "Темный оттенок страницы"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Deep"
+msgstr "Глубокий"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Default"
+msgstr "По умолчанию"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Density"
+msgstr "Плотность"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Edit scheme"
+msgstr "Изменить схему"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Font"
+msgstr "Шрифт"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Font size"
+msgstr "Размер шрифта"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Full width"
+msgstr "На всю ширину"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Heading font"
+msgstr "Шрифт заголовков"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Headings and the top of the menu. The tint of the page, borders and dark mode surfaces is taken from it."
+msgstr "Заголовки и верхняя часть меню. Оттенок страницы, границы и поверхности темного режима берутся из него."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Horizontal form layout"
+msgstr "Горизонтальная раскладка формы"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How colorful those surfaces are, from 0 (gray) to 1. Worked out from the deep color when empty."
+msgstr "Насыщенность цвета этих поверхностей: от 0 (серый) до 1. Если поле пустое, определяется по темному цвету."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How much space controls and the rows of lists take. Compact fits more on a page."
+msgstr "Количество места для элементов управления и строк списков. Компактный режим помещает больше информации на странице."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How round the corners of cards, buttons and fields are."
+msgstr "Степень скругления углов карточек, кнопок и полей."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How wide the content of the admin pages can be. On a wider screen it is centered, and the buttons of the bottom action bar end where it ends. A user can still switch to the full width from the top bar."
+msgstr "Максимальная ширина содержимого страниц администрирования. На широком экране содержимое выравнивается по центру, а кнопки нижней панели действий заканчиваются на той же границе. Пользователь по-прежнему может переключиться на всю ширину из верхней панели."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Ink"
+msgstr "Текст"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Leave a setting empty to work it out from the four colors."
+msgstr "Оставьте параметр пустым, чтобы определить его по четырем цветам."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Light menu"
+msgstr "Светлое меню"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Links and highlights on dark surfaces, in the menu and in dark mode."
+msgstr "Ссылки и выделение на темных поверхностях, в меню и в темном режиме."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "List toolbar"
+msgstr "Панель инструментов списка"
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Narrow ({0}px)"
+msgstr "Узкая ({0}px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Page"
+msgstr "Страница"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Page tint"
+msgstr "Оттенок страницы"
+
+#. Format arguments: {0}: color.Label.Value
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Pick the {0} color"
+msgstr "Выберите цвет {0}"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Position"
+msgstr "Положение"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Preview"
+msgstr "Предварительный просмотр"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Primary"
+msgstr "Основной"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Round"
+msgstr "Скругленный"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Same as the text"
+msgstr "Как у текста"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Scheme"
+msgstr "Схема"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Shows the label of each field of the admin forms beside its editor instead of above it, on screens at least as wide as a tablet."
+msgstr "Показывает подпись каждого поля формы администрирования рядом с редактором, а не над ним, на экранах шириной не меньше планшета."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Square"
+msgstr "Квадратный"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Subtle"
+msgstr "Едва заметный"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Surface hue"
+msgstr "Оттенок поверхности"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Surface saturation"
+msgstr "Насыщенность поверхности"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "System font"
+msgstr "Системный шрифт"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Text on primary"
+msgstr "Текст на основном фоне"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The bar above the records of a list. The primary when empty."
+msgstr "Панель над записями списка. Если не задано, используется основной цвет."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The base size of the text. Headings, labels and controls follow it."
+msgstr "Базовый размер текста. Заголовки, подписи и элементы управления подстраиваются под него."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The bottom of the menu, the darkest surface."
+msgstr "Нижняя часть меню, самая темная поверхность."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The color of both ends of the page's gradient in dark mode. The accent and the primary when empty."
+msgstr "Цвет обоих концов градиента страницы в темном режиме. Если не задано, используются акцентный и основной цвета."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The color of both ends of the page's gradient in light mode. The primary and the accent when empty."
+msgstr "Цвет обоих концов градиента страницы в светлом режиме. Если не задано, используются основной и акцентный цвета."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The font of page titles and headings. The font of the text when empty."
+msgstr "Шрифт заголовков страниц и разделов. Если не задано, используется шрифт текста."
+
+#. Format arguments: {0}: defaultFont
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The font of the text. {0}, the font of the theme, when empty. Type the name of another font, e.g. a font installed on your users' devices, or several separated by commas."
+msgstr "Шрифт текста. Если поле пустое, используется шрифт темы: {0}. Введите имя другого шрифта, например установленного на устройствах пользователей, или несколько имен через запятые."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The hue of the page, borders and dark mode surfaces, from 0 to 360. The deep color's when empty."
+msgstr "Оттенок страницы, границ и поверхностей темного режима — от 0 до 360. Если поле пустое, используется оттенок темного цвета."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The name users see in the scheme picker."
+msgstr "Имя, которое пользователи видят в выборе схем."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The page in light mode. A pale tone of the hue when empty."
+msgstr "Страница в светлом режиме. Если поле пустое, используется бледный оттенок цвета."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The text of buttons and of the current page. White, or a dark color on a light primary, when empty."
+msgstr "Текст кнопок и текущей страницы. Если поле пустое, используется белый цвет либо темный цвет на светлом основном фоне."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Themes"
+msgstr "Темы"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Typography and shape"
+msgstr "Типографика и форма"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Where a color would be too faint for its text, the theme deepens it; the preview shows the result."
+msgstr "Если цвет недостаточно контрастен для текста, тема затемняет его; результат показан в предварительном просмотре."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Where the scheme sits in the pickers, lowest first."
+msgstr "Положение схемы в списках выбора, начиная с меньшего значения."
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Wide ({0}px)"
+msgstr "Широкая ({0}px)"
+
+#. Format arguments: {0}: (16 * scale).ToString("0.##", CultureInfo.CurrentCulture)
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "{0} px"
+msgstr "{0}px"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "<strong>Nothing here!</strong> There are no schemes for the moment."
+msgstr "<strong>Здесь ничего нет!</strong> Сейчас нет ни одной схемы."
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Add scheme"
+msgstr "Добавить схему"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Admin schemes"
+msgstr "Схемы администрирования"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Colors"
+msgstr "Цвета"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "The schemes users can pick for the admin. Each is made of four colors, from which the admin derives its other colors, light and dark, and of its fonts, sizes, corners and spacing. The theme adds its own schemes once; edit or delete them like any other. The default scheme is used by everyone who has not picked their own."
+msgstr "Схемы, которые пользователи могут выбрать для администрирования. Каждая состоит из четырех цветов, на основе которых админка определяет остальные цвета для светлого и темного режимов, а также шрифты, размеры, скругления и интервалы. Тема единожды добавляет свои собственные схемы; их можно изменять или удалять как любые другие. Схема по умолчанию используется всеми, кто не выбрал свою."
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Themes"
+msgstr "Темы"
+
+#: Views/ThemeEntrySchemesButton.cshtml
+msgctxt "TheAdmin.Views.ThemeEntrySchemesButton"
+msgid "Schemes"
+msgstr "Схемы"
+
+#: Views/ToggleContentWidth.cshtml
+msgctxt "TheAdmin.Views.ToggleContentWidth"
+msgid "Full width"
+msgstr "На всю ширину"
+
+#: Views/ToggleTheme.cshtml
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "Mode"
+msgstr "Режим"
+
+#: Views/ToggleTheme.cshtml
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "Scheme"
+msgstr "Схема"
+
+#. Format arguments: {0}: scheme.Name
+#: Views/ToggleTheme.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "{0} (default)"
+msgstr "{0} (по умолчанию)"

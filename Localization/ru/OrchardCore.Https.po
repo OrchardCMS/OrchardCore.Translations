@@ -1,79 +1,55 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: orchard-core\n"
+"PO-Revision-Date: 2026-11-03 01:32\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-OrchardCore-Catalog-Schema: 1\n"
 "Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
-"X-Crowdin-Project: orchard-core\n"
-"X-Crowdin-Project-ID: 307044\n"
-"X-Crowdin-Language: ru\n"
 "X-Crowdin-File: /main/Localization/OrchardCore.Https.pot\n"
 "X-Crowdin-File-ID: 756\n"
-"Language-Team: Russian\n"
-"Language: ru_RU\n"
-"PO-Revision-Date: 2026-11-03 01:32\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-Project: orchard-core\n"
+"X-Crowdin-Project-ID: 307044\n"
+"X-OrchardCore-Catalog-Schema: 1\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Https.AdminMenu"
 msgid "HTTPS"
-msgstr ""
+msgstr "HTTPS"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Https.AdminMenu"
 msgid "Security"
 msgstr "Безопасность"
 
-#: AdminMenu.cs
-msgctxt "OrchardCore.Https.AdminMenu"
-msgid "Settings"
-msgstr "Настройки"
-
-#: Startup.cs
-msgctxt "OrchardCore.Https.DeploymentStartup"
-msgid "Exports the Https settings."
-msgstr "Экспортирует настройки Https."
-
-#: Startup.cs
-msgctxt "OrchardCore.Https.DeploymentStartup"
-msgid "Https settings"
-msgstr "Настройки Https"
-
 #: Drivers/HttpsSettingsDisplayDriver.cs
 msgctxt "OrchardCore.Https.Drivers.HttpsSettingsDisplayDriver"
 msgid "For safety, changing HTTPS-only settings over HTTP has been prevented."
-msgstr ""
+msgstr "В целях безопасности изменение настроек, доступных только по HTTPS, через HTTP запрещено."
 
 #: Permissions.cs
 msgctxt "OrchardCore.Https.Permissions"
 msgid "Manage HTTPS"
-msgstr ""
+msgstr "Управление HTTPS"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
 msgid "Determines whether HTTP Strict Transport Security (HSTS) headers are disabled by default, enabled explicitly, or follow the current environment."
-msgstr ""
-
-#: Views/HttpsSettings.Edit.cshtml
-msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Disabled"
-msgstr ""
-
-#: Views/HttpsSettings.Edit.cshtml
-msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Enabled"
-msgstr ""
+msgstr "Определяет, отключены ли заголовки HTTP Strict Transport Security (HSTS) по умолчанию, включены ли они явно или их состояние зависит от текущего окружения."
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
 msgid "From environment — enabled in Production, disabled otherwise"
-msgstr ""
+msgstr "Из окружения — включено в Production, в противном случае отключено"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
 msgid "HSTS mode"
-msgstr ""
+msgstr "Режим HSTS"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
@@ -82,31 +58,40 @@ msgstr "Требовать HTTPS"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Require HTTPS Permanent"
-msgstr "Требовать HTTPS постоянно"
-
-#: Views/HttpsSettings.Edit.cshtml
-msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
 msgid "Require HTTPS for all requests"
 msgstr "Требовать HTTPS для всех запросов"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "SSL Port"
+msgid "Use HSTS with caution, as browsers may stop connecting over HTTP after receiving the header if HTTPS later becomes unavailable."
+msgstr "Используйте HSTS с осторожностью: получив этот заголовок, браузеры могут перестать подключаться по HTTP, если HTTPS впоследствии станет недоступен."
+
+#: Startup.cs
+msgctxt "OrchardCore.Https.DeploymentStartup"
+msgid "Exports the HTTPS settings."
+msgstr "Экспортирует параметры HTTPS."
+
+#: Startup.cs
+msgctxt "OrchardCore.Https.DeploymentStartup"
+msgid "HTTPS settings"
+msgstr "Параметры HTTPS"
+
+#: Views/HttpsSettings.Edit.cshtml
+msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
+msgid "Require HTTPS permanently"
+msgstr "Требовать постоянное перенаправление на HTTPS"
+
+#: Views/HttpsSettings.Edit.cshtml
+msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
+msgid "SSL port"
 msgstr "Порт SSL"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Specifies whether a permanent redirect, 308 Moved Permanently, should be used instead of a temporary redirect, 307 Found, when redirecting to HTTPS"
-msgstr "Указывает, следует ли использовать постоянное перенаправление (308 Перемещено навсегда) вместо временного перенаправления (307 Найдено) при перенаправлении на HTTPS"
+msgid "Specifies whether a permanent redirect, 308 Moved Permanently, should be used instead of a temporary redirect, 307 Found, when redirecting to HTTPS."
+msgstr "Указывает, следует ли при перенаправлении на HTTPS использовать постоянное перенаправление (308 Перемещено навсегда) вместо временного перенаправления (307 Найдено)."
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "The SSL Port Number, leave empty to let the middleware try to determinate it."
-msgstr "Номер порта SSL: оставьте пустым, чтобы ПО промежуточного слоя попыталось его определить."
-
-#: Views/HttpsSettings.Edit.cshtml
-msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Use HSTS with caution, as browsers may stop connecting over HTTP after receiving the header if HTTPS later becomes unavailable."
-msgstr ""
-
+msgid "The SSL Port Number. Leave empty to let the middleware try to determine it."
+msgstr "Номер SSL-порта. Оставьте поле пустым, чтобы middleware попытался определить его автоматически."
