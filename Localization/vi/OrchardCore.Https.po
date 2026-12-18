@@ -1,19 +1,20 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: orchard-core\n"
+"PO-Revision-Date: 2026-11-03 01:32\n"
+"Language-Team: Vietnamese\n"
+"Language: vi_VN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-OrchardCore-Catalog-Schema: 1\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Crowdin-Project: orchard-core\n"
-"X-Crowdin-Project-ID: 307044\n"
-"X-Crowdin-Language: vi\n"
 "X-Crowdin-File: /main/Localization/OrchardCore.Https.pot\n"
 "X-Crowdin-File-ID: 756\n"
-"Language-Team: Vietnamese\n"
-"Language: vi_VN\n"
-"PO-Revision-Date: 2026-11-03 01:32\n"
+"X-Crowdin-Language: vi\n"
+"X-Crowdin-Project: orchard-core\n"
+"X-Crowdin-Project-ID: 307044\n"
+"X-OrchardCore-Catalog-Schema: 1\n"
 
 #: AdminMenu.cs
 msgctxt "OrchardCore.Https.AdminMenu"
@@ -25,55 +26,30 @@ msgctxt "OrchardCore.Https.AdminMenu"
 msgid "Security"
 msgstr "Bảo mật"
 
-#: AdminMenu.cs
-msgctxt "OrchardCore.Https.AdminMenu"
-msgid "Settings"
-msgstr "Cài đặt"
-
-#: Startup.cs
-msgctxt "OrchardCore.Https.DeploymentStartup"
-msgid "Exports the Https settings."
-msgstr "Xuất cài đặt Https."
-
-#: Startup.cs
-msgctxt "OrchardCore.Https.DeploymentStartup"
-msgid "Https settings"
-msgstr "Cài đặt Https"
-
 #: Drivers/HttpsSettingsDisplayDriver.cs
 msgctxt "OrchardCore.Https.Drivers.HttpsSettingsDisplayDriver"
 msgid "For safety, changing HTTPS-only settings over HTTP has been prevented."
-msgstr ""
+msgstr "Để đảm bảo an toàn, không cho phép thay đổi các thiết lập chỉ dành cho HTTPS qua HTTP."
 
 #: Permissions.cs
 msgctxt "OrchardCore.Https.Permissions"
 msgid "Manage HTTPS"
-msgstr ""
+msgstr "Quản lý HTTPS"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
 msgid "Determines whether HTTP Strict Transport Security (HSTS) headers are disabled by default, enabled explicitly, or follow the current environment."
-msgstr ""
-
-#: Views/HttpsSettings.Edit.cshtml
-msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Disabled"
-msgstr ""
-
-#: Views/HttpsSettings.Edit.cshtml
-msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Enabled"
-msgstr ""
+msgstr "Xác định xem các tiêu đề HTTP Strict Transport Security (HSTS) bị tắt theo mặc định, được bật rõ ràng hay tuân theo môi trường hiện tại."
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
 msgid "From environment — enabled in Production, disabled otherwise"
-msgstr ""
+msgstr "Theo môi trường — bật trong Production, tắt trong các môi trường khác"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
 msgid "HSTS mode"
-msgstr ""
+msgstr "Chế độ HSTS"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
@@ -82,31 +58,40 @@ msgstr "Yêu cầu HTTPS"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Require HTTPS Permanent"
-msgstr "Yêu cầu HTTPS Vĩnh viễn"
-
-#: Views/HttpsSettings.Edit.cshtml
-msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
 msgid "Require HTTPS for all requests"
 msgstr "Sử dụng HTTPS cho tất cả các yêu cầu"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "SSL Port"
+msgid "Use HSTS with caution, as browsers may stop connecting over HTTP after receiving the header if HTTPS later becomes unavailable."
+msgstr "Hãy thận trọng khi sử dụng HSTS, vì trình duyệt có thể ngừng kết nối qua HTTP sau khi nhận được tiêu đề nếu HTTPS không còn khả dụng."
+
+#: Startup.cs
+msgctxt "OrchardCore.Https.DeploymentStartup"
+msgid "Exports the HTTPS settings."
+msgstr "Xuất các thiết lập HTTPS."
+
+#: Startup.cs
+msgctxt "OrchardCore.Https.DeploymentStartup"
+msgid "HTTPS settings"
+msgstr "Thiết lập HTTPS"
+
+#: Views/HttpsSettings.Edit.cshtml
+msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
+msgid "Require HTTPS permanently"
+msgstr "Yêu cầu HTTPS vĩnh viễn"
+
+#: Views/HttpsSettings.Edit.cshtml
+msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
+msgid "SSL port"
 msgstr "Cổng SSL"
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Specifies whether a permanent redirect, 308 Moved Permanently, should be used instead of a temporary redirect, 307 Found, when redirecting to HTTPS"
-msgstr "Xác định xem có nên sử dụng chuyển hướng vĩnh viễn, 308 Đã di chuyển Vĩnh viễn thay vì chuyển hướng tạm thời, 307 Tìm thấy khi chuyển hướng đến HTTPS"
+msgid "Specifies whether a permanent redirect, 308 Moved Permanently, should be used instead of a temporary redirect, 307 Found, when redirecting to HTTPS."
+msgstr "Chỉ định có sử dụng chuyển hướng vĩnh viễn, 308 Moved Permanently, thay cho chuyển hướng tạm thời, 307 Found, khi chuyển hướng sang HTTPS hay không."
 
 #: Views/HttpsSettings.Edit.cshtml
 msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "The SSL Port Number, leave empty to let the middleware try to determinate it."
-msgstr ""
-
-#: Views/HttpsSettings.Edit.cshtml
-msgctxt "OrchardCore.Https.Views.HttpsSettings.Edit"
-msgid "Use HSTS with caution, as browsers may stop connecting over HTTP after receiving the header if HTTPS later becomes unavailable."
-msgstr ""
-
+msgid "The SSL Port Number. Leave empty to let the middleware try to determine it."
+msgstr "Số cổng SSL. Để trống để phần mềm trung gian tự xác định."
