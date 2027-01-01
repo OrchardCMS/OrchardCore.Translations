@@ -2902,16 +2902,6 @@ msgctxt "OrchardCore.Workflows.Views.Content.UserTaskButton"
 msgid "User actions"
 msgstr "Actions utilisateur"
 
-#: Views/Content.UserTaskButton.cshtml
-msgctxt "OrchardCore.Workflows.Views.Content.UserTaskButton"
-msgid "and Publish"
-msgstr "et Publier"
-
-#: Views/Content.UserTaskButton.cshtml
-msgctxt "OrchardCore.Workflows.Views.Content.UserTaskButton"
-msgid "and Save"
-msgstr "et Enregistrer"
-
 #: Views/Items/AllWorkflowTypeDeploymentStep.Fields.Summary.cshtml
 msgctxt "OrchardCore.Workflows.Views.Items.AllWorkflowTypeDeploymentStep.Fields.Summary"
 msgid "Adds all Workflow types."
@@ -3083,13 +3073,6 @@ msgctxt "OrchardCore.Workflows.Views.Items.ForLoopTask.Fields.Design"
 msgid "For Loop"
 msgstr "Boucles For"
 
-#. Format arguments: {0}: Model.Activity.LoopVariableName; {1}: fromExpression; {2}: toExpression
-#: Views/Items/ForLoopTask.Fields.Design.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Workflows.Views.Items.ForLoopTask.Fields.Design"
-msgid "Iterate <em>{0}</em> from <em>{1}</em> to <em>{2}</em>"
-msgstr "Itère <em>{0}</em> de <em>{1}</em> à <em>{2}</em>"
-
 #: Views/Items/ForLoopTask.Fields.Edit.cshtml
 msgctxt "OrchardCore.Workflows.Views.Items.ForLoopTask.Fields.Edit"
 msgid "From"
@@ -3104,11 +3087,6 @@ msgstr "Variable de boucle"
 msgctxt "OrchardCore.Workflows.Views.Items.ForLoopTask.Fields.Edit"
 msgid "Step"
 msgstr "Pas"
-
-#: Views/Items/ForLoopTask.Fields.Edit.cshtml
-msgctxt "OrchardCore.Workflows.Views.Items.ForLoopTask.Fields.Edit"
-msgid "The end value, which isn't included."
-msgstr "La valeur de fin, qui n’est pas incluse."
 
 #: Views/Items/ForLoopTask.Fields.Edit.cshtml
 msgctxt "OrchardCore.Workflows.Views.Items.ForLoopTask.Fields.Edit"
@@ -3845,13 +3823,6 @@ msgctxt "OrchardCore.Workflows.Views.Items.StartedByWorkflowEvent.Fields.Thumbna
 msgid "Starts this workflow when another workflow runs it with the 'Execute Workflow' task."
 msgstr "Démarre ce workflow lorsqu’un autre workflow l’exécute avec la tâche Exécuter le workflow."
 
-#. Format arguments: {0}: Model.Activity.CronExpression
-#: Views/Items/TimerEvent.Fields.Design.cshtml
-#, csharp-format
-msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Design"
-msgid "<em>{0}</em>"
-msgstr "<em>{0}</em>"
-
 #: Views/Items/TimerEvent.Fields.Design.cshtml
 msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Design"
 msgid "Timer"
@@ -3859,28 +3830,8 @@ msgstr "Timer"
 
 #: Views/Items/TimerEvent.Fields.Edit.cshtml
 msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Edit"
-msgid "CRON expression"
-msgstr "Expression CRON"
-
-#: Views/Items/TimerEvent.Fields.Edit.cshtml
-msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Edit"
-msgid "The CRON expression uses UTC by default. Check this box to use the site's time zone instead."
-msgstr "L'expression CRON utilise l'UTC par défaut. Cocher cette case pour utiliser le fuseau horaire du site à la place."
-
-#: Views/Items/TimerEvent.Fields.Edit.cshtml
-msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Edit"
-msgid "The CRON expression."
-msgstr "L'expression CRON."
-
-#: Views/Items/TimerEvent.Fields.Edit.cshtml
-msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Edit"
 msgid "Use site time zone"
 msgstr "Utiliser le fuseau horaire du site"
-
-#: Views/Items/TimerEvent.Fields.Thumbnail.cshtml
-msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Thumbnail"
-msgid "Executes repeatedly according to a specified CRON expression."
-msgstr "Exécute de manière répétée selon une expression CRON spécifiée."
 
 #: Views/Items/TimerEvent.Fields.Thumbnail.cshtml
 msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Thumbnail"
@@ -4700,3 +4651,317 @@ msgstr "Actions"
 msgctxt "OrchardCore.Workflows.Views.WorkflowTypeExecution.Edit"
 msgid "Follow every transition"
 msgstr "Suivre toutes les transitions"
+
+#: BackgroundTasks/WorkflowRetryBackgroundTask.cs
+msgctxt "OrchardCore.Workflows.BackgroundTasks.WorkflowRetryBackgroundTask"
+msgid "Workflow Retries"
+msgstr "Relances des workflows"
+
+#: Jobs/JobRunCompletedEvent.cs
+msgctxt "OrchardCore.Workflows.Jobs.JobRunCompletedEvent"
+msgid "Done"
+msgstr "Terminé"
+
+#: Jobs/JobRunCompletedEvent.cs
+msgctxt "OrchardCore.Workflows.Jobs.JobRunCompletedEvent"
+msgid "Job Run Completed Event"
+msgstr "Événement de fin d’exécution d’un job"
+
+#: Jobs/RunJobTask.cs
+msgctxt "OrchardCore.Workflows.Jobs.RunJobTask"
+msgid "Failed"
+msgstr "Échec"
+
+#: Jobs/RunJobTask.cs
+msgctxt "OrchardCore.Workflows.Jobs.RunJobTask"
+msgid "Queued"
+msgstr "Mis en file d’attente"
+
+#: Jobs/RunJobTask.cs
+msgctxt "OrchardCore.Workflows.Jobs.RunJobTask"
+msgid "Run Job Task"
+msgstr "Tâche d’exécution d’un job"
+
+#: Jobs/RunJobTask.cs
+msgctxt "OrchardCore.Workflows.Jobs.RunJobTask"
+msgid "Succeeded"
+msgstr "Réussi"
+
+#. Format arguments: {0}: JobName
+#: Jobs/RunJobTask.cs
+#, csharp-format
+msgctxt "OrchardCore.Workflows.Jobs.RunJobTask"
+msgid "The job '{0}' can't be run from a workflow."
+msgstr "Le job « {0} » ne peut pas être exécuté depuis un workflow."
+
+#. Format arguments: {0}: JobName
+#: Jobs/RunJobTask.cs
+#, csharp-format
+msgctxt "OrchardCore.Workflows.Jobs.RunJobTask"
+msgid "The job '{0}' doesn't exist, such as when its feature is disabled."
+msgstr "Le job « {0} » n’existe pas, par exemple si sa fonctionnalité est désactivée."
+
+#: Jobs/RunJobTask.cs
+msgctxt "OrchardCore.Workflows.Jobs.RunJobTask"
+msgid "The parameters of the job aren't a JSON object."
+msgstr "Les paramètres du job ne constituent pas un objet JSON."
+
+#: Jobs/JobActivityDisplayDrivers.cs
+msgctxt "OrchardCore.Workflows.Jobs.RunJobTaskDisplayDriver"
+msgid "A job is required."
+msgstr "Un job est requis."
+
+#: Jobs/JobActivityDisplayDrivers.cs
+msgctxt "OrchardCore.Workflows.Jobs.RunJobTaskDisplayDriver"
+msgid "The job doesn't exist, such as when its feature is disabled, or can't be run from a workflow."
+msgstr "Le job n’existe pas, par exemple si sa fonctionnalité est désactivée, ou ne peut pas être exécuté depuis un workflow."
+
+#: Jobs/JobActivityDisplayDrivers.cs
+msgctxt "OrchardCore.Workflows.Jobs.RunJobTaskDisplayDriver"
+msgid "You don't have the permission to run this job."
+msgstr "Vous n’êtes pas autorisé à exécuter ce job."
+
+#. Format arguments: {0}: displayText
+#: Views/Content.UserTaskButton.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Workflows.Views.Content.UserTaskButton"
+msgid "{0} and publish"
+msgstr "{0} et publier"
+
+#. Format arguments: {0}: displayText
+#: Views/Content.UserTaskButton.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Workflows.Views.Content.UserTaskButton"
+msgid "{0} and save"
+msgstr "{0} et enregistrer"
+
+#. Format arguments: {0}: Model.Activity.LoopVariableName; {1}: fromExpression; {2}: toExpression
+#: Views/Items/ForLoopTask.Fields.Design.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Workflows.Views.Items.ForLoopTask.Fields.Design"
+msgid "Iterate <em>{0}</em> from <em>{1}</em> to <em>{2}</em> (exclusive)"
+msgstr "Itérer <em>{0}</em> de <em>{1}</em> à <em>{2}</em> (borne exclue)"
+
+#. Format arguments: {0}: Model.Activity.LoopVariableName; {1}: fromExpression; {2}: toExpression
+#: Views/Items/ForLoopTask.Fields.Design.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Workflows.Views.Items.ForLoopTask.Fields.Design"
+msgid "Iterate <em>{0}</em> from <em>{1}</em> to <em>{2}</em> (inclusive)"
+msgstr "Itérer <em>{0}</em> de <em>{1}</em> à <em>{2}</em> (borne incluse)"
+
+#: Views/Items/ForLoopTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.ForLoopTask.Fields.Edit"
+msgid "Check to include the end value in the loop (inclusive upper bound). Leave unchecked to stop before the end value."
+msgstr "Cochez cette case pour inclure la valeur finale dans la boucle (borne supérieure incluse). Décochez-la pour arrêter avant la valeur finale."
+
+#: Views/Items/ForLoopTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.ForLoopTask.Fields.Edit"
+msgid "Include end value"
+msgstr "Inclure la valeur finale"
+
+#: Views/Items/ForLoopTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.ForLoopTask.Fields.Edit"
+msgid "The end value."
+msgstr "La valeur finale."
+
+#: Views/Items/JobRunCompletedEvent.Fields.Design.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Design"
+msgid "Any run"
+msgstr "Toutes les exécutions"
+
+#: Views/Items/JobRunCompletedEvent.Fields.Design.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Design"
+msgid "Job Run Completed"
+msgstr "Exécution du job terminée"
+
+#. Format arguments: {0}: Model.Activity.Status
+#: Views/Items/JobRunCompletedEvent.Fields.Design.cshtml
+#, csharp-format
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Design"
+msgid "{0} runs"
+msgstr "Exécutions : {0}"
+
+#: Views/Items/JobRunCompletedEvent.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Edit"
+msgid "Any job"
+msgstr "Tous les jobs"
+
+#: Views/Items/JobRunCompletedEvent.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Edit"
+msgid "Every run"
+msgstr "Chaque exécution"
+
+#: Views/Items/JobRunCompletedEvent.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Edit"
+msgid "Job"
+msgstr "Job"
+
+#: Views/Items/JobRunCompletedEvent.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Edit"
+msgid "Runs"
+msgstr "Exécutions"
+
+#: Views/Items/JobRunCompletedEvent.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Edit"
+msgid "Runs that failed or were canceled"
+msgstr "Exécutions en échec ou annulées"
+
+#: Views/Items/JobRunCompletedEvent.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Edit"
+msgid "Runs that succeeded"
+msgstr "Exécutions réussies"
+
+#: Views/Items/JobRunCompletedEvent.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Edit"
+msgid "The run is the last result: its RunId, JobName, Title, Status, Error and Result."
+msgstr "L’exécution constitue le dernier résultat : ses propriétés sont RunId, JobName, Title, Status, Error et Result."
+
+#: Views/Items/JobRunCompletedEvent.Fields.Thumbnail.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Thumbnail"
+msgid "Executes when a run of a job ends."
+msgstr "S’exécute à la fin d’une exécution de job."
+
+#: Views/Items/JobRunCompletedEvent.Fields.Thumbnail.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.JobRunCompletedEvent.Fields.Thumbnail"
+msgid "Job Run Completed"
+msgstr "Exécution du job terminée"
+
+#: Views/Items/RunJobTask.Fields.Design.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Design"
+msgid "Doesn't wait for the run"
+msgstr "N’attend pas la fin de l’exécution"
+
+#: Views/Items/RunJobTask.Fields.Design.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Design"
+msgid "Run Job"
+msgstr "Exécuter un job"
+
+#: Views/Items/RunJobTask.Fields.Design.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Design"
+msgid "Waits for the run"
+msgstr "Attend la fin de l’exécution"
+
+#: Views/Items/RunJobTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Edit"
+msgid "Choose a job"
+msgstr "Choisir un job"
+
+#: Views/Items/RunJobTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Edit"
+msgid "Job"
+msgstr "Job"
+
+#: Views/Items/RunJobTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Edit"
+msgid "Parameters"
+msgstr "Paramètres"
+
+#: Views/Items/RunJobTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Edit"
+msgid "The jobs that can be run from the admin. The run is queued when the workflow is saved, and executed in the background by a single server, whatever their number."
+msgstr "Les jobs pouvant être exécutés depuis l’administration. L’exécution est mise en file d’attente lors de l’enregistrement du workflow, puis exécutée en arrière-plan par un seul serveur, quel que soit leur nombre."
+
+#: Views/Items/RunJobTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Edit"
+msgid "The parameters of the run, as a JSON object, with Liquid. Leave empty for a job that takes none."
+msgstr "Les paramètres de l’exécution, sous forme d’objet JSON avec Liquid. Laissez ce champ vide si le job n’en nécessite aucun."
+
+#: Views/Items/RunJobTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Edit"
+msgid "The workflow then continues with the 'Succeeded' or 'Failed' outcome, and the run as its last result and its JobRun output. Otherwise it continues at once with the 'Queued' outcome."
+msgstr "Le workflow se poursuit alors avec l’issue « Succeeded » ou « Failed », et l’exécution devient son dernier résultat ainsi que sa sortie JobRun. Sinon, il se poursuit immédiatement avec l’issue « Queued »."
+
+#: Views/Items/RunJobTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Edit"
+msgid "Title"
+msgstr "Titre"
+
+#: Views/Items/RunJobTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Edit"
+msgid "Wait for the run to end"
+msgstr "Attendre la fin de l’exécution"
+
+#: Views/Items/RunJobTask.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Edit"
+msgid "What the run is about, shown next to the title of the job in the list of runs, with Liquid. It is optional."
+msgstr "Objet de l’exécution, affiché à côté du titre du job dans la liste des exécutions avec Liquid. Ce champ est facultatif."
+
+#: Views/Items/RunJobTask.Fields.Thumbnail.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Thumbnail"
+msgid "Queues a run of a job, which a single server executes in the background, and can wait for the run to end."
+msgstr "Met en file d’attente l’exécution d’un job, exécutée en arrière-plan par un seul serveur, et peut attendre la fin de cette exécution."
+
+#: Views/Items/RunJobTask.Fields.Thumbnail.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.RunJobTask.Fields.Thumbnail"
+msgid "Run Job"
+msgstr "Exécuter un job"
+
+#: Views/Items/TimerEvent.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Edit"
+msgid "A cron expression with five fields: minute, hour, day of the month, month, day of the week."
+msgstr "Une expression cron comporte cinq champs : minute, heure, jour du mois, mois et jour de la semaine."
+
+#: Views/Items/TimerEvent.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Edit"
+msgid "Cron expression"
+msgstr "Expression cron"
+
+#: Views/Items/TimerEvent.Fields.Edit.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Edit"
+msgid "The cron expression uses UTC by default. Check this box to use the site's time zone instead."
+msgstr "Par défaut, l’expression cron utilise UTC. Cochez cette case pour utiliser le fuseau horaire du site."
+
+#: Views/Items/TimerEvent.Fields.Thumbnail.cshtml
+msgctxt "OrchardCore.Workflows.Views.Items.TimerEvent.Fields.Thumbnail"
+msgid "Executes repeatedly according to a specified cron expression."
+msgstr "S’exécute de manière répétée selon une expression cron spécifiée."
+
+#: WorkflowsLocalizationSources.cs
+msgctxt "OrchardCore.Workflows.WorkflowsLocalizationSources"
+msgid "Deletes the workflow instances older than the retention period of the workflow trimming settings."
+msgstr "Supprime les instances de workflow antérieures à la durée de conservation définie dans les paramètres de purge des workflows."
+
+#: WorkflowsLocalizationSources.cs
+msgctxt "OrchardCore.Workflows.WorkflowsLocalizationSources"
+msgid "Resumes a workflow instance that waits for a job run, when it couldn't be resumed as the run ended."
+msgstr "Reprend une instance de workflow en attente d’un job lorsque l’exécution s’est terminée avant qu’elle puisse reprendre."
+
+#: WorkflowsLocalizationSources.cs
+msgctxt "OrchardCore.Workflows.WorkflowsLocalizationSources"
+msgid "Retries the task of a workflow instance that faulted, when the delay of its retry policy is over."
+msgstr "Réessaie la tâche d’une instance de workflow qui a échoué lorsque le délai défini par sa stratégie de nouvelle tentative est écoulé."
+
+#: WorkflowsLocalizationSources.cs
+msgctxt "OrchardCore.Workflows.WorkflowsLocalizationSources"
+msgid "Run workflow"
+msgstr "Exécuter le workflow"
+
+#: WorkflowsLocalizationSources.cs
+msgctxt "OrchardCore.Workflows.WorkflowsLocalizationSources"
+msgid "Starts an instance of a workflow. Its parameters are the WorkflowTypeId of the workflow, and optionally the Inputs of its input variables and a CorrelationId."
+msgstr "Démarre une instance de workflow. Ses paramètres sont le WorkflowTypeId du workflow et, facultativement, les Inputs de ses variables d’entrée ainsi qu’un CorrelationId."
+
+#: WorkflowsLocalizationSources.cs
+msgctxt "OrchardCore.Workflows.WorkflowsLocalizationSources"
+msgid "Starts the workflows that begin with a timer event, and resumes the ones waiting on a timer that is due."
+msgstr "Démarre les workflows déclenchés par un événement de minuterie et reprend ceux en attente d’une minuterie arrivée à échéance."
+
+#: WorkflowsLocalizationSources.cs
+msgctxt "OrchardCore.Workflows.WorkflowsLocalizationSources"
+msgid "Workflow resumption"
+msgstr "Reprise de workflow"
+
+#: WorkflowsLocalizationSources.cs
+msgctxt "OrchardCore.Workflows.WorkflowsLocalizationSources"
+msgid "Workflow retry"
+msgstr "Nouvelle tentative de workflow"
+
+#: WorkflowsLocalizationSources.cs
+msgctxt "OrchardCore.Workflows.WorkflowsLocalizationSources"
+msgid "Workflow timers"
+msgstr "Minuteries des workflows"
+
+#: WorkflowsLocalizationSources.cs
+msgctxt "OrchardCore.Workflows.WorkflowsLocalizationSources"
+msgid "Workflow trimming"
+msgstr "Purge des workflows"
