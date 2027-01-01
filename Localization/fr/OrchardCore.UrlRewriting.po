@@ -51,11 +51,6 @@ msgctxt "OrchardCore.UrlRewriting.Controllers.AdminController"
 msgid "Rules removed successfully."
 msgstr "Règles supprimées avec succès."
 
-#: Controllers/AdminController.cs
-msgctxt "OrchardCore.UrlRewriting.Controllers.AdminController"
-msgid "Unable to find a rule-source that can handle the source '{Source}'."
-msgstr "Impossible de trouver une source de règles qui peut gérer la source '{Source}'."
-
 #: Drivers/RewriteRulesDisplayDriver.cs
 msgctxt "OrchardCore.UrlRewriting.Drivers.RewriteRulesDisplayDriver"
 msgid "Name is required"
@@ -140,11 +135,6 @@ msgstr "Le modèle d'URL de substitution est requis."
 msgctxt "OrchardCore.UrlRewriting.Recipes.UrlRewritingStep"
 msgid "Could not find rule source value. The rule will not be imported."
 msgstr "Impossible de trouver la valeur source de la règle. La règle ne sera pas importée"
-
-#: Recipes/UrlRewritingStep.cs
-msgctxt "OrchardCore.UrlRewriting.Recipes.UrlRewritingStep"
-msgid "Unable to find a rule-source that can handle the source '{Source}'."
-msgstr "Impossible de trouver une source de règles qui peut gérer la source '{Source}'."
 
 #. Format arguments: {0}: Model.DisplayName
 #: Views/Admin/Create.cshtml
@@ -353,3 +343,17 @@ msgstr "Réécriture"
 msgctxt "OrchardCore.UrlRewriting.Views.RewriteRule.Checkbox.SummaryAdmin"
 msgid "Select {0}"
 msgstr "Sélectionner {0}"
+
+#. Format arguments: {0}: id
+#: Controllers/AdminController.cs
+#, csharp-format
+msgctxt "OrchardCore.UrlRewriting.Controllers.AdminController"
+msgid "Unable to find a rule-source that can handle the source '{0}'."
+msgstr "Aucune source de règles ne peut gérer la source '{0}'."
+
+#. Format arguments: {0}: sourceName
+#: Recipes/UrlRewritingStep.cs
+#, csharp-format
+msgctxt "OrchardCore.UrlRewriting.Recipes.UrlRewritingStep"
+msgid "Unable to find a rule-source that can handle the source '{0}'."
+msgstr "Aucune source de règles ne peut gérer la source '{0}'."

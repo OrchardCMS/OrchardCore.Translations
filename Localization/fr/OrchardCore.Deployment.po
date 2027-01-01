@@ -105,11 +105,6 @@ msgstr "La recette est écrite dans un format json incorrect."
 
 #: Controllers/ImportController.cs
 msgctxt "OrchardCore.Deployment.Controllers.ImportController"
-msgid "An unexpected error occurred while importing the deployment package."
-msgstr "Une erreur inattendue s'est produite lors de l'importation du package de déploiement."
-
-#: Controllers/ImportController.cs
-msgctxt "OrchardCore.Deployment.Controllers.ImportController"
 msgid "An unexpected error occurred while importing the recipe."
 msgstr "Une erreur inattendue s'est produite lors de l'importation de la recette."
 
@@ -622,3 +617,34 @@ msgstr "Site web"
 msgctxt "OrchardCore.Deployment.DeploymentLocalizationSources"
 msgid "Recipe"
 msgstr "Recette"
+
+#. Format arguments: {0}: Url.Action("Details", "JobRun", new { area = "OrchardCore.Jobs", runId = run.RunId })
+#: Controllers/ImportController.cs
+#, csharp-format
+msgctxt "OrchardCore.Deployment.Controllers.ImportController"
+msgid "The deployment package is imported in the background. <a href=\"{0}\">View its run</a>."
+msgstr "Le package de déploiement est importé en arrière-plan. <a href=\"{0}\">Voir son exécution</a>."
+
+#. Format arguments: {0}: Url.Action("Details", "JobRun", new { area = "OrchardCore.Jobs", runId = run.RunId })
+#: Controllers/ImportController.cs
+#, csharp-format
+msgctxt "OrchardCore.Deployment.Controllers.ImportController"
+msgid "The recipe is imported in the background. <a href=\"{0}\">View its run</a>."
+msgstr "La recette est importée en arrière-plan. <a href=\"{0}\">Voir son exécution</a>."
+
+#. Format arguments: {0}: importedPackage.FileName
+#: Controllers/ImportController.cs
+#, csharp-format
+msgctxt "OrchardCore.Deployment.Controllers.ImportController"
+msgid "The uploaded file '{0}' was rejected."
+msgstr "Le fichier importé « {0} » a été rejeté."
+
+#: DeploymentLocalizationSources.cs
+msgctxt "OrchardCore.Deployment.DeploymentLocalizationSources"
+msgid "Deployment package import"
+msgstr "Importation d’un package de déploiement"
+
+#: DeploymentLocalizationSources.cs
+msgctxt "OrchardCore.Deployment.DeploymentLocalizationSources"
+msgid "Imports a deployment package uploaded from the admin."
+msgstr "Importe un package de déploiement envoyé depuis l’interface d’administration."
