@@ -19,7 +19,7 @@ msgstr ""
 #: Views/Breadcrumb.cshtml
 msgctxt "TheAdmin.Views.Breadcrumb"
 msgid "Breadcrumb"
-msgstr ""
+msgstr "Naršymo kelias"
 
 #: Views/Layout.cshtml
 msgctxt "TheAdmin.Views.Layout"
@@ -34,12 +34,12 @@ msgstr "Sutraukti / išplėsti meniu"
 #: Views/Layout.cshtml
 msgctxt "TheAdmin.Views.Layout"
 msgid "Show / hide menu"
-msgstr ""
+msgstr "Rodyti / slėpti meniu"
 
 #: Views/Navigation-admin.cshtml
 msgctxt "TheAdmin.Views.Navigation-admin"
 msgid "Admin menu"
-msgstr ""
+msgstr "Administravimo meniu"
 
 #: Views/Navigation-admin.cshtml
 msgctxt "TheAdmin.Views.Navigation-admin"
@@ -49,7 +49,7 @@ msgstr "Filtras"
 #: Views/Navigation-admin.cshtml
 msgctxt "TheAdmin.Views.Navigation-admin"
 msgid "Filter the admin menu"
-msgstr ""
+msgstr "Filtruoti administravimo meniu"
 
 #: Views/Pager.cshtml
 msgctxt "TheAdmin.Views.Pager"
@@ -74,7 +74,7 @@ msgstr "Eiti į sekantį puslapį."
 #: Views/Pager_PageSizeSelector.cshtml
 msgctxt "TheAdmin.Views.Pager_PageSizeSelector"
 msgid "Items per page"
-msgstr ""
+msgstr "Elementų puslapyje"
 
 #: Views/Pager_Previous.cshtml
 msgctxt "TheAdmin.Views.Pager_Previous"
@@ -100,3 +100,637 @@ msgstr "Šviesi"
 msgctxt "TheAdmin.Views.ToggleTheme"
 msgid "Toggle theme"
 msgstr "Įjungti temą"
+
+#: Controllers/SchemesController.cs
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "Enter the name of a font, or several separated by commas, or leave it empty to use the font of the text. A name holds only letters, digits, spaces, dashes, underscores and dots."
+msgstr "Įveskite šrifto pavadinimą arba kelis pavadinimus, atskirtus kableliais, arba palikite tuščią, kad būtų naudojamas teksto šriftas. Pavadinime gali būti tik raidės, skaitmenys, tarpai, brūkšneliai, pabraukimo brūkšniai ir taškai."
+
+#: Controllers/SchemesController.cs
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "Enter the name of a font, or several separated by commas. A name holds only letters, digits, spaces, dashes, underscores and dots."
+msgstr "Įveskite šrifto pavadinimą arba kelis pavadinimus, atskirtus kableliais. Pavadinime gali būti tik raidės, skaitmenys, tarpai, brūkšneliai, pabraukimo brūkšniai ir taškai."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> is now the default scheme."
+msgstr "Schema <strong>{0}</strong> dabar yra numatytoji."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> is the default scheme and can't be deleted. Set another scheme as the default first."
+msgstr "Schema <strong>{0}</strong> yra numatytoji, todėl jos negalima panaikinti. Pirmiausia nustatykite kitą schemą kaip numatytąją."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was added."
+msgstr "Schema <strong>{0}</strong> buvo pridėta."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was deleted."
+msgstr "Schema <strong>{0}</strong> buvo panaikinta."
+
+#. Format arguments: {0}: scheme.Name
+#: Controllers/SchemesController.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Controllers.SchemesController"
+msgid "The scheme <strong>{0}</strong> was saved."
+msgstr "Schema <strong>{0}</strong> buvo įrašyta."
+
+#. Format arguments: {0}: scheme.Id; {1}: AdminSchemeLayout.MinContentWidth; {2}: AdminSchemeLayout.MaxContentWidth
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has a ContentWidth out of range: {1} to {2} pixels, or none for the whole width."
+msgstr "Schemos „{0}“ ContentWidth reikšmė nepatenka į intervalą: nuo {1} iki {2} pikselių arba nenurodykite reikšmės, jei norite naudoti visą plotį."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has a FontFamily or HeadingFontFamily that is not a font name or a list of them separated by commas (letters, digits, spaces, dashes, underscores and dots), or a FontScale (0.875 to 1.125), RadiusScale (0 to 1.5) or Density (0.75 to 1.25) out of range."
+msgstr "Schemos „{0}“ FontFamily arba HeadingFontFamily nėra šrifto pavadinimas ar kableliais atskirtų pavadinimų sąrašas (raidės, skaitmenys, tarpai, brūkšneliai, pabraukimo brūkšniai ir taškai), arba FontScale (nuo 0.875 iki 1.125), RadiusScale (nuo 0 iki 1.5) ar Density (nuo 0.75 iki 1.25) reikšmė nepatenka į leistiną intervalą."
+
+#. Format arguments: {0}: scheme.Id; {1}: string.Join(", ", invalid)
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' has values of the wrong type: {1}. ItemId, Name, the colors and the fonts are strings, LightMenu and HorizontalFormLayout are booleans, Position and ContentWidth are whole numbers, and the other settings are numbers."
+msgstr "Schemoje „{0}“ yra netinkamo tipo reikšmių: {1}. ItemId, Name, spalvos ir šriftai yra eilutės, LightMenu ir HorizontalFormLayout yra loginės reikšmės, Position ir ContentWidth yra sveikieji skaičiai, o kiti parametrai yra skaičiai."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme '{0}' needs a name, four '#rrggbb' colors (Primary, Deep, Ink, Accent), and '#rrggbb' optional colors."
+msgstr "Schemoje „{0}“ turi būti pavadinimas, keturios „#rrggbb“ spalvos (Primary, Deep, Ink, Accent) ir pasirenkamosios „#rrggbb“ spalvos."
+
+#. Format arguments: {0}: scheme.Id
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "The scheme ID '{0}' is not valid: it must start with a lowercase letter and hold only lowercase letters, digits and dashes."
+msgstr "Schemos ID „{0}“ netinkamas: jis turi prasidėti mažąja raide, jame gali būti tik mažosios raidės, skaitmenys ir brūkšneliai."
+
+#. Format arguments: {0}: defaultId
+#: Recipes/AdminSchemesStep.cs
+#, csharp-format
+msgctxt "OrchardCore.Themes.TheAdmin.Recipes.AdminSchemesStep"
+msgid "There is no scheme '{0}' to make the default scheme."
+msgstr "Nėra schemos „{0}“, kurią būtų galima nustatyti kaip numatytąją."
+
+#: TheAdminLocalizationSources.cs
+msgctxt "OrchardCore.Themes.TheAdmin.TheAdminLocalizationSources"
+msgid "Admin schemes"
+msgstr "Administravimo schemos"
+
+#: TheAdminLocalizationSources.cs
+msgctxt "OrchardCore.Themes.TheAdmin.TheAdminLocalizationSources"
+msgid "Theming"
+msgstr "Temos"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "3 items"
+msgstr "3 elementai"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "A field"
+msgstr "Laukas"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "A record"
+msgstr "Įrašas"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Another record"
+msgstr "Kitas įrašas"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Content"
+msgstr "Turinys"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Content items"
+msgstr "Turinio elementai"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Draft"
+msgstr "Juodraštis"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Page title"
+msgstr "Puslapio pavadinimas"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Preview in dark mode"
+msgstr "Peržiūra tamsiuoju režimu"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Preview in light mode"
+msgstr "Peržiūra šviesiuoju režimu"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Published"
+msgstr "Paskelbta"
+
+#: Views/AdminSchemePreview.cshtml
+msgctxt "TheAdmin.Views.AdminSchemePreview"
+msgid "Site"
+msgstr "Svetainė"
+
+#. Format arguments: {0}: Model.Value.Scheme.Name
+#: Views/Items/AdminScheme.ActionsMenu.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Items.AdminScheme.ActionsMenu.SummaryAdmin"
+msgid "Delete the scheme {0}? Users who picked it go back to the site's default scheme."
+msgstr "Panaikinti schemą {0}? Ją pasirinkę naudotojai vėl naudos numatytąją svetainės schemą."
+
+#: Views/Items/AdminScheme.ActionsMenu.SummaryAdmin.cshtml
+msgctxt "TheAdmin.Views.Items.AdminScheme.ActionsMenu.SummaryAdmin"
+msgid "Set as default"
+msgstr "Nustatyti kaip numatytąją"
+
+#: Views/Items/AdminScheme.Fields.SummaryAdmin.cshtml
+msgctxt "TheAdmin.Views.Items.AdminScheme.Fields.SummaryAdmin"
+msgid "Default"
+msgstr "Numatytoji"
+
+#. Format arguments: {0}: Model.Value.Scheme.Name
+#: Views/Items/AdminScheme.Swatch.SummaryAdmin.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Items.AdminScheme.Swatch.SummaryAdmin"
+msgid "Colors of {0}"
+msgstr "Schemos {0} spalvos"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Edit.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Edit"
+msgid "Adds the admin schemes, and the default scheme, to the plan."
+msgstr "Įtraukia administravimo schemas ir numatytąją schemą į planą."
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Edit.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Edit"
+msgid "Admin schemes"
+msgstr "Administravimo schemos"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Summary.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Summary"
+msgid "Adds the admin schemes, and the default scheme, to the plan."
+msgstr "Įtraukia administravimo schemas ir numatytąją schemą į planą."
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Summary.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Summary"
+msgid "Admin schemes"
+msgstr "Administravimo schemos"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Thumbnail"
+msgid "Admin schemes"
+msgstr "Administravimo schemos"
+
+#: Views/Items/AdminSchemesDeploymentStep.Fields.Thumbnail.cshtml
+msgctxt "TheAdmin.Views.Items.AdminSchemesDeploymentStep.Fields.Thumbnail"
+msgid "Exports the admin schemes (their colors, fonts, sizes, corners and spacing), and the default scheme."
+msgstr "Eksportuoja administravimo schemas (jų spalvas, šriftus, dydžius, kampų apvalumą ir tarpus) bei numatytąją schemą."
+
+#: Views/Layout.cshtml
+msgctxt "TheAdmin.Views.Layout"
+msgid "More actions"
+msgstr "Daugiau veiksmų"
+
+#: Views/Layout.cshtml
+msgctxt "TheAdmin.Views.Layout"
+msgid "Skip to content"
+msgstr "Pereiti prie turinio"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "A light gray menu with dark text in light mode. The menu is always dark in dark mode."
+msgstr "Šviesiai pilkas meniu su tamsiu tekstu šviesiuoju režimu. Tamsiuoju režimu meniu visada tamsus."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Accent"
+msgstr "Akcentinė"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Add scheme"
+msgstr "Pridėti schemą"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Admin schemes"
+msgstr "Administravimo schemos"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Advanced"
+msgstr "Išplėstiniai parametrai"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Automatic"
+msgstr "Automatinis"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Buttons, links and the current page of the menu."
+msgstr "Meniu mygtukai, saitai ir dabartinis puslapis."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Comfortable"
+msgstr "Patogus"
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Comfortable ({0}px)"
+msgstr "Patogus ({0} px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Compact"
+msgstr "Kompaktiškas"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Content width"
+msgstr "Turinio plotis"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Corners"
+msgstr "Kampų apvalumas"
+
+#. Format arguments: {0}: value.ToString("0.####", CultureInfo.CurrentCulture)
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Custom ({0})"
+msgstr "Pasirinktinis ({0})"
+
+#. Format arguments: {0}: customWidth
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Custom ({0}px)"
+msgstr "Pasirinktinis ({0} px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Dark page tint"
+msgstr "Tamsaus puslapio atspalvis"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Deep"
+msgstr "Gilus"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Default"
+msgstr "Numatytoji"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Density"
+msgstr "Tankis"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Edit scheme"
+msgstr "Redaguoti schemą"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Font"
+msgstr "Šriftas"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Font size"
+msgstr "Šrifto dydis"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Full width"
+msgstr "Visas plotis"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Heading font"
+msgstr "Antraščių šriftas"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Headings and the top of the menu. The tint of the page, borders and dark mode surfaces is taken from it."
+msgstr "Antraštės ir meniu viršus. Iš šios spalvos išvedami puslapio atspalvis, kraštinės ir tamsiojo režimo paviršių spalvos."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Horizontal form layout"
+msgstr "Horizontali formos struktūra"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How colorful those surfaces are, from 0 (gray) to 1. Worked out from the deep color when empty."
+msgstr "Šių paviršių spalvingumas nuo 0 (pilka) iki 1. Jei reikšmė nenurodyta, ji apskaičiuojama pagal giliąją spalvą."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How much space controls and the rows of lists take. Compact fits more on a page."
+msgstr "Kiek vietos užima valdikliai ir sąrašų eilutės. Pasirinkus kompaktišką išdėstymą, puslapyje telpa daugiau turinio."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How round the corners of cards, buttons and fields are."
+msgstr "Kortelių, mygtukų ir laukų kampų apvalumas."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "How wide the content of the admin pages can be. On a wider screen it is centered, and the buttons of the bottom action bar end where it ends. A user can still switch to the full width from the top bar."
+msgstr "Didžiausias administravimo puslapių turinio plotis. Platesniame ekrane turinys centruojamas, o apatinės veiksmų juostos mygtukai baigiasi ties jo kraštu. Naudotojas vis tiek gali viršutinėje juostoje pasirinkti visą plotį."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Ink"
+msgstr "Rašalo spalva"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Leave a setting empty to work it out from the four colors."
+msgstr "Palikite parametro reikšmę tuščią, kad ji būtų apskaičiuota pagal keturias spalvas."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Light menu"
+msgstr "Šviesus meniu"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Links and highlights on dark surfaces, in the menu and in dark mode."
+msgstr "Saitai ir paryškinimai ant tamsių paviršių, meniu ir tamsiuoju režimu."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "List toolbar"
+msgstr "Sąrašo įrankių juosta"
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Narrow ({0}px)"
+msgstr "Siauras ({0} px)"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Page"
+msgstr "Puslapis"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Page tint"
+msgstr "Puslapio atspalvis"
+
+#. Format arguments: {0}: color.Label.Value
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Pick the {0} color"
+msgstr "Pasirinkite {0} spalvą"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Position"
+msgstr "Pozicija"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Preview"
+msgstr "Peržiūra"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Primary"
+msgstr "Pagrindinė"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Round"
+msgstr "Apvalus"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Same as the text"
+msgstr "Toks pat kaip tekstas"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Scheme"
+msgstr "Schema"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Shows the label of each field of the admin forms beside its editor instead of above it, on screens at least as wide as a tablet."
+msgstr "Planšetės pločio ir platesniuose ekranuose kiekvieno administravimo formos lauko žymą rodo šalia redagavimo valdiklio, o ne virš jo."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Square"
+msgstr "Kvadratinis"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Subtle"
+msgstr "Švelnus"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Surface hue"
+msgstr "Paviršiaus atspalvis"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Surface saturation"
+msgstr "Paviršiaus sodrumas"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "System font"
+msgstr "Sistemos šriftas"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Text on primary"
+msgstr "Tekstas ant pagrindinės spalvos"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The bar above the records of a list. The primary when empty."
+msgstr "Juosta virš sąrašo įrašų. Jei reikšmė nenurodyta, naudojama pagrindinė spalva."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The base size of the text. Headings, labels and controls follow it."
+msgstr "Pagrindinis teksto dydis. Antraščių, žymų ir valdiklių dydis priklauso nuo jo."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The bottom of the menu, the darkest surface."
+msgstr "Meniu apačia – tamsiausias paviršius."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The color of both ends of the page's gradient in dark mode. The accent and the primary when empty."
+msgstr "Abiejų puslapio gradiento galų spalva tamsiuoju režimu. Jei reikšmė nenurodyta, naudojamos akcentinė ir pagrindinė spalvos."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The color of both ends of the page's gradient in light mode. The primary and the accent when empty."
+msgstr "Abiejų puslapio gradiento galų spalva šviesiuoju režimu. Jei reikšmė nenurodyta, naudojamos pagrindinė ir akcentinė spalvos."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The font of page titles and headings. The font of the text when empty."
+msgstr "Puslapio pavadinimų ir antraščių šriftas. Jei nenurodyta, naudojamas teksto šriftas."
+
+#. Format arguments: {0}: defaultFont
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The font of the text. {0}, the font of the theme, when empty. Type the name of another font, e.g. a font installed on your users' devices, or several separated by commas."
+msgstr "Teksto šriftas. {0} – temos šriftas, naudojamas, kai laukas tuščias. Įveskite kito šrifto pavadinimą, pavyzdžiui, šrifto, įdiegto naudotojų įrenginiuose, arba kelis pavadinimus, atskirtus kableliais."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The hue of the page, borders and dark mode surfaces, from 0 to 360. The deep color's when empty."
+msgstr "Puslapio, kraštinių ir tamsiojo režimo paviršių atspalvis nuo 0 iki 360. Jei reikšmė nenurodyta, naudojamas giliosios spalvos atspalvis."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The name users see in the scheme picker."
+msgstr "Pavadinimas, kurį naudotojai mato schemos pasirinkimo sąraše."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The page in light mode. A pale tone of the hue when empty."
+msgstr "Puslapio spalva šviesiuoju režimu. Jei reikšmė nenurodyta, naudojamas šviesus atspalvis."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "The text of buttons and of the current page. White, or a dark color on a light primary, when empty."
+msgstr "Mygtukų ir dabartinio puslapio tekstas. Jei reikšmė nenurodyta, naudojama balta arba tamsi spalva ant šviesios pagrindinės spalvos."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Themes"
+msgstr "Temos"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Typography and shape"
+msgstr "Tipografija ir forma"
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Where a color would be too faint for its text, the theme deepens it; the preview shows the result."
+msgstr "Jei spalvos tekstas būtų per blankus, tema ją patamsina; peržiūroje matomas rezultatas."
+
+#: Views/Schemes/Edit.cshtml
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Where the scheme sits in the pickers, lowest first."
+msgstr "Schemos vieta pasirinkimo sąrašuose; mažiausia reikšmė rodoma pirma."
+
+#. Format arguments: {0}: width
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "Wide ({0}px)"
+msgstr "Platus ({0} px)"
+
+#. Format arguments: {0}: (16 * scale).ToString("0.##", CultureInfo.CurrentCulture)
+#: Views/Schemes/Edit.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.Schemes.Edit"
+msgid "{0} px"
+msgstr "{0} px"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "<strong>Nothing here!</strong> There are no schemes for the moment."
+msgstr "<strong>Čia nieko nėra!</strong> Šiuo metu schemų nėra."
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Add scheme"
+msgstr "Pridėti schemą"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Admin schemes"
+msgstr "Administravimo schemos"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Colors"
+msgstr "Spalvos"
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "The schemes users can pick for the admin. Each is made of four colors, from which the admin derives its other colors, light and dark, and of its fonts, sizes, corners and spacing. The theme adds its own schemes once; edit or delete them like any other. The default scheme is used by everyone who has not picked their own."
+msgstr "Naudotojai gali pasirinkti administravimo schemą. Kiekvieną schemą sudaro keturios spalvos, pagal kurias administravimo sąsaja išveda kitas šviesiojo ir tamsiojo režimų spalvas, taip pat šriftai, dydžiai, kampų apvalumas ir tarpai. Tema vieną kartą prideda savo schemas; jas galima redaguoti arba panaikinti kaip ir kitas. Numatytoji schema naudojama visiems, kurie nepasirinko savo schemos."
+
+#: Views/Schemes/Index.cshtml
+msgctxt "TheAdmin.Views.Schemes.Index"
+msgid "Themes"
+msgstr "Temos"
+
+#: Views/ThemeEntrySchemesButton.cshtml
+msgctxt "TheAdmin.Views.ThemeEntrySchemesButton"
+msgid "Schemes"
+msgstr "Schemos"
+
+#: Views/ToggleContentWidth.cshtml
+msgctxt "TheAdmin.Views.ToggleContentWidth"
+msgid "Full width"
+msgstr "Visas plotis"
+
+#: Views/ToggleTheme.cshtml
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "Mode"
+msgstr "Režimas"
+
+#: Views/ToggleTheme.cshtml
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "Scheme"
+msgstr "Schema"
+
+#. Format arguments: {0}: scheme.Name
+#: Views/ToggleTheme.cshtml
+#, csharp-format
+msgctxt "TheAdmin.Views.ToggleTheme"
+msgid "{0} (default)"
+msgstr "{0} (numatytoji)"
